@@ -1,0 +1,37 @@
+name: Build Logistic Finder for Windows
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          architecture: 'x64'
+      - run: python -m pip install -r requirements-build.txt
+      - run: python app/tests.py
+      - run: python app/tests_ati.py
+      - run: python app/tests_startup.py
+      - run: python -m server.tests_subscriptions
+      - name: Configure public license endpoint
+        shell: pwsh
+        env:
+          LICENSE_URL: ${{ vars.LF_LICENSE_URL }}
+        run: |
+          if (-not $env:LICENSE_URL -or $env:LICENSE_URL -notmatch '^https://') { throw "Set repository variable LF_LICENSE_URL to the HTTPS subscription server URL" }
+          @{url=$env:LICENSE_URL} | ConvertTo-Json -Compress | Set-Content -Encoding utf8 app/license_endpoint.json
+      - run: python -m PyInstaller --noconfirm --clean --onefile --noconsole --noupx --name Logistic_Finder_PRO_5_0 --add-data "app/ui.html;." --add-data "app/license_endpoint.json;." --collect-submodules telethon --collect-data telethon --hidden-import login_window --hidden-import app app/bootstrap.py
+      - name: Test EXE bootstrap
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath 'dist/Logistic_Finder_PRO_5_0.exe' -ArgumentList '--self-test' -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "EXE self-test failed: $($p.ExitCode)" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Logistic_Finder_PRO_5_0_Windows
+          path: dist/Logistic_Finder_PRO_5_0.exe
+          if-no-files-found: error

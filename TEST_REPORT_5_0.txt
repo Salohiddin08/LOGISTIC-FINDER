@@ -1,0 +1,23 @@
+Logistic Finder PRO 5.0 — verification, 2026-12-21
+================================================
+PASSED:
+- 16 parser/database tests (app/tests.py)
+- 54 ATI + FX offline/mocked integration tests (app/tests_ati.py)
+- 4 local startup/self-test tests (app/tests_startup.py)
+- 14 central subscription/database/authorization tests
+- Existing UI and 3D scene Node fixtures
+- New subscription UI Node fixture (plans, locks, UZ/RU, theme, expiry)
+- Real local HTTP integration using actual Uvicorn + 3 desktop processes:
+  registration, login, manual receipt, admin approval, BASIC direct API 403,
+  trial access, user disable, theme persistence.
+- New CSS and JS synchronized into existing bundled ui.html.
+- ZIP CRC, expected file inventory, no user database/session/token or default password.
+
+NOT TESTED:
+- Chromium visual E2E: executable missing from this Linux environment.
+  DOM fixtures ran instead; real visual review still required.
+- Actual Windows EXE packaging, DPAPI/Windows visual and compatibility check.
+- Real ATI.SU, Telegram account and notification bot.
+- Real hosting, DNS, TLS, Docker deployment, 40-computer concurrent load.
+- Click/Payme providers (manual provider only).
+- Formal security assessment / penetration testing.

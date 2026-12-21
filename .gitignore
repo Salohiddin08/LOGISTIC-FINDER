@@ -1,0 +1,15 @@
+.env
+data/
+*.sqlite3
+*.sqlite3-*
+*.session
+*.session-journal
+*.dpapi
+local_data/
+__pycache__/
+.build_venv/
+.venv/
+build/
+dist/
+license_owner.json
+startup*.log

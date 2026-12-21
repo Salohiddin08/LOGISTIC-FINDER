@@ -1,0 +1,1066 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Logistic Finder PRO 5.0</title>
+<style>
+:root{color-scheme:dark;--ink:#f1f5ff;--muted:#a6b7cf;--border:rgba(218,235,255,.17);--accent:#8edcf7;--green:#85e9be;--gold:#ffd58f;--glass:rgba(30,46,70,.54)}
+*{box-sizing:border-box}body{margin:0;font:14px "Segoe UI",system-ui,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 85% 5%,#254762 0%,transparent 40%),radial-gradient(ellipse at 10% 88%,#172c50 0%,transparent 53%),#080f1d;min-height:100vh;background-attachment:scroll}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:wait}button,a,input,select,textarea{outline-offset:3px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button{border:1px solid var(--border);border-radius:13px;padding:10px 15px;background:linear-gradient(150deg,rgba(255,255,255,.10),rgba(255,255,255,.035));box-shadow:inset 0 1px rgba(255,255,255,.12);transition:background .15s}button:hover{background:rgba(255,255,255,.15)}button.primary{color:#061f32;border:1px solid #b5f2ff;background:linear-gradient(145deg,#c9f7ff,#80caee);font-weight:700;box-shadow:0 5px 20px #4bb5d827,inset 0 1px #fff}button.primary:hover{background:#c5f5ff}input,select,textarea{background:#0914269c;border:1px solid var(--border);border-radius:12px;padding:11px 12px;width:100%;min-width:0}textarea{resize:vertical}select option{background:#1e304b;color:#fff}input[type=checkbox]{width:17px;height:17px;accent-color:#8adcf7;vertical-align:middle}label{color:var(--muted);font-size:12px}h1,h2,h3,p{margin:0}h1{font-size:28px;font-weight:650;letter-spacing:-.8px}h2{font-size:18px;font-weight:650}small,.muted{color:var(--muted)}.glass{border:1px solid var(--border);background:linear-gradient(155deg,rgba(255,255,255,.075),transparent 60%),var(--glass);box-shadow:0 14px 40px #0002,inset 0 1px rgba(255,255,255,.10);border-radius:22px}.shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh;padding:18px;gap:18px}.side{position:sticky;overflow-y:auto;top:18px;height:calc(100vh - 36px);display:flex;flex-direction:column;padding:20px 13px;gap:15px}.brand{display:flex;align-items:center;gap:10px;padding:0 5px 16px}.mark{display:grid;place-items:center;width:42px;height:42px;background:linear-gradient(145deg,#c4f1ff,#71b1e0);color:#17394d;border-radius:14px;font-size:23px;box-shadow:inset 0 1px #fff}.brand b{font-size:16px;letter-spacing:-.4px}.brand small{display:block;font-size:11px}.nav{display:grid;gap:6px}.nav button{text-align:left;border-color:transparent;background:transparent;box-shadow:none;display:flex;gap:12px;align-items:center;color:#bdcbde}.nav button.active{background:linear-gradient(130deg,#a7ddee27,#a0d4ee0a);border-color:rgba(180,229,255,.23);color:#f7fcff}.nav button span{font-size:18px;width:21px;text-align:center;color:var(--accent)}.sidebottom{margin-top:auto;border-top:1px solid var(--border);padding:15px 5px 0;display:grid;gap:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#8f9cb4;margin-right:7px}.dot.online{background:var(--green);box-shadow:0 0 13px #85e9be80}.main{min-width:0;display:flex;flex-direction:column;gap:16px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:9px 4px}.top p{margin-top:5px;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stat{padding:17px 19px;display:grid;gap:10px;min-width:0}.stat .n{font-size:30px;font-weight:650;letter-spacing:-1px;font-variant-numeric:tabular-nums}.stat small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stat .cargo{color:var(--gold)}.stat .truck{color:var(--green)}.filters{padding:18px;display:grid;gap:14px}.fields{display:grid;grid-template-columns:1.2fr 1.2fr .8fr .8fr auto;gap:9px;align-items:end}.field{display:grid;gap:6px}.extras{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.extras input[type=text]{max-width:330px;flex:1;min-width:180px}.board{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px;align-items:start}.results{min-width:0;overflow:hidden}.sectionhead{display:flex;align-items:center;justify-content:space-between;padding:17px 19px;border-bottom:1px solid var(--border);gap:12px}.list{max-height:calc(100vh - 340px);min-height:310px;overflow:auto;scrollbar-color:#5c7694 transparent}.ad{display:grid;grid-template-columns:minmax(0,1fr) 115px;gap:10px;padding:15px 18px;border-bottom:1px solid #b8d4f015;cursor:pointer}.ad:hover,.ad.selected{background:#b7e0ff13}.route{font-size:16px;font-weight:650;overflow-wrap:anywhere}.meta{font-size:12px;color:var(--muted);line-height:1.55;margin-top:4px;overflow-wrap:anywhere}.tag{display:inline-flex;align-items:center;border:1px solid #9bd4ee30;border-radius:9px;padding:4px 8px;font-size:11px;color:#c1eafa;background:#89ddfa0c;white-space:nowrap}.tag.cargo{color:var(--gold);border-color:#ffd58f34;background:#ffd58f0a}.tag.truck{color:var(--green);border-color:#85e9be30;background:#85e9be0a}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.rate{text-align:right;font-size:14px;font-weight:650}.empty{display:grid;gap:7px;text-align:center;padding:55px 15px;color:var(--muted)}.empty strong{color:var(--ink);font-size:16px}.detail{position:sticky;top:18px;padding:19px;min-height:260px;min-width:0}.detail h2{margin-bottom:13px}.detail pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:370px;overflow:auto;font:13px/1.6 "Segoe UI",sans-serif;margin:13px 0;background:#080e1a47;border:1px solid var(--border);padding:13px;border-radius:13px}.detail .actions{margin-top:12px}.detail .contact{overflow-wrap:anywhere;line-height:1.6;color:var(--accent)}.progress{font-size:12px;color:var(--muted);padding:0 5px;overflow-wrap:anywhere}.groupbox{padding:20px}.group-list{max-height:55vh;overflow:auto;margin:15px 0;border:1px solid var(--border);border-radius:14px}.group-row{display:flex;gap:10px;align-items:center;padding:12px;border-bottom:1px solid #fff1;color:var(--ink);font-size:14px}.panel{padding:20px;display:grid;gap:14px}.rateinfo{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.ratecard{padding:15px;display:grid;gap:7px}.groupbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.groupbar select{width:140px}.toast{position:fixed;bottom:20px;right:24px;background:#173047;border:1px solid #89d0ef63;border-radius:14px;padding:13px 20px;max-width:500px;z-index:10;box-shadow:0 8px 40px #0005}.hidden{display:none!important}#logs{white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto;color:var(--muted)}@media(max-width:1130px){.shell{grid-template-columns:190px 1fr;padding:12px;gap:12px}.fields{grid-template-columns:1fr 1fr 1fr 1fr}.fields button{grid-column:1/-1}.board{grid-template-columns:1fr}.detail{position:static}.list{max-height:55vh}}@media(max-width:760px){.shell{display:block}.side{position:static;height:auto;margin-bottom:14px}.nav{display:flex;flex-wrap:wrap}.nav button{padding:7px}.sidebottom{display:none}.stats{grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr 1fr}.top{align-items:start;flex-direction:column}.list{max-height:none}.ad{grid-template-columns:minmax(0,1fr) 90px}}
+.ati-fields{grid-template-columns:1.1fr 1.1fr 1fr 1fr auto}.ati-truck-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}.inputgroup{display:flex;gap:6px}.inputgroup input{flex:1}.inputgroup button{padding:9px}.ati-truck-fields select[multiple]{height:79px;padding:6px}.ati-row{grid-template-columns:minmax(0,1fr) 145px}.ati-row .firm{color:var(--muted);margin-top:5px}.trust{color:var(--green);font-weight:600}.demo-tag{color:var(--gold);border-color:#ffd58f55;background:#ffd58f15}.ati-kv{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}.ati-kv div{padding:10px;background:#07142355;border-radius:11px}.ati-kv b{display:block;margin-top:4px}.status-good{color:var(--green)}.status-bad{color:#ffa2a8}.ati-panel-text{font-size:13px;line-height:1.55;color:var(--muted)}@media(max-width:1100px){.ati-truck-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.ati-fields{grid-template-columns:1fr 1fr}.ati-truck-fields{grid-template-columns:1fr 1fr}.ati-row{grid-template-columns:1fr}}
+
+.load-route-grid{display:grid;grid-template-columns:1.4fr 1.4fr 1fr 1fr;gap:12px;align-items:start;margin-top:14px}
+.load-route{display:grid;gap:6px}.load-route .inputgroup input{min-width:0;flex:1}.load-route .radius{max-width:92px}.pair-input{display:flex;gap:6px}.pair-input input{width:50%;min-width:0}
+.filter-deck{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}.filter-group{border:1px solid var(--border);border-radius:12px;background:rgba(12,23,40,.28);padding:12px;min-width:0;display:grid;gap:9px}.filter-group h3{font-size:13px;margin:0 0 2px;color:var(--ink)}.filter-group input,.filter-group select{width:100%;min-width:0}.filter-group label.checkline{display:flex;gap:8px;align-items:center;font-size:12px}.filter-group label.checkline input{width:auto}.body-choices{display:flex;flex-wrap:wrap;gap:6px;max-height:110px;overflow:auto}.body-choices label{display:flex;gap:5px;align-items:center;border:1px solid var(--border);padding:5px 8px;border-radius:7px;font-size:12px;cursor:pointer}.body-choices input{width:auto}.advanced-box{border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:12px 0}.advanced-box summary{cursor:pointer;color:var(--accent);font-size:13px}.advanced-grid{margin-top:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.load-actionbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}.load-main-buttons{display:flex;gap:8px;flex-wrap:wrap}.load-main-buttons .primary{min-width:130px}.load-completion{font-size:12px;color:var(--muted);margin:7px 0 0}
+.full-loading{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;background:rgba(6,12,24,.88);}.full-loading.hidden{display:none}.pager{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap;padding:9px 16px;border-top:1px solid var(--border)}.pager small{font-variant-numeric:tabular-nums;margin-right:auto}.pager button{padding:7px 12px}.pager button:disabled{cursor:default;opacity:.4}.loading-window{width:min(590px,100%);border:1px solid rgba(142,220,247,.28);background:linear-gradient(145deg,#1b344c,#101c2e);border-radius:24px;padding:32px;box-shadow:0 25px 100px #0008}.loading-window h2{font-size:25px;margin:14px 0 4px}.loading-window p{color:var(--muted);line-height:1.45}.load-spinner{height:48px;width:48px;border:4px solid rgba(142,220,247,.15);border-top-color:var(--accent);border-radius:50%;animation:loadspin 1s linear infinite}@keyframes loadspin{to{transform:rotate(360deg)}}.loading-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.loading-metric{border-radius:13px;border:1px solid var(--border);padding:13px;background:#0a1728aa}.loading-metric small{font-size:11px;color:var(--muted)}.loading-metric strong{display:block;font-size:23px;font-variant-numeric:tabular-nums;margin-top:7px}.loading-track{height:9px;background:#081426;border-radius:20px;overflow:hidden}.loading-fill{height:100%;width:0%;background:linear-gradient(90deg,#479cdd,#8edcf7);border-radius:20px;transition:width .3s}.loading-fill.indeterminate{width:26%;animation:indtrack 1.5s ease-in-out infinite}@keyframes indtrack{from{transform:translateX(-100%)}to{transform:translateX(470%)}}.loading-info{display:flex;justify-content:space-between;gap:8px;color:var(--muted);margin-top:8px;font-size:12px}.loading-time{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-variant-numeric:tabular-nums}.loading-time span{color:var(--muted)}.loading-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}.loading-actions button{padding:12px 15px}.filter-note{font-size:11px;color:var(--muted);line-height:1.4}@media(max-width:1200px){.load-route-grid,.filter-deck,.advanced-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:750px){.load-route-grid,.filter-deck,.advanced-grid{grid-template-columns:1fr}.loading-window{padding:20px}.loading-metrics{gap:6px}.loading-metric{padding:9px}.loading-metric strong{font-size:18px}}
+/* Compact local template editor, no expensive visual effects. */
+.template-grid{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);gap:14px;align-items:start}
+.template-form,.template-preview{padding:20px;min-width:0}
+.template-form .sectionhead,.template-preview .sectionhead{border:0;padding:0;margin-bottom:14px}
+.template-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.template-form-grid .wide{grid-column:1/-1}
+.template-form-grid .field{display:flex;flex-direction:column;gap:6px}
+.template-preview textarea{min-height:320px;resize:vertical;font:15px/1.55 "Segoe UI",system-ui,sans-serif;white-space:pre-wrap}
+.template-source{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:15px;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:#08142645}
+.template-source a{font-size:12px}
+.template-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.template-tools select{width:auto}
+.template-preview .actions{margin-top:12px;justify-content:space-between}
+.template-preview .muted{display:block;margin-top:10px;line-height:1.45}
+.template-form .template-tools{margin-top:14px}
+.template-card-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid #80caee65;background:#80caee17;border-radius:12px;padding:10px 13px;color:var(--accent);font-weight:650;text-align:center}
+.template-card-link:hover{background:#80caee32;text-decoration:none}
+@media(max-width:1050px){.template-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.template-form-grid{grid-template-columns:1fr}.template-form,.template-preview{padding:14px}}
+
+/* Inline location picker: live suggestions, explicit geography scope. */
+.load-route,.ati-truck-fields>.field{position:relative;min-width:0}
+.place-menu{position:absolute;z-index:40;top:calc(100% - 12px);left:0;width:100%;min-width:220px;max-height:270px;overflow:auto;overscroll-behavior:contain;border:1px solid #57758d;background:#14253a;border-radius:12px;box-shadow:0 12px 25px #0007;padding:5px;display:flex;flex-direction:column;gap:2px}
+.place-menu.hidden{display:none}
+.place-option{display:flex;flex-direction:column;gap:3px;width:100%;text-align:left;border:0;background:transparent;padding:9px 10px;border-radius:8px;color:var(--ink);white-space:normal}
+.place-option:hover,.place-option.focused{background:#29465d}
+.place-option small{font-size:11px;color:#bac8d9;line-height:1.3}
+.place-message{padding:10px;color:#bac8d9;font-size:12px}
+
+/* 4.0 — titanium / ice-blue workspace. */
+:root{--ink:#ecf3f9;--muted:#a7b6c8;--border:rgba(161,190,215,.18);--accent:#8edaf2;--green:#9ce4c3;--gold:#f3ce8e;--glass:#131e2b}
+body{background:radial-gradient(ellipse at 75% 0%,#192e40 0%,transparent 37%),#0a1019;font-size:14px}
+.shell{padding:12px;gap:16px;grid-template-columns:222px minmax(0,1fr)}
+.side{top:12px;height:calc(100vh - 24px);padding:18px 12px;border-radius:18px;background:#101822;box-shadow:none;border-color:#253442}
+.brand{padding:2px 4px 17px;border-bottom:1px solid var(--border)}
+.brand .mark{background:linear-gradient(135deg,#c5edf9,#6798b1);color:#102b3a;border-radius:11px;font-size:17px;font-weight:900;letter-spacing:-1px;box-shadow:none}
+.nav{gap:3px}.nav button{padding:10px 11px;border-radius:9px;line-height:18px;font-size:13px}
+.nav button.active{background:#233c4d;border:1px solid #3c667b;color:#e7f8ff;box-shadow:inset 3px 0 #a4e6f7}
+.nav-group{margin:3px 0}.nav-group summary{display:flex;align-items:center;gap:10px;padding:10px 11px;cursor:pointer;list-style:none;color:#e1e9f2;border-radius:9px}.nav-group summary::-webkit-details-marker{display:none}
+.nav-icon{color:#96cbe1;font-size:18px;width:18px}.nav-group summary:hover{background:#1a2b3a}.nav-group .chevron{margin-left:auto;color:#91a6be;transition:transform .18s}.nav-group[open] .chevron{transform:rotate(180deg)}
+.nav-sub{display:grid;margin-left:13px;padding-left:9px;border-left:1px solid #31495b;gap:2px}.nav-sub button{padding:8px 8px;gap:8px}.nav-sub button span{width:18px;color:#91c3d6}.nav-split{border-top:1px solid var(--border);margin:9px 5px}
+.glass{background:linear-gradient(155deg,#1b2b3c,#111b28 85%);border-color:#314354;box-shadow:0 6px 22px #0002;border-radius:15px}
+button.primary{background:#a0dfef;color:#102233;border-color:#b0e6f5;box-shadow:none}button.primary:hover{background:#c3eef8}
+.top{padding:8px 4px 2px}.top h1{font-size:25px;letter-spacing:-.6px}.main{gap:12px}.top p{color:var(--muted);margin:5px 0 0}
+.hero40{position:relative;display:grid;grid-template-columns:minmax(270px,.92fr) minmax(0,1.35fr);min-height:480px;overflow:hidden;isolation:isolate;border:1px solid #42566a;border-radius:22px;background:radial-gradient(ellipse at 72% 52%,#31516a 0%,#1a293a 43%,#111b28 79%);box-shadow:0 14px 46px #0004}
+.hero40-text{z-index:2;position:relative;padding:44px 0 38px 35px;display:flex;justify-content:center;flex-direction:column;align-items:flex-start}
+.hero-kicker{display:flex;align-items:center;gap:7px;font-weight:650;color:#b6d8e5;font-size:11px;letter-spacing:2px}.hero-kicker i{height:6px;width:6px;background:#a8e4f4;border-radius:50%}.hero40 h2{margin:18px 0 16px;font-size:clamp(44px,4.7vw,78px);line-height:.98;font-weight:750;letter-spacing:-.064em;color:#f0f6fa}.hero40 h2 span{color:#98dafa}.hero40 p{font-size:15px;line-height:1.6;max-width:340px;color:#bdcdd9;margin:0 0 24px}.hero-actions{display:flex;gap:9px;flex-wrap:wrap}.hero-actions button{padding:13px 16px}.hero-actions button span{margin-left:7px}.hero-status{display:flex;gap:13px;flex-wrap:wrap;margin-top:27px;color:#acbdcb;font-size:11px}.hero-status span{display:flex;align-items:center;gap:5px}.hero-status b{font-weight:500}.status-point{width:7px;height:7px;border-radius:50%;background:#8796a8}.status-point.on{background:#80dab8;box-shadow:0 0 6px #80dab8}.truck-stage{position:relative;min-width:0;overflow:hidden;min-height:380px}.truck-stage canvas{display:block;width:100%;height:100%;position:absolute;inset:0;touch-action:pan-y;cursor:grab;outline:none}.truck-stage canvas:active{cursor:grabbing}.truck-stage canvas:focus-visible{outline:2px solid #9bd6eb;outline-offset:-3px}.truck-tools{position:absolute;right:22px;left:20px;bottom:22px;display:flex;align-items:center;justify-content:space-between;gap:8px;color:#b8c9d7}.truck-tools div{display:flex;gap:5px}.truck-tools button{padding:6px 11px;font-size:19px;background:#0e1a26a8;line-height:1.15;border-radius:8px}.perf-toggle{position:absolute;right:18px;top:18px;font-size:12px;padding:7px 10px;border:1px solid #99bdce38;border-radius:10px;background:#162533b0;color:#d9e4ed;display:flex;align-items:center;gap:6px}.truck-fallback{position:absolute;inset:0;display:grid;place-items:center;color:#c4d6e6}
+.dash-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}.metric{border:1px solid #304356;background:linear-gradient(150deg,#203247,#131f2d);text-align:left;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0;white-space:normal}.metric:hover{border-color:#7cb7cc;background:#233447}.metric>span{font-size:12px;color:#bbc9d5}.metric strong{font-size:34px;letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums;color:#eaf6fb}.metric small{color:#93a8bb;display:flex;justify-content:space-between;gap:4px;font-size:11px}.metric small span{color:#a6dcec;font-size:15px}
+.dash-lower{margin-top:14px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px}.workspace-card{padding:16px;min-width:0}.workspace-card .sectionhead{padding:0 0 14px}.workspace-card h2{margin:0;font-size:16px}.work-step{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--border);padding:16px 0}.work-step:last-child{border:0;padding-bottom:3px}.work-step>span{font-size:11px;font-variant-numeric:tabular-nums;display:grid;place-items:center;width:29px;height:29px;flex-shrink:0;background:#274456;color:#a5dfef;border-radius:8px}.work-step>div{flex:1;min-width:0;display:grid;gap:4px}.work-step small{color:var(--muted);font-size:12px;line-height:1.4}.work-step button{font-size:11px;padding:8px;white-space:nowrap}.source-status{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--border);font-size:12px;color:var(--muted)}.source-status b{max-width:65%;text-align:right;color:var(--ink);font-size:12px;font-weight:600;overflow-wrap:anywhere}.workspace-card>p{font-size:12px;line-height:1.5;margin-bottom:0}
+.verified-head{margin-bottom:13px;display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:15px}.verified-head h2{margin:0 0 4px;font-size:19px}.verified-head p{max-width:700px;margin:6px 0;font-size:12px;line-height:1.5}.verified-sub{display:flex;align-items:center;gap:16px;width:100%;flex-wrap:wrap}.verified-sub label{max-width:300px;flex:1;min-width:200px}.verified-sub small{flex:1;color:var(--muted)}
+.ati-row{grid-template-columns:minmax(0,1fr) minmax(210px,260px);gap:14px;padding:16px}.price-view{display:grid;gap:5px;font-variant-numeric:tabular-nums;text-align:left;font-size:12px;min-width:0}
+.price-option{display:grid;gap:4px;padding:8px 10px;border:1px solid #a1bed523;border-radius:9px;background:#090f1999}.price-top{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.price-top b{font-size:16px;letter-spacing:-.025em;color:#e9f6f7;overflow-wrap:anywhere}.price-top b.converted{color:#a9e7c6}.price-top small{color:#acbccb;font-weight:500;font-size:10px}.price-original{font-size:12px;font-weight:650;color:#dce8f0}.price-km{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;color:#a2becc;font-size:10px}.price-terms{display:flex;gap:5px;flex-wrap:wrap;margin:3px 0}.price-terms span{border-radius:6px;padding:4px 6px;border:1px solid #9cc5c936;background:#264338;color:#b8e6d1;font-size:10px}.price-terms .trade{background:#393728;border-color:#d1bc7e3b;color:#ead5ab}.price-view .muted{font-size:11px}.detail .price-top b{font-size:20px}.detail .price-km{font-size:11px}.ati-row .contact{overflow-wrap:anywhere;font-size:12px}.ati-row>div:nth-child(2)>small{display:block;margin:5px 0 0;color:var(--muted);font-size:10px}
+@media(max-width:1200px){.hero40{min-height:430px}.hero40-text{padding:30px 0 30px 25px}.dash-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.ati-row{grid-template-columns:minmax(0,1fr) minmax(180px,210px)}}
+@media(max-width:880px){.hero40{grid-template-columns:1fr}.hero40-text{padding:28px 25px 0}.hero40 h2 br{display:none}.hero40 h2{font-size:49px}.truck-stage{height:340px;min-height:0}.dash-lower{grid-template-columns:1fr}.ati-row{grid-template-columns:1fr}.price-view{max-width:100%}.shell{grid-template-columns:170px minmax(0,1fr);gap:9px;padding:8px}.side{top:8px;height:calc(100vh - 16px);padding:12px 7px}.brand small{display:block}.hero-status{margin-top:16px}}
+@media(max-width:620px){.shell{display:block}.side{height:auto;position:relative;top:0;margin-bottom:10px}.nav{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-group{grid-column:1/-1}.nav-sub{grid-template-columns:1fr 1fr}.sidebottom{display:none}.hero40 h2{font-size:42px}.truck-stage{height:290px}.dash-metrics{gap:8px}.metric{padding:13px}.metric strong{font-size:27px}.truck-tools small{font-size:10px}.hero40-text{padding:24px 20px 0}.dash-lower{gap:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* subscription style: generated from subscriptions.css */
+/* Minimal subscription workspace, inherited from the existing shell. */
+:root{--sub-surface:#172438;--sub-field:#101b2b;--sub-shadow:0 12px 30px #0002;--sub-outline:#34435a}
+html[data-theme="light"]{color-scheme:light;--ink:#172235;--muted:#5c6c7e;--border:#d8e0e9;--accent:#086c90;--green:#117750;--gold:#946313;--glass:#fff;--sub-surface:#fff;--sub-field:#f4f7fa;--sub-shadow:0 8px 24px #243c5010;--sub-outline:#d4dde6}
+html[data-theme="light"] body{background:#eef2f6;color:var(--ink)}
+html[data-theme="light"] .glass,html[data-theme="light"] .side,html[data-theme="light"] .filter-group,html[data-theme="light"] .ad,html[data-theme="light"] .tag,html[data-theme="light"] .metric,html[data-theme="light"] .nav-group,html[data-theme="light"] .nav button,html[data-theme="light"] .dash-card,html[data-theme="light"] .template-preview{background:#fff;color:var(--ink);border-color:var(--border);box-shadow:none}
+html[data-theme="light"] :is(input,textarea,select,button):not(.primary){background:#f4f7fa;color:var(--ink);border-color:var(--border)}
+html[data-theme="light"] button.primary{background:#156d8b;color:white;border-color:#156d8b}
+html[data-theme="light"] .nav button.active{background:#e0edf4;color:#075d7c}
+html[data-theme="light"] .hero40{background:#e8eef5;color:#172235}
+html[data-theme="light"] .muted,html[data-theme="light"] .meta,html[data-theme="light"] small{color:var(--muted)}
+html[data-theme="light"] .full-loading{background:#eef2f6e8}
+html[data-theme="light"] .sub-overlay{background:#162d4555}
+.sub-pane{padding:4px 0 24px;min-width:0}
+.sub-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sub-controls>button,.sub-controls>select{min-height:38px}
+.sub-heading{font-size:25px;letter-spacing:-.65px;margin:0 0 8px}
+.sub-caption{margin:0;color:var(--muted);line-height:1.55}
+.sub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.sub-card{background:var(--sub-surface);border:1px solid var(--sub-outline);border-radius:20px;padding:24px;box-shadow:var(--sub-shadow);min-width:0;transition:transform .18s,border-color .18s}
+.sub-card:hover{transform:translateY(-2px)}
+.sub-card.recommended{border:2px solid var(--accent);padding:23px;position:relative}
+.sub-plan-title{font-weight:700;font-size:16px;margin:6px 0 16px}
+.sub-price{font-size:clamp(25px,3vw,38px);font-weight:750;letter-spacing:-1.4px;line-height:1.1;font-variant-numeric:tabular-nums}
+.sub-features{display:grid;gap:13px;padding:0;list-style:none;margin:24px 0}
+.sub-features li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
+.sub-features li .symbol{font-weight:700;color:var(--green)}
+.sub-features li.unavailable{color:var(--muted)}
+.sub-features li.unavailable .symbol{color:var(--muted)}
+.sub-card .sub-cta{width:100%;min-height:42px}
+.sub-pill{display:inline-flex;align-items:center;border:1px solid var(--border);border-radius:999px;padding:5px 10px;font-size:12px;color:var(--accent)}
+.sub-panel{background:var(--sub-surface);border:1px solid var(--sub-outline);border-radius:18px;padding:20px;margin-top:16px;box-shadow:var(--sub-shadow);min-width:0}
+.sub-row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.sub-auth{max-width:450px;margin:5vh auto}
+.sub-field{display:grid;gap:7px;margin:14px 0;color:var(--muted)}
+.sub-field input,.sub-field select,.sub-field textarea{width:100%;min-width:0;background:var(--sub-field);border:1px solid var(--sub-outline);border-radius:10px;color:var(--ink);padding:10px}
+.sub-auth button.primary{width:100%;margin-top:5px}
+.sub-table-wrap{overflow-x:auto;margin-top:10px}
+.sub-table{width:100%;border-collapse:collapse;text-align:left}
+.sub-table th,.sub-table td{padding:11px 8px;border-bottom:1px solid var(--border);vertical-align:middle;font-size:13px}
+.sub-table th{color:var(--muted);font-weight:600;white-space:nowrap}
+.sub-table td{overflow-wrap:anywhere}
+.sub-table button{margin:2px;padding:6px 9px}
+.sub-table .sub-status{white-space:nowrap}
+.sub-bar{height:9px;border-radius:10px;background:var(--sub-field);overflow:hidden;margin:16px 0;border:1px solid var(--border)}
+.sub-bar>div{height:100%;background:var(--accent);width:0;transition:width .3s}
+.sub-timer{font-size:30px;font-weight:700;letter-spacing:-.8px;font-variant-numeric:tabular-nums;margin:12px 0}
+.sub-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.sub-kpis .sub-panel{padding:13px;margin:0}
+.sub-kpis strong{display:block;font-size:23px;margin-top:7px}
+.sub-overlay{position:fixed;inset:0;background:#050d1bb8;display:grid;place-items:center;padding:16px;z-index:10000}
+.sub-overlay.hidden{display:none}
+.sub-dialog{width:min(100%,530px);max-height:90vh;overflow:auto;background:var(--sub-surface);border:1px solid var(--sub-outline);padding:23px;border-radius:20px;box-shadow:0 20px 70px #0004}
+.sub-error{color:#f38989;min-height:20px;margin-top:8px;white-space:pre-wrap}
+html[data-theme=light] .sub-error{color:#9b2424}
+.nav-lock{margin-left:auto;font-size:12px;opacity:.65}
+.sub-history{max-height:380px;overflow:auto}
+.sub-note{border-bottom:1px solid var(--border);padding:12px 0}
+.sub-note.unread{border-left:3px solid var(--accent);padding-left:10px}
+@media(max-width:1100px){.sub-grid{grid-template-columns:1fr}.sub-card{padding:19px}.sub-card.recommended{padding:18px}.sub-features{grid-template-columns:1fr 1fr}.sub-price{font-size:34px}}
+@media(max-width:620px){.sub-features{grid-template-columns:1fr}.sub-panel{padding:14px}.sub-controls{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.sub-card,.sub-bar>div{transition:none}.sub-card:hover{transform:none}}
+.nav button :is(#plansLabel,#mineLabel,#adminLabel){width:auto;flex:1;font-size:13px;line-height:1.35;text-align:left;color:inherit}
+.nav button .nav-lock{flex:0 0 auto;width:auto;font-size:11px;margin-left:auto}
+html[data-theme=light] .nav-group summary{color:var(--ink)}
+html[data-theme=light] .hero40 h2{color:#16283a}
+html[data-theme=light] .hero40 h2 span{color:#086c90}
+html[data-theme=light] .hero40 p{color:#43596b}
+html[data-theme=light] .nav-group summary:hover{background:#e1edf6}
+/* Light mode also covers the existing logistics components, not just subscription pages. */
+html[data-theme=light] select option{background:#fff;color:var(--ink)}
+html[data-theme=light] :is(.detail pre,.ati-kv div,.loading-metric,.loading-track,.template-source,.price-option){background:#edf2f7;color:var(--ink)}
+html[data-theme=light] :is(.loading-window,.place-menu,.toast){background:#fff;color:var(--ink);border-color:var(--border)}
+html[data-theme=light] :is(.place-option:hover,.place-option.focused,.ad:hover,.ad.selected,.metric:hover){background:#e6eef5}
+html[data-theme=light] :is(.hero-kicker,.hero-status,.truck-tools,.perf-toggle,.truck-fallback,.metric>span,.metric small,.price-top small,.price-original,.price-km,.place-option small,.place-message){color:var(--muted)}
+html[data-theme=light] :is(.metric strong,.price-top b){color:#23364a}
+html[data-theme=light] :is(.price-top b.converted){color:#117750}
+html[data-theme=light] .metric small span{color:var(--accent)}
+html[data-theme=light] .work-step>span{background:#dcebf4;color:#086c90}
+html[data-theme=light] .price-terms span{background:#e1f1e8;color:#116540}
+html[data-theme=light] .price-terms .trade{background:#f4ebd5;color:#805d17;border-color:#ddd0b2}
+html[data-theme=light] .tag.cargo{color:#946313;background:#fcf5e5}
+html[data-theme=light] .tag.truck{color:#117750;background:#e5f3ed}
+html[data-theme=light] .status-bad{color:#a92736}
+html[data-theme=light] .primary:hover{background:#0b6685}
+</style></head><body>
+<div class="shell">
+<aside class="side glass"><div class="brand"><div class="mark"><span>LF</span></div><div><b>Logistic Finder</b><small>PRO 5.0</small></div></div><nav class="nav" id="nav">
+<button data-view="dashboard" class="active"><span>◫</span>Dashboard</button>
+<details class="nav-group" id="navATI" open><summary><span class="nav-icon">◎</span><b>ATI.SU</b><span class="chevron">⌄</span></summary><div class="nav-sub">
+<button data-view="atiLoads"><span>▤</span>Yuklar</button><button data-view="atiTrucks"><span>▰</span>Mashinalar</button><button data-view="atiVerified"><span>✓</span>Tekshirilgan yuklar</button><button data-view="atiSettings"><span>⚙</span>Sozlamalar</button></div></details>
+<details class="nav-group" id="navTG"><summary><span class="nav-icon">↗</span><b>Telegram</b><span class="chevron">⌄</span></summary><div class="nav-sub">
+<button data-view="cargo"><span>▤</span>Yuklar</button><button data-view="truck"><span>▰</span>Mashinalar</button><button data-view="groups"><span>◎</span>Guruhlar</button><button data-view="other"><span>?</span>Aniqlanmagan</button><button data-view="import"><span>＋</span>Matn importi</button></div></details>
+<div class="nav-split"></div>
+<button data-view="rates"><span>⌁</span>Stavkalar</button><button data-view="templates"><span>▧</span>Shablonlar</button><button data-view="fav"><span>☆</span>Saralanganlar</button><div class="nav-split"></div><button id="plansNav" data-view="plans"><span>▤</span><span id="plansLabel">Tariflar</span></button><button id="mySubscriptionNav" data-view="mySubscription" class="hidden"><span>◷</span><span id="mineLabel">Mening obunam</span></button><button id="subscriptionAdminNav" data-view="subscriptionAdmin" class="hidden"><span>⚙</span><span id="adminLabel">Obunalar boshqaruvi</span></button></nav>
+<div class="sidebottom"><p><i class="dot" id="dot"></i><span id="conn">Ulanmagan</span></p><button id="loginBtn">Telegramga kirish</button><button id="exitBtn">Dasturni yopish</button></div></aside>
+<main class="main"><header class="top"><div><h1 id="title">Dashboard</h1><p id="subtitle">Logistika ish maydoni</p></div><div class="actions sub-controls"><select id="languageSelect" aria-label="Language"><option value="uz">UZ</option><option value="ru">RU</option></select><button id="themeToggle" type="button">Yorug‘</button><button id="accountButton" type="button">Kirish</button><button id="refresh">Yangilash</button><button class="primary" id="toGroups">Telegram guruhlari</button></div></header>
+<div class="glass" id="fxContainer" style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 14px;margin-bottom:14px"><small id="fxStatus" class="muted" aria-live="polite">CBU kursi tekshirilmoqda…</small><button id="fxRefresh" type="button">Kursni yangilash</button></div>
+<div class="stats hidden" id="tgStats"><div class="stat glass"><small>Yuk e’lonlari</small><div class="n cargo" id="nCargo">0</div></div><div class="stat glass"><small>Bo‘sh mashinalar</small><div class="n truck" id="nTruck">0</div></div><div class="stat glass"><small>Indekslangan xabarlar</small><div class="n" id="nTotal">0</div></div><div class="stat glass"><small>Guruhlar</small><div class="n" id="nGroups">0</div></div></div>
+<div class="progress hidden" id="progress" aria-live="polite">Baza yuklanmoqda…</div>
+<section class="stats hidden" id="atiStats"><div class="stat glass"><small>Tekshiruvdan o‘tgan yuklar</small><div class="n cargo" id="atiLoadCount">0</div></div><div class="stat glass"><small>Ko‘rilgan ATI e’lonlari</small><div class="n" id="atiScanned">0</div></div><div class="stat glass"><small>So‘nggi tekshiruvdan yangi</small><div class="n truck" id="atiNew">0</div></div><div class="stat glass"><small>API holati</small><div class="n" id="atiConnected" style="font-size:20px">Ulanmagan</div></div></section>
+<section id="dashboardPanel">
+ <div class="hero40">
+  <div class="hero40-text">
+   <div class="hero-kicker"><i></i> LOGISTIC FINDER PRO</div>
+   <h2>Yukdan<br>mashinagacha<span>.</span></h2>
+   <p>ATI.SU va Telegram yuklari. Barcha qidiruvlar bitta ish maydonida.</p>
+   <div class="hero-actions"><button class="primary" id="dashLoads">Yuklarni qidirish <span>↗</span></button><button id="dashTrucks">Bo‘sh mashinalar</button></div>
+   <div class="hero-status"><span><i class="status-point" id="dashAtiDot"></i><b id="dashAtiState">ATI ulanmagan</b></span><span><i class="status-point" id="dashTgDot"></i><b id="dashTGState">Telegram ulanmagan</b></span></div>
+  </div>
+  <div class="truck-stage">
+    <canvas id="truckCanvas" role="img" aria-label="Aylantiriladigan yuk mashinasining uch o‘lchamli modeli" tabindex="0"></canvas>
+    <div class="truck-fallback hidden" id="truckFallback">3D modelni bu brauzer chiza olmaydi.</div>
+    <div class="truck-tools"><small>Sudrang yoki sahifani aylantiring</small><div><button id="truckLeft" title="Chapga aylantirish" aria-label="Chapga aylantirish">↶</button><button id="truckRight" title="O‘ngga aylantirish" aria-label="O‘ngga aylantirish">↷</button><button id="truckReset" title="Boshlang‘ich ko‘rinish" aria-label="Boshlang‘ich ko‘rinish">⟳</button></div></div>
+    <label class="perf-toggle"><input type="checkbox" id="performanceMode"> Tezlik rejimi</label>
+  </div>
+ </div>
+ <div class="dash-metrics">
+  <button id="dashVerified" class="metric"><span>Tekshirilgan ATI yuklari</span><strong id="dashVerifiedCount">—</strong><small>Ruxsatli yuklar <span>↗</span></small></button>
+  <button id="dashTgCargo" class="metric"><span>Telegram yuklari</span><strong id="dashCargoCount">—</strong><small>Indeksdagi yuk e’lonlari <span>↗</span></small></button>
+  <button id="dashTgTruck" class="metric"><span>Telegram mashinalari</span><strong id="dashTruckCount">—</strong><small>Indeksdagi transport <span>↗</span></small></button>
+  <button id="dashGroups" class="metric"><span>Telegram guruhlari</span><strong id="dashGroupCount">—</strong><small>Ulangan manbalar <span>↗</span></small></button>
+ </div>
+ <div class="dash-lower">
+  <div class="glass workspace-card"><div class="sectionhead"><h2>Ish jarayoni</h2><button id="dashSettings">ATI sozlamalari</button></div><div class="work-step"><span>01</span><div><strong>Yukni toping</strong><small>Yo‘nalish, kuzov, sana va stavkani tanlang.</small></div><button id="dashSearchAgain">Qidirish ↗</button></div><div class="work-step"><span>02</span><div><strong>Tekshirilgan yukni tanlang</strong><small>Firma reytingi, pretenziya va qora ro‘yxat tekshiruvi.</small></div><button id="dashReview">Yuklar ↗</button></div><div class="work-step"><span>03</span><div><strong>Shablon yarating</strong><small>Aloqa raqami va stavkani tahrirlang, nusxalang.</small></div><button id="dashTemplate">Shablon ↗</button></div></div>
+  <div class="glass workspace-card"><div class="sectionhead"><h2>Manbalar holati</h2></div><div class="source-status"><span>ATI yuk API</span><b id="dashLoadStatus">—</b></div><div class="source-status"><span>ATI mashina API</span><b id="dashTruckStatus">—</b></div><div class="source-status"><span>Telegram</span><b id="dashTelegramStatus">—</b></div><div class="source-status"><span>Mahalliy baza</span><b id="dashLocalStatus">—</b></div><p id="dashScanSummary" class="muted">Ulanish holati tekshirilmoqda.</p></div>
+ </div>
+</section>
+<section id="atiVerifiedPanel" class="hidden">
+ <div class="glass filters verified-head"><div><h2>Tekshiruvdan o‘tgan yuklar</h2><p class="muted">Faqat joriy ATI sessiyasida ishonch mezonlaridan o‘tgan yuklar; qidiruv tabidagi yo‘nalish filtri bu ro‘yxatga ta’sir qilmaydi.</p></div><div class="actions"><button id="verifiedRefresh">ATI’dan yangilash</button><button class="primary" id="verifiedSearch">Yo‘nalish bo‘yicha qidirish</button></div><div class="verified-sub"><label class="field">Yuk nomi yoki kompaniya<input id="verifiedKeyword" placeholder="Masalan: оборудование"></label><small id="verifiedStatus" aria-live="polite">ATI holati tekshirilmoqda…</small></div></div>
+ <div class="board"><div class="glass results"><div class="sectionhead"><h2>Ruxsatli yuklar</h2><small id="verifiedCount">0 ta</small></div><div class="list" id="verifiedList"><div class="empty">Tekshirilgan yuklar hali olinmagan.</div></div><div class="pager"><small id="verifiedPageInfo">Sahifa 1 / 1</small><button id="verifiedPrev" disabled>← Oldingi</button><button id="verifiedNext" disabled>Keyingi →</button></div></div><div class="glass detail" id="verifiedDetail"><h2>Yuk tafsilotlari</h2><div class="empty">Yukni tanlang.</div></div></div>
+</section>
+<section id="atiLoadsPanel" class="hidden">
+<div class="glass filters">
+  <div class="sectionhead" style="border:0;padding:0"><h2>Yuk qidiruvi</h2><span class="tag">★ &gt;4.5 · 0 pretenziya · ЧС · firma tasdig‘i</span></div>
+  <div class="load-route-grid">
+    <div class="load-route"><label for="atiLoadFrom" class="field">Qayerdan</label><div class="inputgroup"><input id="atiLoadFrom" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="atiLoadFromChoice" aria-expanded="false" placeholder="Moskva, Rossiya"><button id="atiLoadFindFrom" title="ATI lug‘ati">Topish</button><input id="atiFromRadius" class="radius" type="number" min="1" max="3000" placeholder="km" title="To‘g‘ri chiziq radiusi"></div><div id="atiLoadFromChoice" class="place-menu hidden" role="listbox" aria-label="ATI manzillari"></div><small id="atiLoadFromHint" class="filter-note">Shahar, viloyat yoki mamlakat</small></div>
+    <div class="load-route"><label for="atiLoadTo" class="field">Qayerga</label><div class="inputgroup"><input id="atiLoadTo" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="atiLoadToChoice" aria-expanded="false" placeholder="Toshkent, O‘zbekiston"><button id="atiLoadFindTo" title="ATI lug‘ati">Topish</button><input id="atiToRadius" class="radius" type="number" min="1" max="3000" placeholder="km" title="To‘g‘ri chiziq radiusi"></div><div id="atiLoadToChoice" class="place-menu hidden" role="listbox" aria-label="ATI manzillari"></div><small id="atiLoadToHint" class="filter-note">Radius uchun shaharni ATI lug‘atidan tanlang.</small></div>
+    <label class="field">Og‘irlik, t<div class="pair-input"><input id="atiLoadWeightMin" type="number" min="0" step="0.1" placeholder="dan"><input id="atiLoadWeightMax" type="number" min="0" step="0.1" placeholder="gacha"></div></label>
+    <label class="field">Hajm, m³<div class="pair-input"><input id="atiLoadVolumeMin" type="number" min="0" step="0.1" placeholder="dan"><input id="atiLoadVolumeMax" type="number" min="0" step="0.1" placeholder="gacha"></div></label>
+  </div>
+  <div class="filter-deck">
+    <div class="filter-group"><h3>Yo‘nalish va sana</h3><label class="field">Hudud<select id="atiScope"><option value="cis">Rossiya / MDH · xalqaro</option><option value="uz">O‘zbekistonga</option><option value="ru">Rossiyadan MDHga</option><option value="regional">Rossiya / MDH · ichki va xalqaro</option><option value="all" selected>Barcha ruxsatli yo‘nalishlar</option></select></label><label class="field">Yuklash sanasi<div class="pair-input"><input id="atiLoadDateFrom" type="date"><input id="atiLoadDateTo" type="date"></div></label><label class="field">E’lon qo‘shilgan vaqt<select id="atiLoadRecent"><option value="">Istalgan vaqt</option><option value="24">24 soat</option><option value="72">3 kun</option><option value="168">7 kun</option></select></label></div>
+    <div class="filter-group"><h3>Kuzov va yuklash</h3><div id="atiBodyChoices" class="body-choices"><small class="filter-note">ATI kuzov lug‘ati yuklanmoqda…</small></div><button id="atiCatalogRetry" class="hidden" type="button">Kuzov lug‘atini qayta olish</button><select id="atiLoadBody" class="hidden"><option value="">Hammasi</option></select><label class="field">Yuklash usuli<select id="atiLoadLoading"><option value="">Hammasi</option></select></label><small id="atiLoadingHint" class="filter-note">Usullar ATI lug‘atidan olinadi.</small><label class="field">Yuk turi<select id="atiLoadType"><option value="">Hammasi</option><option value="ftl">Alohida mashina</option><option value="ltl">Dogruz</option><option value="dont-care">Farqi yo‘q</option></select></label></div>
+    <div class="filter-group"><h3>Yuk va to‘lov</h3><label class="field">Yuk nomi<input id="atiKeyword" placeholder="Masalan: tekstil, оборудование"></label><label class="field">To‘lov<select id="atiPayment"><option value="">Hammasi</option><option value="advance">Avansli</option><option value="cash">Naqd</option><option value="vat">QQS bilan</option><option value="no_vat">QQSsiz</option><option value="fixed">Stavka ko‘rsatilgan</option><option value="no_bargain">Torgsiz</option></select></label><label class="field">Masofa, km<div class="pair-input"><input id="atiDistanceMin" type="number" min="0" placeholder="dan"><input id="atiDistanceMax" type="number" min="0" placeholder="gacha"></div></label></div>
+    <div class="filter-group"><h3>Qo‘shimcha shartlar</h3><label class="checkline"><input type="checkbox" id="atiDirect">Bevosita yuk egasi taklifi</label><label class="checkline"><input type="checkbox" id="atiRoundTrip">Aylanma safar</label><label class="checkline"><input type="checkbox" id="atiHidePermanent">Doimiy yuklarni yashirish</label><label class="checkline"><input type="checkbox" id="atiHideTeam">Ikki haydovchili yukni yashirish</label><small class="filter-note">ADR va maxsus xavfli yuklar operatsion natijalarga kiritilmaydi.</small></div>
+  </div>
+  <details class="advanced-box"><summary>Gabaritlar va kompaniya filtri</summary><div class="advanced-grid"><label class="field">Uzunlik, m (gacha)<input id="atiLengthMax" type="number" min="0" step="0.1" placeholder="13.7"></label><label class="field">Kenglik, m (gacha)<input id="atiWidthMax" type="number" min="0" step="0.1" placeholder="2.45"></label><label class="field">Balandlik, m (gacha)<input id="atiHeightMax" type="number" min="0" step="0.1" placeholder="2.7"></label><label class="field">Kompaniya nomi yoki ATI ID<input id="atiCompany" placeholder="ATI ID"></label></div></details>
+  <div class="load-actionbar"><label><input type="checkbox" id="atiAuto" checked> Avtomatik yangilash</label><select id="atiAutoMinutes" aria-label="Avtomatik yangilash oralig‘i" style="width:auto"><option value="180000" selected>3 daqiqa</option><option value="600000">10 daqiqa</option><option value="900000">15 daqiqa</option></select><div class="load-main-buttons"><button id="atiClear">Tozalash</button><button id="atiRefresh">ATI’dan yangilash</button><button id="atiStop" disabled>To‘xtatish</button><button class="primary" id="atiFilter">Yuklarni topish</button></div></div>
+  <div id="atiLoadMsg" class="progress" aria-live="polite">ATI.SU tokenini sozlamalarda kiriting.</div><small id="atiDiagnostics" class="muted"></small><div id="atiRoutesInfo" class="muted" style="margin-top:6px"></div>
+</div>
+<div class="board" style="margin-top:14px"><div class="glass results"><div class="sectionhead"><h2>Aktual yuklar</h2><small id="atiResultCount">0 ta</small></div><div class="list" id="atiLoadList"><div class="empty">ATI.SU’ga ulaning.</div></div><div class="pager"><small id="atiLocalPageInfo">Sahifa 1 / 1</small><button id="atiLocalPrev" disabled>← Oldingi</button><button id="atiLocalNext" disabled>Keyingi →</button></div><div class="sectionhead"><small id="atiPageInfo">Yopiq maydonchalar</small><button id="atiMore" disabled>Davom ettirish</button></div></div><aside class="glass detail" id="atiLoadDetail"><h2>Yuk tafsilotlari</h2><div class="empty">Yukni tanlang.</div></aside></div></section>
+<section id="atiTrucksPanel" class="hidden"><div class="glass filters"><div class="sectionhead" style="border:0;padding:0"><h2>Bo‘sh mashina qidirish</h2><label><input type="checkbox" id="atiDemo"> Demo (faqat sinov)</label></div><div class="ati-truck-fields"><div class="field"><label for="atiTruckFrom">Qayerdan</label><div class="inputgroup"><input id="atiTruckFrom" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="atiFromChoice" aria-expanded="false" placeholder="Shahar yoki mamlakat"><button id="atiFindFrom">Topish</button></div><div id="atiFromChoice" class="place-menu hidden" role="listbox" aria-label="ATI manzillari"></div><small id="atiFromHint">ATI manzilini tanlang</small></div><div class="field"><label for="atiTruckTo">Qayerga</label><div class="inputgroup"><input id="atiTruckTo" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="atiToChoice" aria-expanded="false" placeholder="Shahar yoki mamlakat"><button id="atiFindTo">Topish</button></div><div id="atiToChoice" class="place-menu hidden" role="listbox" aria-label="ATI manzillari"></div><small id="atiToHint">ATI manzilini tanlang</small></div><label class="field">Kuzov turi<select id="atiTruckBody"><option value="">Hammasi</option></select></label><label class="field">Minimal yuk ko‘tarish (t)<input type="number" min="0.1" step="0.1" id="atiWeight" placeholder="22"></label><label class="field">Minimal hajm (m³)<input type="number" min="0.1" step="0.1" id="atiVolume" placeholder="82"></label><label class="field">Bo‘shash sanasi (dan)<input type="date" id="atiDateFrom"></label><label class="field">Sanagacha<input type="date" id="atiDateTo"></label><button class="primary" id="atiTruckGo">Mashinalarni qidirish</button></div><small id="atiTruckMsg" aria-live="polite">Haqiqiy transport qidiruvi uchun ATI ruxsati kerak. Demo avtomatik yoqilmaydi.</small></div>
+<div class="board" style="margin-top:14px"><div class="glass results"><div class="sectionhead"><h2>Transport natijalari</h2><small id="atiTruckCount">0 ta</small></div><div class="list" id="atiTruckList"><div class="empty">Qidiruv shartlarini kiriting.</div></div><div class="sectionhead"><button id="atiTruckPrev" disabled>Oldingi</button><small id="atiTruckPage">1-sahifa</small><button id="atiTruckNext" disabled>Keyingi</button></div></div><aside class="glass detail" id="atiTruckDetail"><h2>Transport tafsilotlari</h2><div class="empty">Mashina e’lonini tanlang.</div></aside></div></section>
+<section id="atiSettingsPanel" class="glass panel hidden"><h2>ATI.SU ulanish</h2><div class="fields" style="grid-template-columns:minmax(220px,2fr) 1fr auto"><label class="field">ATI access_token<input id="atiToken" type="password" autocomplete="off" placeholder="Access token (client secret emas)"></label><label><input type="checkbox" id="atiRemember" checked> Windowsda xavfsiz saqlash</label><button class="primary" id="atiSaveToken">Saqlash</button></div><div class="actions"><button id="atiCheck">Ulanishni tekshirish</button><button id="atiForget">Tokenni o‘chirish</button><a href="https://ati.su/developers/tokens/" target="_blank" rel="noopener noreferrer">ATI.SU tokenlar sahifasi ↗</a></div><div class="rateinfo"><div class="glass ratecard"><h2>Yuklar API</h2><div id="atiLoadStatus" class="muted">Hali tekshirilmagan</div></div><div class="glass ratecard"><h2>Mashinalar API</h2><div id="atiTruckStatus" class="muted">Hali tekshirilmagan</div></div></div><p class="muted">Har bir dispetcher o‘z tokeni bilan ishlaydi. Kalit EXE, log yoki umumiy bazaga yozilmaydi. Windows DPAPI saqlash faqat shu Windows foydalanuvchisiga bog‘langan. Yuklar faqat ruxsatli yopiq maydonchalardan olinadi.</p></section>
+<section id="searchPanel">
+<form id="searchForm" class="filters glass"><div class="fields"><label class="field">Qayerdan<input id="origin" placeholder="Masalan, Moskva" autocomplete="off"></label><label class="field">Qayerga<input id="dest" placeholder="Masalan, Toshkent" autocomplete="off"></label><label class="field">Kuzov<select id="body"><option value="all">Hammasi</option><option value="tent">Tent</option><option value="ref">Ref</option><option value="mega">Mega</option><option value="tral">Tral</option><option value="avtopoezd">Avtopoyezd</option><option value="container">Konteyner</option><option value="flatbed">Bortli</option></select></label><label class="field">Davr<select id="hours"><option value="6">6 soat</option><option value="12">12 soat</option><option value="24" selected>24 soat</option><option value="72">3 kun</option><option value="168">7 kun</option><option value="720">30 kun</option><option value="0">Barcha tarix</option></select></label><button class="primary" id="searchBtn" type="submit">Qidirish</button></div><div class="extras"><input type="text" id="keyword" placeholder="Yuk turi yoki kalit so‘z"><label id="nearLabel" class="hidden"><input type="checkbox" id="near"> Yaqin / manzili noma’lum</label><button type="button" id="reset">Filtrlarni tozalash</button></div></form>
+<div class="board" style="margin-top:14px"><div class="glass results"><div class="sectionhead"><h2 id="resultsTitle">E’lonlar</h2><small id="count">0 ta</small></div><div class="list" id="list"></div><div class="pager"><small id="tgLocalPageInfo">Sahifa 1 / 1</small><button id="tgLocalPrev" disabled>← Oldingi</button><button id="tgLocalNext" disabled>Keyingi →</button></div></div><aside class="glass detail" id="detail"><h2>E’lon tafsilotlari</h2><div class="empty"><strong>E’lonni tanlang</strong><span>Asl xabar, aloqa va yo‘nalish shu yerda ko‘rinadi.</span></div></aside></div></section>
+<section class="glass groupbox hidden" id="groupsPanel"><div class="groupbar"><button class="primary" id="connect">Ulanish</button><button id="disconnect">Uzish</button><button id="login2">Telegramga kirish</button></div><p class="muted" style="margin-top:14px">Faqat o‘qishga ruxsat etilgan logistika guruhlari va kanallarni tanlang. Dastur xabar yubormaydi.</p><div class="groupbar" style="margin-top:12px"><input id="groupFilter" placeholder="Guruh nomini qidirish" style="max-width:300px"><button id="allGroups">Ko‘rinayotganlarni belgilash</button><button id="clearGroups">Tanlovni tozalash</button><span id="gSelected" class="muted"></span></div><div class="group-list" id="groupList"></div><div class="groupbar"><select id="scanHours"><option value="6">6 soat</option><option value="24" selected>24 soat</option><option value="72">3 kun</option><option value="168">7 kun</option><option value="720">30 kun</option></select><button class="primary" id="scan">Tarixni yuklash</button><button id="live">Jonli kuzatish</button><button id="cancel">To‘xtatish</button></div><div id="logs"></div></section>
+<section id="ratesPanel" class="glass panel hidden"><h2>Yo‘nalish bo‘yicha e’lon narxlari</h2><div class="fields"><label class="field">Qayerdan<input id="rateOrigin" placeholder="Moskva"></label><label class="field">Qayerga<input id="rateDest" placeholder="Toshkent"></label><label class="field">Kuzov<select id="rateBody"><option value="all">Hammasi</option><option value="tent">Tent</option><option value="ref">Ref</option><option value="mega">Mega</option></select></label><button class="primary" id="rateGo">Hisoblash</button></div><small>Oxirgi 30 kun · faqat aniq yo‘nalishdagi e’lonlar. Valyutalar va yuk/mashina stavkalari alohida. Bozor kafolati emas.</small><div id="rateResults" class="rateinfo"></div></section>
+<section id="templatesPanel" class="hidden">
+ <div class="template-source glass"><div><strong id="templateSourceLabel">Yangi shablon</strong><div id="templateSourceMeta" class="muted" style="margin-top:4px">Yukdan shablon oching yoki maydonlarni qo‘lda to‘ldiring.</div></div><a class="hidden" id="templateSourceLink" target="_blank" rel="noopener noreferrer">Manbani ochish ↗</a></div>
+ <div class="template-grid">
+  <div class="glass template-form">
+   <div class="sectionhead"><h2>Yuk ma’lumotlari</h2><div class="template-tools"><label for="templateLang">Til</label><select id="templateLang"><option value="ru" selected>Русский</option><option value="uz">O‘zbekcha</option></select></div></div>
+   <div class="template-form-grid">
+    <label class="field">Qayerdan<input id="templateOrigin" placeholder="🇷🇺 Москва" maxlength="140"></label>
+    <label class="field">Qayerga<input id="templateDest" placeholder="🇺🇿 Ташкент" maxlength="140"></label>
+    <label class="field">Yuk nomi<input id="templateCargo" placeholder="Оборудование" maxlength="200"></label>
+    <label class="field">Kuzov<input id="templateBody" placeholder="Тент / Реф" maxlength="200"></label>
+    <label class="field">Og‘irlik, t<input id="templateWeight" placeholder="22" maxlength="40"></label>
+    <label class="field">Hajm, m³<input id="templateVolume" placeholder="82" maxlength="40"></label>
+    <label class="field">Yuklash sanasi<input id="templateDate" placeholder="21.12.2026" maxlength="80"></label>
+    <label class="field">Mashina soni<input id="templateCount" placeholder="1" maxlength="40"></label>
+    <label class="field">Yuklash usuli<input id="templateLoading" placeholder="Masalan: боковая / задняя" maxlength="160"></label>
+    <label class="field">Masofa, km<input id="templateDistance" placeholder="5031" maxlength="40"></label>
+    <label class="field wide">Stavka<input id="templateRate" placeholder="Masalan: 4 300 USD" maxlength="300"></label>
+    <div class="wide template-tools"><button type="button" id="templateOriginalRate" disabled>Asl stavka</button><button type="button" id="templateUsdRate" disabled>USD hisobida</button></div>
+    <label class="field">Avans, %<input id="templateAdvance" placeholder="50" maxlength="40"></label>
+    <label class="field">Harorat, °C<input id="templateTemperature" placeholder="+2 … +4" maxlength="60"></label>
+    <label class="field wide">Dispetcher aloqa raqami / Telegram<input id="templateContact" placeholder="+998 ... yoki @username" maxlength="140" autocomplete="off"></label>
+    <label class="field wide">Qo‘shimcha izoh<textarea id="templateNote" rows="3" placeholder="Yuklash turi, to‘lov sharti va boshqa ma’lumotlar" maxlength="600"></textarea></label>
+   </div>
+   <div class="template-tools"><button id="templateNew" type="button">Yangi shablon</button><button id="templateBack" type="button">Yuklarga qaytish</button></div>
+  </div>
+  <div class="glass template-preview">
+   <div class="sectionhead"><h2>Tayyor e’lon</h2><small id="templateChars">0 belgi</small></div>
+   <textarea id="templateOutput" rows="16" readonly aria-label="Tayyor yuk shabloni" placeholder="Marshrutni kiriting…"></textarea>
+   <div class="actions"><button class="primary" id="templateCopy" type="button" disabled>Shablonni nusxalash</button><small id="templateCopyStatus" aria-live="polite"></small></div>
+   <small class="muted">Manba kontaktlari avtomatik ko‘chirilmaydi. E’lonni ulashish ruxsatini, stavka va yuk aktualligini tekshiring. Dastur Telegramga o‘zi xabar yubormaydi.</small>
+  </div>
+ </div>
+</section>
+<section id="importPanel" class="glass panel hidden"><h2>Matnni tahlil qilish</h2><p class="muted">Telegramdan nusxalangan e’lon yoki bir nechta e’lonni kiriting. Har birining turi va yo‘nalishini tekshiring.</p><textarea id="importText" rows="12" placeholder="E’lon matni..."></textarea><div class="actions"><button class="primary" id="parseGo">Tahlil qilish</button><button id="saveImport">Bazaga qo‘shish</button></div><div id="importResults"></div></section>
+<section id="authPanel" class="sub-pane hidden"></section><section id="plansPanel" class="sub-pane hidden"></section><section id="mySubscriptionPanel" class="sub-pane hidden"></section><section id="subscriptionAdminPanel" class="sub-pane hidden"></section></main></div><div id="subOverlay" class="sub-overlay hidden"><div id="subDialog" class="sub-dialog" role="dialog" aria-modal="true"></div></div><div class="toast hidden" id="toast" role="status"></div>
+<div id="fullLoading" class="full-loading hidden" role="dialog" aria-modal="true" aria-labelledby="fullLoadTitle">
+<div class="loading-window"><div class="load-spinner" aria-hidden="true"></div><h2 id="fullLoadTitle">ATI.SU yuklari yuklanmoqda</h2><p id="fullLoadPhase" aria-live="polite">API bilan bog‘lanmoqda…</p>
+<div class="loading-metrics"><div class="loading-metric"><small>API’dan olindi</small><strong id="fullReceived">0</strong></div><div class="loading-metric"><small>Tekshirildi</small><strong id="fullChecked">0</strong></div><div class="loading-metric"><small>Mos yuklar</small><strong id="fullMatched">0</strong></div></div>
+<div class="loading-track" role="progressbar" aria-label="Yuklar tekshiruvi"><div id="fullFill" class="loading-fill indeterminate"></div></div><div class="loading-info"><span id="fullPercent">Hisoblanmoqda…</span><span id="fullTotal">Jami: —</span></div>
+<div class="loading-time"><span>O‘tgan vaqt</span><strong id="fullElapsed">00:00</strong></div><div class="loading-time"><span>Taxminiy qolgan vaqt</span><strong id="fullETA">Hisoblanmoqda…</strong></div><p id="fullHint">Birinchi sahifa tekshirilgach, tezlik bo‘yicha taxmin yangilanadi.</p>
+<div class="loading-actions"><button id="fullStop">To‘xtatish</button><button class="primary" id="fullBackground">Fonda davom ettirish</button></div></div></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+const fmt=n=>Number(n||0).toLocaleString('ru-RU');const names={cargo:'Yuk',truck:'Mashina',other:'Aniqlanmagan'};
+const types={tent:'Tent',ref:'Ref',mega:'Mega',tral:'Tral',avtopoezd:'Avtopoyezd',flatbed:'Bortli',container:'Konteyner'};
+let view='dashboard',selected=new Set(),groupData=[],groupSig='',initialized=false,lastState={},seq=0,lastResult=[],active=null,toastTimer,tgRows=[],tgPossible=[],tgPage=1,stateBusy=false;
+async function api(path,data){const controller=new AbortController();let timer=setTimeout(()=>controller.abort(),90000);try{let r=await fetch(path,{...(data===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}),signal:controller.signal});let j=await r.json();if(!r.ok||j.error){let e=new Error(j.error||'Xato');e.code=j.code||'error';if(typeof window!=='undefined'&&window.LFSubscriptions&&path!=='license')window.LFSubscriptions.protectedError(e);throw e;}return j}catch(e){if(e.name==='AbortError')throw new Error('So‘rov vaqti tugadi. API holatini tekshiring.');throw e}finally{clearTimeout(timer)}}
+function notice(s){$('toast').textContent=s;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),5000)}
+async function act(action,extra={}){try{await api('action',{action,...extra});await state();return true}catch(e){notice(e.message);return false}}
+const labels={dashboard:['Dashboard','Logistika ish maydoni'],atiVerified:['ATI.SU · Tekshirilgan yuklar','Joriy sessiyada ishonch mezonidan o‘tgan e’lonlar'],atiLoads:['ATI.SU · Yuklar','ATI tokeniga ruxsatli yopiq maydonchalar · yo‘nalishni filtrlang'],atiTrucks:['ATI.SU · Mashinalar','Bo‘sh transport · tekshirilgan kompaniyalar'],atiSettings:['ATI.SU · Sozlamalar','Token va mustaqil API holatlari'],cargo:['Yuklar','Tashish uchun yuk e’lonlarini toping.'],truck:['Bo‘sh mashinalar','Faqat transport takliflari. Yuk so‘rovlari chiqarilmaydi.'],other:['Aniqlanmagan','Yo‘nalishi yoki turi ishonchli aniqlanmagan e’lonlar.'],fav:['Saralanganlar','Saqlab qo‘yilgan e’lonlar.'],rates:['Stavkalar','E’lonlardan hisoblangan narxlar.'],groups:['Telegram guruhlari','Tarix va jonli kuzatishni boshqaring.'],templates:['Shablonlar','Yukdan tayyor e’lon yarating va nusxalang.'],import:['Matn importi','E’lonlarni qo‘lda tahlil qiling.']};
+function change(v){
+ if(typeof window!=='undefined'&&window.LFSubscriptions){
+  if(!window.LFSubscriptions.beforeChange(v))return;
+  if(window.LFSubscriptions.isSub(v)){window.LFSubscriptions.show(v);return}
+  for(const p of ['auth','plans','mySubscription','subscriptionAdmin'])$(p+'Panel').classList.add('hidden');
+  $('fxContainer').classList.remove('hidden');$('refresh').classList.remove('hidden');
+ }
+ if(v!==view){seq++;if(typeof placePickers!=='undefined')for(const p of Object.values(placePickers))stopPlaces(p)}
+ view=v;$('title').textContent=labels[v][0];$('subtitle').textContent=labels[v][1];
+ document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x.dataset.view===v));
+ const ati=v.startsWith('ati'),editor=v==='templates',home=v==='dashboard';
+ if(ati) $('navATI').open=true;else if(['cargo','truck','other','groups','import'].includes(v)) $('navTG').open=true;
+ if(typeof window!=='undefined'&&window.truckScene)window.truckScene.setActive(home&&!document.hidden);
+ $('toGroups').classList.toggle('hidden',home||editor);$('tgStats').classList.toggle('hidden',ati||editor||home);$('atiStats').classList.toggle('hidden',!ati);$('progress').classList.toggle('hidden',ati||editor||home);
+ for(const p of ['atiLoads','atiTrucks','atiSettings','atiVerified'])$(p+'Panel').classList.toggle('hidden',p!==v);
+ const panel=['groups','rates','import','templates','dashboard'].includes(v)?v:'search';
+ for(const p of ['search','groups','rates','import','templates','dashboard'])$(p+'Panel').classList.toggle('hidden',ati||p!==panel);
+ $('nearLabel').classList.toggle('hidden',v!=='truck');if(v!=='truck')$('near').checked=false;
+ if(home){updateDashboard(lastState);return}
+ if(v==='atiVerified'){pollVerified(true);return}
+ if(ati){if(v==='atiLoads'&&lastState.ati?.configured){if(!atiLoaded)loadATI('refresh');else pollATI(true)}return}
+ if(editor){renderTemplate();return}
+ if(v==='groups')renderGroups();else if(v==='rates'){$('rateOrigin').value=$('origin').value;$('rateDest').value=$('dest').value;$('rateBody').value=$('body').value==='all'?'all':$('body').value}else if(v!=='import'){active=null;search()}
+}
+function params(){return{kind:view,origin:$('origin').value,dest:$('dest').value,body:$('body').value,hours:Number($('hours').value),keyword:$('keyword').value,near:$('near').checked}}
+async function search(){if(!['cargo','truck','other','fav'].includes(view))return;const id=++seq;$('searchBtn').disabled=true;$('count').textContent='Qidirilmoqda…';try{const res=await api('search',params());if(id!==seq)return;lastResult=[...res.rows,...res.possible];tgRows=res.rows;tgPossible=res.possible;tgPage=1;render(tgRows,tgPossible)}catch(e){if(id===seq)notice(e.message)}finally{if(id===seq)$('searchBtn').disabled=false}}
+function route(r){return (r.origin||'Noma’lum')+' → '+(r.dest||'Noma’lum')}
+function stamp(r){return new Date(r.stamp*1000).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}
+function item(r,possible){let d=el('div','ad');d.tabIndex=0;d.setAttribute('role','button');let a=el('div'),b=el('div');a.append(el('div','route',route(r)),el('div','meta',stamp(r)+' · '+r.grp));let t=el('div','tags');t.append(el('span','tag '+r.kind,names[r.kind]||r.kind));for(let x of r.bodies)t.append(el('span','tag',types[x]||x));if(r.weight)t.append(el('span','tag',r.weight+' t'));if(r.volume)t.append(el('span','tag',r.volume+' m³'));if(possible)t.append(el('span','tag','Tekshirish kerak'));a.append(t);b.append(el('div','rate',r.display_rate||r.rate||'Stavka yo‘q'));if(r.phone)b.append(el('div','meta','Telefon mavjud'));d.append(a,b);function open(){document.querySelectorAll('.ad').forEach(x=>x.classList.remove('selected'));d.classList.add('selected');showDetail(r)}d.onclick=open;d.onkeydown=e=>{if(e.key==='Enter')open()};return d}
+function render(rows,possible){const l=$('list');l.replaceChildren();$('count').textContent=fmt(rows.length)+' ta'+(possible.length?' + '+possible.length+' ehtimoliy':'');if(!rows.length){let d=el('div','empty');d.append(el('strong','','Mos e’lon topilmadi'),el('span','','Davrni kengaytiring yoki Telegram tarixini yuklang.'));l.append(d)}
+const pages=Math.max(1,Math.ceil((rows.length+possible.length)/60));tgPage=Math.min(pages,Math.max(1,tgPage));const start=(tgPage-1)*60,end=start+60;
+for(const r of rows.slice(start,end))l.append(item(r,false));const nearPage=possible.slice(Math.max(0,start-rows.length),Math.max(0,end-rows.length));if(nearPage.length){l.append(el('div','sectionhead','Ehtimoliy mashinalar · alohida tekshiring'));for(const r of nearPage)l.append(item(r,true))}$('tgLocalPageInfo').textContent='Sahifa '+tgPage+' / '+pages;$('tgLocalPrev').disabled=tgPage<=1;$('tgLocalNext').disabled=tgPage>=pages;if(!active||!lastResult.some(x=>x.chat===active.chat&&x.mid===active.mid)){$('detail').replaceChildren(el('h2','','E’lon tafsilotlari'),el('div','empty','E’lonni tanlang.'));active=null}}
+$('tgLocalPrev').onclick=()=>{tgPage--;render(tgRows,tgPossible);$('list').scrollTop=0};$('tgLocalNext').onclick=()=>{tgPage++;render(tgRows,tgPossible);$('list').scrollTop=0};
+function button(txt,fn,primary=false){let b=el('button',primary?'primary':'',txt);b.onclick=fn;return b}
+function showDetail(r){active=r;const d=$('detail');d.replaceChildren(el('h2','',route(r)),el('div','meta',stamp(r)+' · '+r.grp));const tags=el('div','tags');tags.append(el('span','tag '+r.kind,names[r.kind]||r.kind));if(r.rate)tags.append(el('span','tag',r.display_rate||r.rate));d.append(tags);if(r.fx_note)d.append(el('small','muted',r.fx_note));if(r.why)d.append(el('p','meta',r.why));if(r.phone)d.append(el('p','contact',r.phone));if(r.user)d.append(el('p','contact',r.user));d.append(el('pre','',r.text));let a=el('div','actions');if(r.link&&/^https:\/\/t\.me\//.test(r.link)){let link=el('a','','Telegramda ochish ↗');link.href=r.link;link.target='_blank';link.rel='noopener noreferrer';a.append(link)}if(r.phone)a.append(button('Telefonni nusxalash',()=>navigator.clipboard.writeText(r.phone).then(()=>notice('Nusxalandi')).catch(()=>notice('Telefonni matndan nusxalang.'))));if(r.kind==='cargo'&&r.origin&&r.dest)a.append(button('Shablon qilish',()=>openTemplate(r,'tg')));if(r.kind==='cargo'&&r.origin&&r.dest)a.append(button('Mos mashina qidirish',()=>{$('origin').value=r.origin;$('dest').value=r.dest;$('body').value=r.bodies.length===1?r.bodies[0]:'all';change('truck')},true));if(r.kind==='truck'&&r.origin)a.append(button('Mos yuk qidirish',()=>{$('origin').value=r.origin;$('dest').value=r.dest;$('body').value=r.bodies.length===1?r.bodies[0]:'all';change('cargo')},true));a.append(button(r.favorite?'Saqlangan ✓':'☆ Saqlash',async()=>{if(await act('favorite',{chat:r.chat,mid:r.mid,favorite:!r.favorite})){r.favorite=r.favorite?0:1;showDetail(r);if(view==='fav')search()}}));d.append(a)}
+function renderGroups(){const f=$('groupFilter').value.toLocaleLowerCase();let list=$('groupList');list.replaceChildren();for(const [id,title] of groupData){if(f&&!title.toLocaleLowerCase().includes(f))continue;let row=el('label','group-row');let c=el('input');c.type='checkbox';c.checked=selected.has(id);c.onchange=()=>{c.checked?selected.add(id):selected.delete(id);$('gSelected').textContent=selected.size+' ta tanlangan'};row.append(c,el('span','',title));list.append(row)}if(!list.children.length)list.append(el('div','empty','Guruhlar yuklanmagan yoki qidiruvga mos emas.'));$('gSelected').textContent=selected.size+' ta tanlangan'}
+function updateFX(fx){
+ if(!fx)return;
+ let label=fx.available?'CBU · 1 USD ≈ '+Number(fx.rub_per_usd).toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2})+' RUB · '+fx.date+(fx.status==='cached'||fx.status==='refreshing'?' · saqlangan kurs':''):(fx.status==='refreshing'||fx.status==='idle'?'CBU kursi olinmoqda…':'CBU kursi olinmadi. Asl RUB qiymati ko‘rsatiladi.');
+ $('fxStatus').textContent=label;$('fxRefresh').disabled=fx.status==='refreshing';
+}
+$('fxRefresh').onclick=async()=>{try{updateFX(await api('fx',{}))}catch(e){notice(e.message)}};
+async function state(){if(stateBusy)return;stateBusy=true;try{const s=await api('state');const previousFX=lastState.fx;lastState=s;if(typeof window!=='undefined'&&window.LFSubscriptions)window.LFSubscriptions.update(s.license,s.ui_preferences);updateDashboard(s);updateFX(s.fx);if(previousFX&&s.fx&&(previousFX.rub_per_usd!==s.fx.rub_per_usd||previousFX.date!==s.fx.date)&&['cargo','truck','fav'].includes(view))search();updateATIState(s.ati);for(const [id,key] of [['nCargo','cargos'],['nTruck','trucks'],['nTotal','total'],['nGroups','groups_count']])$(id).textContent=fmt(s[key]);$('conn').textContent=s.status;$('dot').classList.toggle('online',s.status.startsWith('LIVE')||s.status.startsWith('Ulandi'));$('progress').textContent=s.progress;$('logs').textContent=s.logs.join('\n');$('scan').disabled=s.scanning||s.busy;$('loginBtn').disabled=s.login_busy||s.busy;$('login2').disabled=s.login_busy||s.busy;const sig=JSON.stringify(s.groups);if(sig!==groupSig){groupSig=sig;groupData=s.groups;if(!initialized&&groupData.length){selected=new Set(s.selected);initialized=true}if(view==='groups')renderGroups()}}catch(e){$('progress').textContent='Mahalliy dastur bilan aloqa uzildi.'}finally{stateBusy=false}}
+$('nav').onclick=e=>{let b=e.target.closest('[data-view]');if(b)change(b.dataset.view)};$('toGroups').onclick=()=>change('groups');$('refresh').onclick=()=>{state();if(view==='atiLoads')loadATI('refresh');else if(view==='atiTrucks')searchATITruck(atiTruckPage);else if(view==='atiSettings')checkATI();else if(view==='atiVerified')refreshVerified();else if(view==='dashboard')updateDashboard(lastState);else if(view==='templates')renderTemplate();else search()};$('searchForm').onsubmit=e=>{e.preventDefault();active=null;search()};$('reset').onclick=()=>{$('origin').value=$('dest').value=$('keyword').value='';$('body').value='all';$('hours').value='24';$('near').checked=false;active=null;search()};$('loginBtn').onclick=$('login2').onclick=()=>act('login');$('connect').onclick=()=>act('connect');$('disconnect').onclick=()=>act('disconnect');$('cancel').onclick=()=>act('cancel');$('groupFilter').oninput=renderGroups;$('allGroups').onclick=()=>{const f=$('groupFilter').value.toLocaleLowerCase();groupData.filter(x=>x[1].toLocaleLowerCase().includes(f)).forEach(x=>selected.add(x[0]));renderGroups()};$('clearGroups').onclick=()=>{selected.clear();renderGroups()};$('scan').onclick=()=>act('scan',{ids:[...selected],hours:Number($('scanHours').value)});$('live').onclick=()=>act('select',{ids:[...selected]});$('exitBtn').onclick=async()=>{if(confirm('Truck Finder dasturini yopasizmi?')&&await act('exit'))document.body.replaceChildren(el('div','empty','Dastur yopildi. Brauzer oynasini yoping.'))};
+$('rateGo').onclick=async()=>{try{let x=await api('rates',{origin:$('rateOrigin').value,dest:$('rateDest').value,body:$('rateBody').value});let d=$('rateResults');d.replaceChildren();if(!x.rates.length)d.append(el('p','muted','Tasdiqlangan valyutali e’lon narxlari topilmadi.'));for(let r of x.rates){let c=el('div','glass ratecard');c.append(el('span','tag '+r.kind,names[r.kind]+' · '+r.currency),el('h2','',r.usd?'≈ '+r.usd.median+' USD':fmt(r.median)+' '+r.currency),el('small','','Median · '+r.n+' ta e’lon'),el('div','meta','Min–max: '+fmt(r.min)+' – '+fmt(r.max)+' '+r.currency),el('div','meta','O‘rtacha: '+fmt(Math.round(r.mean))+' '+r.currency));if(r.usd)c.append(el('div','meta','Asl median: '+fmt(r.median)+' RUB'),el('div','meta','≈ Min–max: '+r.usd.min+' – '+r.usd.max+' USD'),el('div','meta','≈ O‘rtacha: '+r.usd.mean+' USD'));if(r.fx_note)c.append(el('small','muted',r.fx_note));d.append(c)}}catch(e){notice(e.message)}};
+$('parseGo').onclick=async()=>{try{let x=await api('parse',{text:$('importText').value});let d=$('importResults');d.replaceChildren();if(!x.parts.length)d.append(el('p','muted','Oddiy logistika e’lonlari topilmadi.'));for(let p of x.parts){let c=el('div','ad');let a=el('div');a.append(el('div','route',route(p)),el('div','meta',p.text.slice(0,170)));c.append(a,el('span','tag '+p.kind,names[p.kind]||'Aniqlanmagan'));d.append(c)}}catch(e){notice(e.message)}};$('saveImport').onclick=async()=>{if(await act('import',{text:$('importText').value}))notice('Tahlil qilingan matn bazaga qo‘shildi.')};
+
+// ATI.SU interface: independent lists, explicit demo, no contact/token logging.
+let atiLoaded=false,atiBusy=false,atiTruckBusy=false,catalogLoaded=false,atiTruckPage=1,atiTruckQuery=null,atiSelected={from:null,to:null},atiTruckRows=[],atiLoadRows=[],atiBodyList=[],atiPollBusy=false,atiRenderSig='',atiLoadSelected=null,atiScanRunning=false,atiGeneration=0,atiMatchedBodies=[],atiLoadCenters={from:null,to:null},atiAppliedFilters=null,atiOverlayRequested=false,atiLoadingCatalogLoaded=false,atiPollPending=false,atiFilterVersion=0,atiLoadRateNode=null,atiLoadFXNode=null,atiLoadPage=1,atiLastPoll=0,atiAutoAt=Date.now();
+function observeScan(scanning){if(atiScanRunning&&!scanning)atiAutoAt=Date.now();atiScanRunning=!!scanning}
+function updateATIState(s){if(!s)return;if(!s.configured||['unauthorized','no_token'].includes(s.loads?.code))resetVerified();if(templateSource?.kind==='ati'&&(!s.configured||['unauthorized','no_token'].includes(s.loads?.code)))clearTemplate(true);observeScan(s.scanning);$('atiLoadCount').textContent=fmt(s.cached_loads);$('atiScanned').textContent=fmt(s.scanned)+' / '+fmt(s.total);$('atiNew').textContent=fmt(s.new_count);$('atiConnected').textContent=!s.configured?'Ulanmagan':s.scanning?'Tekshirilmoqda':s.loads.code==='ok'?'Yuklar API OK':s.loads.code==='idle'?'Token bor':s.loads.code==='paused'?'To‘xtatilgan':'API holatini oching';$('atiConnected').className='n '+(s.configured&&(s.loads.code==='ok'||s.scanning)?'status-good':'status-bad');$('atiLoadStatus').textContent=s.loads.message;$('atiTruckStatus').textContent=s.trucks.message;$('atiLoadStatus').className=s.loads.code==='ok'?'status-good':'muted';$('atiTruckStatus').className=s.trucks.code==='ok'?'status-good':'muted';if(s.configured&&!catalogLoaded&&!catalogLoading&&Date.now()-catalogAttempt>180000){getATIBodies().catch(()=>{})}}
+let catalogLoading=false,catalogAttempt=0,catalogPromise=null;
+function bodyLabel(n){const names={'тентованный':'Tent','тент':'Tent','рефрижератор':'Ref','изотермический':'Izoterm','контейнер':'Konteyner','контейнеровоз':'Konteynerovoz','бортовой':'Bortli','трал':'Tral','автопоезд':'Avtopoyezd','фургон':'Furgon','мега':'Mega'};return names[String(n).toLowerCase()]||n}
+async function getATIBodies(){if(catalogLoaded)return;if(catalogPromise)return catalogPromise;catalogLoading=true;catalogAttempt=Date.now();catalogPromise=(async()=>{try{let r=await api('ati',{action:'catalog'});atiBodyList=r.bodies;for(const id of ['atiLoadBody','atiTruckBody']){let d=$(id),old=[...d.selectedOptions].map(o=>o.value);d.replaceChildren(el('option','','Hammasi'));d.firstChild.value='';for(const v of r.bodies){let o=el('option','',bodyLabel(v.name));o.title=v.name;o.value=String(v.id);d.append(o);o.selected=old.includes(o.value)}if(!d.value)d.value=''}catalogLoaded=true;$('atiCatalogRetry').classList.add('hidden');const choices=$('atiBodyChoices');choices.replaceChildren();for(const v of r.bodies){const label=el('label');const box=el('input');box.type='checkbox';box.name='cargoBody';box.value=String(v.id);label.append(box,el('span','',bodyLabel(v.name)));choices.append(label)}loadLoadingCatalog()}catch(e){$('atiBodyChoices').replaceChildren(el('small','filter-note','Kuzov lug‘ati olinmadi: '+e.message+'. Kuzov tanlanmasa barcha turlari qidiriladi.'));$('atiCatalogRetry').classList.remove('hidden');throw e}finally{catalogLoading=false;catalogPromise=null}})();return catalogPromise}
+async function loadLoadingCatalog(){if(atiLoadingCatalogLoaded)return;try{let r=await api('ati',{action:'loading_catalog'});let d=$('atiLoadLoading');d.replaceChildren(el('option','','Hammasi'));d.firstChild.value='';for(const v of r.types||[]){let o=el('option','',v.name);o.value=String(v.id);d.append(o)}atiLoadingCatalogLoaded=!!r.types?.length;$('atiLoadingHint').textContent=atiLoadingCatalogLoaded?'ATI ma’lumotnomasi':'Usullar lug‘ati bo‘sh.'}catch(e){$('atiLoadingHint').textContent='Yuklash lug‘ati olinmadi: '+e.message}}
+function clearATI(){resetVerified();for(const p of Object.values(placePickers))stopPlaces(p);if(templateSource?.kind==='ati')clearTemplate(true);atiGeneration++;atiFilterVersion++;atiLoadPage=1;atiAppliedFilters=null;$('atiLocalPageInfo').textContent='Sahifa 1 / 1';$('atiLocalPrev').disabled=$('atiLocalNext').disabled=true;$('atiRoutesInfo').textContent='';atiLoadCenters={from:null,to:null};atiLoadingCatalogLoaded=false;hideLoading();atiMatchedBodies=[];atiLoaded=false;atiRenderSig='';atiLoadSelected=null;atiScanRunning=false;catalogLoaded=false;catalogAttempt=0;atiBodyList=[];atiSelected={from:null,to:null};atiTruckRows=[];atiLoadRows=[];for(const id of ['atiLoadList','atiTruckList'])$(id).replaceChildren(el('div','empty','ATI.SU ga ulaning.'));for(const id of ['atiLoadDetail','atiTruckDetail'])$(id).replaceChildren(el('h2','','E’lon tafsilotlari'),el('div','empty','E’lonni tanlang.'));$('atiMore').disabled=true;$('atiTruckPrev').disabled=$('atiTruckNext').disabled=true;$('atiLoadMsg').textContent='Token holatini tekshiring.';$('atiTruckMsg').textContent='Haqiqiy transport uchun API ruxsati kerak.'}
+async function saveATI(clear=false){let token=$('atiToken').value.trim();if(!clear&&!token){notice('ATI access_token kiriting.');return}if(clear&&!confirm('ATI tokeni va shu sessiyadagi ATI natijalari o‘chirilsinmi?'))return;$('atiSaveToken').disabled=$('atiForget').disabled=true;try{await api('ati',{action:'settings',token:clear?'':token,remember:$('atiRemember').checked,clear});$('atiToken').value='';clearATI();await state();notice(clear?'ATI tokeni o‘chirildi.':'Token xavfsiz saqlandi. Yuklar yuklanmoqda.');if(!clear){change('atiLoads');loadATI('refresh')}}catch(e){notice(e.message)}finally{$('atiSaveToken').disabled=$('atiForget').disabled=false}}
+async function checkATI(){$('atiCheck').disabled=true;try{const r=await api('ati',{action:'check'});updateATIState(r);notice('Yuklar va mashinalar API holatlari alohida tekshirildi.');if(!r.scanning){atiLoaded=false;atiRenderSig='';}}catch(e){notice(e.message)}finally{$('atiCheck').disabled=false}}
+const loadParams=()=>({action:'loads',origin:$('atiLoadFrom').value,dest:$('atiLoadTo').value,scope:$('atiScope').value||'all',body_ids:[...$('atiBodyChoices').querySelectorAll('input:checked')].map(x=>Number(x.value)),body_id:$('atiLoadBody').value,keyword:$('atiKeyword').value,
+origin_radius:$('atiFromRadius').value,dest_radius:$('atiToRadius').value,origin_center:atiLoadCenters.from,dest_center:atiLoadCenters.to,weight_min:$('atiLoadWeightMin').value,weight_max:$('atiLoadWeightMax').value,volume_min:$('atiLoadVolumeMin').value,volume_max:$('atiLoadVolumeMax').value,
+date_from:$('atiLoadDateFrom').value,date_to:$('atiLoadDateTo').value,recent_hours:$('atiLoadRecent').value,loading_id:$('atiLoadLoading').value,load_type:$('atiLoadType').value,payment:$('atiPayment').value,distance_min:$('atiDistanceMin').value,distance_max:$('atiDistanceMax').value,direct:$('atiDirect').checked,round_trip:$('atiRoundTrip').checked,hide_permanent:$('atiHidePermanent').checked,hide_team:$('atiHideTeam').checked,length_max:$('atiLengthMax').value,width_max:$('atiWidthMax').value,height_max:$('atiHeightMax').value,company:$('atiCompany').value});
+const placePickers={};
+function picker(kind,side){
+ const key=kind+side,T=side==='from'?'From':'To',prefix=kind==='load'?'atiLoad':'ati',inputId=kind==='load'?'atiLoad'+T:'atiTruck'+T;
+ return placePickers[key]||= {kind,side,input:$(inputId),menu:$(prefix+T+'Choice'),hint:$(prefix+T+'Hint'),button:$(kind==='load'?'atiLoadFind'+T:'atiFind'+T),seq:0,timer:null,items:[],active:-1,busy:false,pending:false};
+}
+function picked(p){return (p.kind==='load'?atiLoadCenters:atiSelected)[p.side]}
+function closePlaces(p){p.menu.classList.add('hidden');p.input.setAttribute('aria-expanded','false');p.active=-1}
+function stopPlaces(p){clearTimeout(p.timer);p.seq++;p.pending=false;p.items=[];closePlaces(p)}
+function openPlaces(p){p.menu.classList.remove('hidden');p.input.setAttribute('aria-expanded','true')}
+function routeReady(){return ['from','to'].every(side=>{const p=picker('load',side);return !p.input.value.trim()||picked(p)?.name===p.input.value.trim()})}
+function clearLoadDisplay(message){
+ atiFilterVersion++;atiAppliedFilters=null;atiLoadSelected=null;atiLoadRows=[];atiRenderSig='';atiLoadPage=1;
+ emptyATI($('atiLoadList'),message);$('atiResultCount').textContent='—';$('atiRoutesInfo').textContent='';$('atiLocalPageInfo').textContent='Sahifa 1 / 1';
+ $('atiLocalPrev').disabled=$('atiLocalNext').disabled=true;$('atiLoadDetail').replaceChildren(el('h2','','Yuk tafsilotlari'),el('div','empty','Yukni tanlang.'));
+}
+function choosePlace(p,c){
+ stopPlaces(p);
+ if(p.kind==='truck'){setCity(p.side,c);return}
+ atiLoadCenters[p.side]=c;p.input.value=c.name;
+ p.hint.textContent=[c.type===0?'Mamlakat':c.type===1?'Viloyat':'Shahar',c.region!==c.name?c.region:'',c.country_name!==c.name?c.country_name:''].filter(Boolean).join(' · ');
+ if(c.type!==2){const id='ati'+(p.side==='from'?'From':'To')+'Radius';$(id).value=''}
+ clearLoadDisplay('Tanlangan yo‘nalish tekshirilmoqda…');
+ if(routeReady())loadATI('filter');
+}
+function drawPlaces(p,items,message=''){
+ p.items=items;p.active=-1;p.menu.replaceChildren();openPlaces(p);
+ for(const [i,c] of items.entries()){
+  let b=el('button','place-option');b.type='button';b.setAttribute('role','option');b.setAttribute('aria-selected','false');
+  b.append(el('strong','',c.name),el('small','',(c.type===0?'Mamlakat':c.type===1?'Viloyat':'Shahar')+' · '+[c.region!==c.name?c.region:'',c.country_name!==c.name?c.country_name:''].filter(Boolean).join(', ')));
+  b.onclick=()=>choosePlace(p,c);p.menu.append(b)
+ }
+ if(message||!items.length)p.menu.append(el('div','place-message',message||'ATI lug‘atida manzil topilmadi. Boshqa yozilishini sinang.'));
+}
+async function requestPlaces(p){
+ const text=p.input.value.trim(),seq=p.seq;
+ if(text.length<2){closePlaces(p);return false}
+ if(p.busy){p.pending=true;return false}
+ p.busy=true;p.pending=false;drawPlaces(p,[],'Manzillar qidirilmoqda…');
+ const current=()=>seq===p.seq&&p.input.value.trim()===text;
+ try{
+  // Immediate public dictionary cache, then official API when needed.
+  const local=await api('ati',{action:'suggest',query:text,local_only:true});
+  if(!current())return false;
+  const nearby=local.cities||[];drawPlaces(p,nearby,nearby.length?'ATI lug‘ati tekshirilmoqda…':'ATI lug‘atidan qidirilmoqda…');
+  const data=await api('ati',{action:'suggest',query:text,full_search:true});
+  if(!current())return false;
+  drawPlaces(p,data.cities||[],data.partial?'Mahalliy lug‘at · internetni tekshiring.':'');
+  p.hint.textContent='Aniq shahar, viloyat yoki mamlakatni tanlang.';
+ }catch(e){
+  if(current())drawPlaces(p,p.items,'ATI lug‘ati: '+e.message);
+ }finally{
+  p.busy=false;if(p.pending){p.pending=false;requestPlaces(p)}
+ }
+ return false;
+}
+function inputPlace(p){
+ const store=p.kind==='load'?atiLoadCenters:atiSelected;store[p.side]=null;stopPlaces(p);
+ p.hint.textContent='Ro‘yxatdan aniq joyni tanlang.';
+ if(p.kind==='load')clearLoadDisplay('Yo‘nalish tahrirlanmoqda. Ro‘yxatdan aniq manzilni tanlang.');
+ else{atiTruckRows=[];emptyATI($('atiTruckList'),'Yo‘nalish tahrirlanmoqda. Ro‘yxatdan aniq manzilni tanlang.');$('atiTruckCount').textContent='—';$('atiTruckDetail').replaceChildren(el('h2','','Transport tafsilotlari'),el('div','empty','Mashina e’lonini tanlang.'))}
+ if(p.input.value.trim().length>=2)p.timer=setTimeout(()=>requestPlaces(p),350);
+}
+function placeKeyDown(p,e){
+ if(e.key==='Escape'){stopPlaces(p);return}
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+  e.preventDefault();if(!p.items.length){requestPlaces(p);return}
+  p.active=(p.active+(e.key==='ArrowDown'?1:-1)+p.items.length)%p.items.length;
+  [...p.menu.children].forEach((x,i)=>{x.classList.toggle('focused',i===p.active);x.setAttribute('aria-selected',String(i===p.active))});
+  p.menu.children[p.active]?.scrollIntoView?.({block:'nearest'});return
+ }
+ if(e.key==='Enter'){e.preventDefault();if(p.active>=0&&p.items[p.active])choosePlace(p,p.items[p.active]);else if(!picked(p))requestPlaces(p);else if(p.kind==='load')loadATI('filter');else searchATITruck(1)}
+}
+async function findLoadPoint(side){const p=picker('load',side);if(picked(p)?.name===p.input.value.trim())return true;await requestPlaces(p);return false}
+async function applyLoadFilters(){
+ for(const side of ['from','to']){
+  const p=picker('load',side),key=side==='from'?'From':'To',radius=$('ati'+key+'Radius').value;
+  if(p.input.value.trim()&&picked(p)?.name!==p.input.value.trim()){clearLoadDisplay('Ro‘yxatdan aniq manzilni tanlang.');findLoadPoint(side);return false}
+  if(radius){let c=picked(p);if(c?.type!==2||c.lat==null||c.lon==null){notice('Radius uchun koordinatali shahar tanlang.');return false}}
+ }
+ let q=loadParams();for(const f of ['weight','volume','distance'])if(q[f+'_min']!==''&&q[f+'_max']!==''&&Number(q[f+'_min'])>Number(q[f+'_max'])){notice('Oraliq noto‘g‘ri: minimal qiymat maksimaldan katta.');return false}
+ if(q.date_from&&q.date_to&&q.date_from>q.date_to){notice('Yuklash sanalari noto‘g‘ri.');return false}
+ atiAppliedFilters=q;atiFilterVersion++;atiLoadPage=1;return true
+}
+function showLoading(){atiOverlayRequested=true;$('fullLoading').classList.remove('hidden');$('fullLoadPhase').textContent='ATI.SU bilan bog‘lanmoqda…';$('fullFill').classList.add('indeterminate')}
+function hideLoading(){atiOverlayRequested=false;$('fullLoading').classList.add('hidden')}
+function duration(v){let sec=Math.max(0,Math.round(Number(v)||0));return String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')}
+function overlayProgress(r){
+ if(!r.scanning){hideLoading();return}
+ if(!atiOverlayRequested)return;
+ $('fullLoadPhase').textContent=r.phase||'E’lonlar tekshirilmoqda…';$('fullReceived').textContent=fmt(r.received??r.downloaded);$('fullChecked').textContent=fmt(r.scanned);$('fullMatched').textContent=fmt(r.filtered_count??r.rows.length);$('fullTotal').textContent='Jami: '+(r.total?fmt(r.total):'—');
+ $('fullElapsed').textContent=duration(r.elapsed);$('fullETA').textContent=r.eta==null?'Hisoblanmoqda…':'≈ '+duration(r.eta);
+ const target=Math.min(r.total||0,10000),p=target?Math.min(100,100*r.scanned/target):0;$('fullFill').style.width=p+'%';$('fullFill').classList.toggle('indeterminate',!r.scanned);
+ $('fullPercent').textContent=target?Math.floor(p)+'% tekshirildi':'Sahifalar olinmoqda…';
+ $('fullHint').textContent=r.phase_seconds>=10?'Joriy bosqich '+duration(r.phase_seconds)+' davom etmoqda. ATI javobi kutilmoqda; fonda davom ettirishingiz mumkin.':r.eta==null?'Birinchi sahifadan keyin vaqt taxmini hisoblanadi.':'Taxmin haqiqiy tekshiruv tezligiga qarab yangilanadi.';
+}
+function routeATI(r){return (r.origin?.name||'Noma’lum')+' → '+(r.dest?.name||'Noma’lum')}
+function regionsATI(r){return [r.origin?.region||r.origin?.country_name,r.dest?.region||r.dest?.country_name].filter(Boolean).join(' → ')}
+function paymentTerms(r){
+ const terms=[];
+ if(typeof r.prepayment==='number'&&Number.isFinite(r.prepayment)&&r.prepayment>=0&&r.prepayment<=100)terms.push(['Avans '+r.prepayment+'%','']);
+ if(r.prepayment_fuel===true)terms.push(['Avans yoqilg‘i bilan','']);
+ if(r.payment_mode==='on-unloading')terms.push(['Tushirishda to‘lov','']);
+ else if(r.payment_mode==='delayed-payment')terms.push([Number.isInteger(r.payment_delay_days)&&r.payment_delay_days>=0?'To‘lov: '+r.payment_delay_days+' bank kuni':'To‘lov: kechiktirilgan','']);
+ if(r.payment_type==='with-bargaining')terms.push(['Savdolashish mumkin','trade']);
+ else if(r.payment_type==='without-bargaining')terms.push(['Torgsiz','trade']);
+ else if(r.payment_type==='auction')terms.push(['Savdo','trade']);
+ return terms;
+}
+function fillPrice(node,r){
+ const key=JSON.stringify([r.price_cards,r.display_rate,r.rate,paymentTerms(r)]);
+ if(node._priceSig===key)return;node._priceSig=key;
+ node.replaceChildren();
+ const cards=Array.isArray(r.price_cards)?r.price_cards:[];
+ if(!cards.length)node.append(el('span','',r.display_rate||r.rate||'Stavka ko‘rsatilmagan'));
+ for(const c of cards){
+  const option=el('div','price-option'),top=el('div','price-top'),name=c.label||'Stavka';
+  top.append(el('b',c.usd?'converted':'',c.usd?'≈ $'+c.usd:c.amount+' '+c.currency),el('small','',name));
+  option.append(top);
+  if(c.usd)option.append(el('div','price-original',c.amount+' '+c.currency));
+  if(c.per_km){const km=el('div','price-km');km.append(el('span','',c.per_km.replace('.',',')+' '+c.currency+'/km'));if(c.usd_per_km)km.append(el('span','','≈ '+c.usd_per_km.replace('.',',')+' USD/km'));option.append(km)}
+  node.append(option)
+ }
+ const terms=paymentTerms(r);if(terms.length){const line=el('div','price-terms');for(const [label,cls] of terms)line.append(el('span',cls,label));node.append(line)}
+}
+function priceNode(r){const n=el('div','price-view');if(!Array.isArray(r.price_cards)||!r.price_cards.length){n.textContent=r.display_rate||r.rate||'Stavka ko‘rsatilmagan';if(paymentTerms(r).length)fillPrice(n,r)}else fillPrice(n,r);return n}
+function renderATIRow(r,kind,outside=false,target="loads"){let d=el('div','ad ati-row');d.tabIndex=0;d.setAttribute('role','button');let a=el('div');a.append(el('div','route',routeATI(r)),el('div','meta',regionsATI(r)));if(kind==='cargo')a.append(el('div','firm',r.cargo));if(outside)a.append(el('small','muted','Boshqa yo‘nalish / filtrga mos emas'));let t=el('div','tags');t.append(el('span','tag '+(r.demo?'demo-tag':kind),r.demo?'DEMO':kind==='cargo'?'Yuk':'Mashina'));if(!r.demo)t.append(el('span','tag truck','★ '+Number(r.score).toFixed(1)+' · 0 pretenziya'));for(let x of r.bodies||[])t.append(el('span','tag',x));if(r.weight!=null)t.append(el('span','tag',r.weight+' t'));if(r.date)t.append(el('span','tag',r.date));a.append(t,el('p','meta',r.firm||''));let b=el('div');b.append(priceNode(r));if(r.contact)b.append(el('div','contact',r.contact));else if(r.contact_ids?.length)b.append(el('small','','Tanlang — kontakt ko‘rsatiladi'));d.append(a,b);let open=()=>{d.parentNode.querySelectorAll('.ad').forEach(x=>x.classList.remove('selected'));d.classList.add('selected');if(kind==='cargo'){if(target==='verified')verifiedSelected=r.id;else atiLoadSelected=r.id}showATIDetail(r,kind,true,target)};d.onclick=open;d.onkeydown=e=>{if(e.key==='Enter')open()};return d}
+function emptyATI(list,text){list.replaceChildren(el('div','empty',text))}
+const diagnosticNames={not_current:'Eskirgan / stavka so‘rovi / chala',expired:'Eskirgan',rate_request:'Stavka so‘rovi',restricted:'Maxsus yuklar',incomplete:'Chala e’lon',geo_missing:'Geografiya aniqlanmadi',route:'Hudud filtridan tashqari',rating:'Reyting ≤ 4.5',claims:'Pretenziya bor',blacklist:'Qora ro‘yxat',firm_missing:'Firma ma’lumoti yetishmaydi',unverified:'Firma tasdig‘i yo‘q',risk:'Firma xavf belgisi',filters:'Boshqa filtrlardan tashqari'};
+function diagText(rec){return Object.entries(rec||{}).filter(([k,v])=>k!=='received'&&v).map(([k,v])=>(diagnosticNames[k]||k)+': '+fmt(v)).join(' · ')}
+async function pollATI(force=false){
+    if(!lastState.ati?.configured||!routeReady())return;
+    if(atiPollBusy){if(force)atiPollPending=true;return}
+    atiPollBusy=true;atiLastPoll=Date.now();const gen=atiGeneration,filterVersion=atiFilterVersion;
+    try{
+        const r=await api('ati',{...(atiAppliedFilters||loadParams()),action:'poll_loads',ui_page:atiLoadPage,ui_size:60});
+        if(gen!==atiGeneration||filterVersion!==atiFilterVersion){atiPollPending=true;return}
+        overlayProgress(r);observeScan(r.scanning);atiLoaded=atiLoaded||!!r.updated||r.scanning;
+        // Once any verified results are available, reveal them while scanning continues.
+        if(atiOverlayRequested&&(r.verified_total??r.rows.length)>0)hideLoading();
+        const other=[];atiLoadRows=[...r.rows];atiLoadPage=r.ui_page??1;const pages=r.ui_pages??1,totalMatches=r.filtered_count??r.rows.length;$('atiLocalPageInfo').textContent='Sahifa '+atiLoadPage+' / '+pages;$('atiLocalPrev').disabled=atiLoadPage<=1;$('atiLocalNext').disabled=atiLoadPage>=pages;
+        const sig=JSON.stringify([r.rows.map(x=>[x.id,x.updated,x.rate,x.display_rate,x.fx_note,x.score,x.contact]),other.map(x=>[x.id,x.updated,x.display_rate,x.fx_note,x.contact]),r.other_count,r.status.code,r.scanning,atiLoadPage]);
+        if(sig!==atiRenderSig){
+            atiRenderSig=sig;let l=$('atiLoadList');l.replaceChildren();
+            for(const x of r.rows){const node=renderATIRow(x,'cargo');if(x.id===atiLoadSelected)node.classList.add('selected');l.append(node)}
+            if(!r.rows.length){
+                const otherCount=r.other_count??r.verified_total??0;
+                const msg=otherCount?'Tanlangan shartlarga hozircha mos yuk yo‘q. '+fmt(otherCount)+' ta tekshirilgan yuk boshqa yo‘nalish yoki filtrlarda.':r.scanning?'Qidirish davom etmoqda; birinchi mos yuk kelishi bilan chiqadi.':r.status.code==='ok'?(r.received?'ATI e’lonlari olindi, ammo ishonch/sifat mezonidan o‘tgan yuk yo‘q.':'Ruxsatli yopiq maydonchalarda yuk topilmadi.'):r.status.message;
+                emptyATI(l,msg);
+                if(otherCount&&!$('atiLoadFrom').value.trim()&&!$('atiLoadTo').value.trim()){
+                    l.append(button('Barcha '+fmt(r.verified_total??otherCount)+' ta tekshirilgan yukni ko‘rish',()=>change('atiVerified'),true));
+
+                }
+            }
+            if(atiLoadSelected&&![...r.rows,...other].some(x=>x.id===atiLoadSelected)){atiLoadSelected=null;$('atiLoadDetail').replaceChildren(el('h2','','Yuk tafsilotlari'),el('div','empty','Yukni tanlang.'))}
+        }
+        const detail=[...r.rows,...other].find(x=>x.id===atiLoadSelected);
+        if(detail&&atiLoadRateNode&&atiLoadFXNode){fillPrice(atiLoadRateNode,detail);atiLoadFXNode.textContent=detail.fx_note||''}
+        $('atiResultCount').textContent=fmt(totalMatches)+' ta mos';
+        $('atiRoutesInfo').textContent=(r.route_counts||[]).length?'Barcha tekshirilgan yo‘nalishlar: '+r.route_counts.map(x=>x.origin+' → '+x.dest+': '+fmt(x.count)).join(' · '):'';
+        $('atiPageInfo').textContent=fmt(r.scanned)+' / '+fmt(r.total)+' tekshirildi · '+fmt(r.verified_total??r.rows.length)+' ishonch filtridan o‘tdi'+(r.limited?' · API 10 000 limit':'');
+        $('atiLoadMsg').textContent=r.scanning?(r.phase||'Yuklar tekshirilmoqda')+' · olindi '+fmt(r.received??r.downloaded)+' · tekshirildi '+fmt(r.scanned)+' / '+fmt(r.total)+' · topilgan '+fmt(totalMatches)+' · '+duration(r.elapsed)+' · qolgan '+(r.eta==null?'hisoblanmoqda':'≈ '+duration(r.eta)):r.status.message+(r.updated?' · '+new Date(r.updated*1000).toLocaleTimeString():'');
+        $('atiDiagnostics').textContent=diagText(r.rejections);$('atiStop').disabled=!r.scanning;
+        $('atiMore').disabled=r.scanning||!r.has_more;
+        $('atiRefresh').disabled=false;$('atiFilter').disabled=false;
+    }catch(e){hideLoading();$('atiLoadMsg').textContent=e.message;atiScanRunning=false}
+    finally{atiPollBusy=false;if(atiPollPending){atiPollPending=false;setTimeout(()=>pollATI(true),0)}}
+}
+async function loadATI(mode='refresh',background=false){
+    if(!lastState.ati?.configured){$('atiLoadMsg').textContent='ATI.SU tokenini sozlamalarda kiriting.';return}
+    if(!background&&!await applyLoadFilters())return;if(mode==='filter'&&(atiLoaded||atiScanRunning)){await pollATI(true);return}
+    if(atiBusy)return;
+    atiBusy=true;atiAutoAt=Date.now();if(!background)showLoading();
+    try{
+        const r=await api('ati',{action:'start_loads',resume:mode==='more'});
+        atiLoaded=true;atiScanRunning=r.scanning;atiRenderSig='';
+        if(r.scanning)$('atiLoadMsg').textContent='ATI yuklari fonda olinmoqda…';else hideLoading();
+        if(view==='atiLoads'&&!document.hidden)await pollATI(true);
+    }catch(e){hideLoading();$('atiLoadMsg').textContent=e.message;notice(e.message)}
+    finally{atiBusy=false}
+}
+function fieldVal(k,v){let x=el('div');x.append(el('small','',k),el('b','',v==null||v===''?'—':String(v)));return x}
+function validCargoCard(url){return typeof url==='string'&&/^https:\/\/loads\.ati\.su\/loadinfo\/[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(url)}
+function cargoCardLink(r){if(!validCargoCard(r.card_url))return null;const a=el('a','template-card-link','ATI’da yukni ochish ↗');a.href=r.card_url;a.target='_blank';a.rel='noopener noreferrer';return a}
+function passportLink(id){if(!/^\d+$/.test(id||''))return null;let a=el('a','','ATI pasportini ochish ↗');a.href='https://ati.su/firms/'+id+'/passport';a.target='_blank';a.rel='noopener noreferrer';return a}
+function showATIDetail(r,kind,autoContact=false,target='loads'){let d=$(kind==='cargo'?(target==='verified'?'verifiedDetail':'atiLoadDetail'):'atiTruckDetail');d.replaceChildren(el('h2','',routeATI(r)),el('div','meta',regionsATI(r)));let t=el('div','tags');t.append(el('span','tag '+(r.demo?'demo-tag':'truck'),r.demo?'DEMO – haqiqiy mashina emas':'★ '+Number(r.score).toFixed(1)+' · 0 pretenziya'));d.append(t,el('p','meta',r.firm||''));if(r.demo)d.append(el('p','ati-panel-text','Bu ATI.SU yaratgan sinov ma’lumoti. Aloqa va haqiqiy bo‘shlik yo‘q.'));let kv=el('div','ati-kv');if(kind==='cargo')kv.append(fieldVal('Yuk',r.cargo),fieldVal('Kerakli mashina',r.trucks_count));kv.append(fieldVal('Kuzov',(r.bodies||[]).join(', ')),fieldVal(kind==='truck'?'Sig‘im':'Og‘irlik',r.weight!=null?r.weight+' t':null),fieldVal('Hajm',r.volume!=null?r.volume+' m³':null),fieldVal('Sana',r.date));if(r.distance>0)kv.append(fieldVal('Masofa',r.distance+' km'));const rateNode=priceNode(r),fxNode=el('small','muted',r.fx_note||'');d.append(kv,rateNode,fxNode);if(kind==='cargo'){if(target==='verified'){verifiedRateNode=rateNode;verifiedFXNode=fxNode}else{atiLoadRateNode=rateNode;atiLoadFXNode=fxNode}}if(r.note)d.append(el('pre','',r.note));let contact=el('p','contact',r.contact||(kind==='cargo'&&r.contact_ids?.length?'Kontakt ATI orqali olinmoqda…':'Kontakt API tomonidan berilmagan.'));if(!r.demo)d.append(contact);let a=el('div','actions');if(!r.demo){let link=passportLink(r.ati_id);if(link)a.append(link);if(r.contact)a.append(button('Kontaktni nusxalash',()=>navigator.clipboard.writeText(r.contact).then(()=>notice('Nusxalandi')).catch(()=>notice('Matndan nusxalang.'))));if(kind==='cargo'&&r.contact_ids?.length&&!r.contact){
+    const get=button('Kontaktni qayta olish',()=>fetchCargoContact(r,contact,a,get,target));
+    a.append(get);if(autoContact)fetchCargoContact(r,contact,a,get,target);else contact.textContent=r.contact_status==='forbidden'?'Kontaktga ruxsat yo‘q.':'Kontaktni olish uchun tugmani bosing.';
+}if(kind==='cargo'){const card=cargoCardLink(r);if(card)a.append(card);else a.append(el('small','muted','ATI yuk kartochkasi uchun ID mavjud emas.'));a.append(button('Shablon qilish',()=>openTemplate(r,'ati')),button('Shu yukga mashina topish',()=>matchCargo(r),true))}}d.append(a);if(!r.demo)d.append(el('small','','Kompaniya mezonlari tekshirildi. Mashinaning bo‘shligi va shartlarni e’lon egasidan tasdiqlang.'))}
+
+// All draft data is session-only. No source contact or raw note is copied.
+const templateFields=['Origin','Dest','Cargo','Body','Weight','Volume','Date','Count','Loading','Distance','Rate','Advance','Temperature','Contact','Note'];
+let templateSource=null,templateDirty=false,templateRateOriginal='',templateRateUsd='';
+function templateValue(k){return String($('template'+k).value??'').trim()}
+function templateSet(k,value){$('template'+k).value=value==null?'':String(value)}
+function templateNum(v){return typeof v==='number'&&Number.isFinite(v)?String(v):''}
+function templateLocation(loc){if(!loc||!loc.name)return '';const cc=String(loc.country||'').toUpperCase();const flag=/^[A-Z]{2}$/.test(cc)?String.fromCodePoint(...Array.from(cc,c=>c.charCodeAt(0)+127397))+' ':'';return flag+String(loc.name)+((loc.country_name&&loc.country_name!==loc.name)?', '+loc.country_name:'')}
+function templateDateText(v){return String(v||'').replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g,'$3.$2.$1')}
+function templateTemperature(lo,hi){const a=templateNum(lo),b=templateNum(hi);if(!a&&!b)return '';const signed=v=>v&&Number(v)>0?'+'+v:v;return a&&b?(a===b?signed(a):signed(a)+' … '+signed(b)):signed(a||b)}
+function templateRuRate(v){return v.replace(/QQSsiz/g,'без НДС').replace(/QQS bilan/g,'с НДС').replace(/Naqd/g,'наличные')}
+function renderTemplate(){
+ const ru=$('templateLang').value!=='uz',get=templateValue,lines=[];
+ const origin=get('Origin'),dest=get('Dest');
+ if(origin||dest){
+  lines.push((origin||'—')+' ➜ '+(dest||'—'),'');
+  const add=(emoji,ruLabel,uzLabel,v,unit='')=>{if(v)lines.push(emoji+' '+(ru?ruLabel:uzLabel)+': '+v+unit)};
+  add('📦','Груз','Yuk',get('Cargo'));
+  add('🚛','Кузов','Kuzov',get('Body'));
+  add('⚖️','Вес','Og‘irlik',get('Weight'),ru?' т':' t');
+  add('📐','Объём','Hajm',get('Volume'),' м³');
+  let day=get('Date');if(ru&&day==='Tayyor')day='Груз готов';if(ru&&day==='Doimiy')day='Постоянный';
+  add('📅','Загрузка','Yuklash sanasi',day);
+  add('🚚','Кол-во машин','Mashina soni',get('Count'));
+  add('🔄','Тип погрузки','Yuklash usuli',get('Loading'));
+  add('📏','Расстояние','Masofa',get('Distance'),ru?' км':' km');
+  add('🌡','Температура','Harorat',get('Temperature'),' °C');
+  add('💰','Ставка','Stavka',ru?templateRuRate(get('Rate')):get('Rate'));
+  add('💵','Аванс','Avans',get('Advance'),'%');
+  if(get('Note'))lines.push('','📝 '+get('Note'));
+  if(get('Contact'))lines.push('','📞 '+(ru?'Контакт':'Aloqa')+': '+get('Contact'));
+ }
+ const out=lines.join('\n');$('templateOutput').value=out;$('templateChars').textContent=out.length+' belgi';
+ $('templateCopy').disabled=!origin||!dest;$('templateCopyStatus').textContent='';
+}
+function setTemplateSource(kind,r){
+ templateSource=kind?{kind,back:view==='atiVerified'?'atiVerified':kind==='ati'?'atiLoads':'cargo',id:kind==='ati'?r.id:String(r.chat??'')+':'+String(r.mid??'')}:null;
+ $('templateSourceLabel').textContent=kind==='ati'?'ATI.SU · tanlangan yuk':kind==='tg'?'Telegram · tanlangan yuk':'Yangi shablon';
+ $('templateSourceMeta').textContent=kind==='ati'?(routeATI(r)+(r.cargo_number?' · № '+r.cargo_number:'')):kind==='tg'?route(r):'Yukdan shablon oching yoki maydonlarni qo‘lda to‘ldiring.';
+ const a=$('templateSourceLink'),url=kind==='ati'&&validCargoCard(r?.card_url)?r.card_url:kind==='tg'&&typeof r?.link==='string'&&/^https:\/\/t\.me\/[A-Za-z0-9_\/]+$/.test(r.link)?r.link:'';
+ a.classList.toggle('hidden',!url);a.href=url||'#';a.textContent=kind==='ati'?'ATI’da asl yukni ochish ↗':'Telegramda asl xabarni ochish ↗';
+}
+function applyTemplateRate(v){if(!v)return;templateSet('Rate',v);templateDirty=true;renderTemplate()}
+function openTemplate(r,kind){
+ if(!r||r.kind!=='cargo'||r.demo||!['ati','tg'].includes(kind))return;
+ if(kind==='ati')r=(view==='atiVerified'?verifiedRows:atiLoadRows).find(x=>x.id===r.id)||r;
+ if(templateDirty&&!confirm('Joriy shablondagi tahrirlar yangi yuk bilan almashtirilsinmi?'))return;
+ // User's separately typed dispatch contact may be reused inside this local session.
+ const ownContact=templateValue('Contact');for(const k of templateFields)templateSet(k,'');templateSet('Contact',ownContact);
+ setTemplateSource(kind,r);
+ if(kind==='ati'){
+  templateSet('Origin',templateLocation(r.origin));templateSet('Dest',templateLocation(r.dest));
+  templateSet('Cargo',r.cargo==='Nomi ko‘rsatilmagan'?'':r.cargo);templateSet('Body',(r.bodies||[]).join(' / '));
+  templateSet('Date',templateDateText(r.date));templateSet('Count',templateNum(r.trucks_count));
+  templateSet('Distance',templateNum(r.distance));const loading=new Set((r.loading_ids||[]).map(String));templateSet('Loading',[...$('atiLoadLoading').options].filter(o=>loading.has(o.value)&&o.value).map(o=>o.textContent).join(' / '));
+  templateSet('Advance',templateNum(r.prepayment));templateSet('Temperature',templateTemperature(r.temp_from,r.temp_to));
+ }else{
+  templateSet('Origin',r.origin);templateSet('Dest',r.dest);
+  const bodyNames={tent:'Тент',ref:'Рефрижератор',mega:'Мега',tral:'Трал',avtopoezd:'Автопоезд',flatbed:'Бортовой',container:'Контейнер'};
+  templateSet('Body',(r.bodies||[]).map(x=>bodyNames[x]||x).join(' / '));
+  // The Telegram parser does not reliably extract cargo name or loading date.
+ }
+ templateSet('Weight',templateNum(r.weight));templateSet('Volume',templateNum(r.volume));
+ templateRateOriginal=String(r.rate||'');templateRateUsd=String(r.display_rate||'');
+ templateSet('Rate',templateRateUsd||templateRateOriginal);
+ $('templateOriginalRate').disabled=!templateRateOriginal;
+ $('templateUsdRate').disabled=!templateRateUsd||!templateRateUsd.includes('USD')||templateRateUsd===templateRateOriginal;
+ templateDirty=false;change('templates');
+}
+function clearTemplate(force=false){
+ if(!force&&templateDirty&&!confirm('Shablonni tozalaysizmi?'))return;
+ for(const k of templateFields)templateSet(k,'');setTemplateSource(null,null);
+ templateRateOriginal=templateRateUsd='';$('templateOriginalRate').disabled=$('templateUsdRate').disabled=true;templateDirty=false;renderTemplate();
+}
+for(const k of templateFields)$('template'+k).oninput=()=>{templateDirty=true;renderTemplate()};
+$('templateLang').onchange=()=>{templateDirty=true;renderTemplate()};
+$('templateOriginalRate').onclick=()=>applyTemplateRate(templateRateOriginal);
+$('templateUsdRate').onclick=()=>applyTemplateRate(templateRateUsd);
+$('templateNew').onclick=()=>clearTemplate();
+$('templateBack').onclick=()=>change(templateSource?.back||'atiLoads');
+$('templateCopy').onclick=async()=>{
+ if($('templateCopy').disabled)return;
+ const text=$('templateOutput').value;if(!text)return;
+ try{
+  if(!navigator.clipboard||!navigator.clipboard.writeText)throw new Error('clipboard unavailable');
+  await navigator.clipboard.writeText(text);$('templateCopyStatus').textContent='Nusxalandi ✓';notice('Shablon nusxalandi.');
+ }catch(e){
+  // No false success if the browser disallows clipboard access.
+  $('templateOutput').focus();$('templateOutput').select();
+  $('templateCopyStatus').textContent='Matn belgilandi · Ctrl+C bosing.';
+ }
+};
+async function fetchCargoContact(r,contact,actions,btn,target='loads'){
+    const isSelected=()=>target==='verified'?verifiedSelected===r.id:atiLoadSelected===r.id;
+    const gen=atiGeneration;btn.disabled=true;contact.textContent='Kontakt ATI.SU’dan olinmoqda…';
+    const started=Date.now();let timer;
+    function contactProgress(){if(gen!==atiGeneration||!isSelected())return;const sec=Math.floor((Date.now()-started)/1000);contact.textContent='Kontakt ATI.SU’dan olinmoqda · '+duration(sec)+(sec>=6?' · ATI javobi kutilmoqda':'');timer=setTimeout(contactProgress,1000)}
+    timer=setTimeout(contactProgress,1000);
+    try{
+        const x=await api('ati',{action:'contact',id:r.id});
+        if(gen!==atiGeneration||!isSelected())return;
+        r.contact=x.contact||'';r.contact_status=x.status;
+        contact.textContent=r.contact||x.message||'ATI kontaktni qaytarmadi.';
+        if(r.contact){
+            btn.classList.add('hidden');
+            actions.append(button('Kontaktni nusxalash',()=>navigator.clipboard.writeText(r.contact).then(()=>notice('Nusxalandi')).catch(()=>notice('Matndan nusxalang.'))));
+            if(target==='verified'){verifiedSig='';pollVerified(true)}else{atiRenderSig='';pollATI(true)};
+        }
+    }catch(e){if(gen===atiGeneration&&isSelected())contact.textContent='Kontakt xatosi: '+e.message}
+    finally{clearTimeout(timer);btn.disabled=false}
+}
+function setCity(side,c){atiSelected[side]=c;const label=side==='from'?'From':'To';$('atiTruck'+label).value=c.name||'';$('ati'+label+'Hint').textContent=(c.country_name||c.country)+' · '+(c.type===0?'Mamlakat':c.type===1?'Viloyat':'Shahar')+' · ATI ID '+c.id;$('ati'+label+'Choice').classList.add('hidden')}
+async function suggestATI(side){const p=picker('truck',side);if(picked(p))return true;await requestPlaces(p);return false}
+function truckBodyIds(){let v=$('atiTruckBody').value;return v==='matched'?[...atiMatchedBodies]:v?[Number(v)]:[]}
+function setTruckBodyForCargo(ids){
+    const d=$('atiTruckBody');d.querySelector('option[value="matched"]')?.remove();
+    atiMatchedBodies=(ids||[]).filter(i=>atiBodyList.some(x=>Number(x.id)===Number(i))).map(Number);
+    if(atiMatchedBodies.length>1){let o=el('option','','Yukdagi mos kuzovlar: '+atiMatchedBodies.map(i=>atiBodyList.find(x=>Number(x.id)===i)?.name).join(' / '));o.value='matched';d.append(o);d.value='matched'}
+    else d.value=atiMatchedBodies.length?String(atiMatchedBodies[0]):'';
+}
+async function matchCargo(r){
+    change('atiTrucks');setCity('from',r.origin);setCity('to',r.dest);$('atiWeight').value=r.min_weight??r.weight??'';$('atiVolume').value=r.volume??'';$('atiDateFrom').value=r.date_from||'';$('atiDateTo').value=r.date_to||r.date_from||'';$('atiDemo').checked=false;
+    try{await getATIBodies();setTruckBodyForCargo(r.body_ids);if(r.body_ids?.length&&!truckBodyIds().length){notice('Yuk kuzovini qo‘lda tanlang.');return}}catch(e){notice(e.message);return}
+    if(!r.origin?.id||!r.dest?.id||!r.body_ids?.length||!(r.min_weight??r.weight)||!r.date_from){$('atiTruckMsg').textContent='Yetishmayotgan kuzov, vazn yoki sanani tekshiring / kiriting va qidirishni bosing.';return}searchATITruck(1)
+}
+function getTruckQuery(page){return{action:'trucks',from_id:atiSelected.from?.id,to_id:atiSelected.to?.id,from_type:atiSelected.from?.type??2,to_type:atiSelected.to?.type??2,body_ids:truckBodyIds(),min_weight:$('atiWeight').value,min_volume:$('atiVolume').value,date_from:$('atiDateFrom').value,date_to:$('atiDateTo').value,demo:$('atiDemo').checked,page}}
+async function searchATITruck(page=1){if(atiTruckBusy)return;atiTruckBusy=true;$('atiTruckGo').disabled=$('atiTruckPrev').disabled=$('atiTruckNext').disabled=true;$('atiTruckMsg').textContent='Transport e’lonlari tekshirilmoqda…';emptyATI($('atiTruckList'),'Qidirilmoqda…');$('atiTruckDetail').replaceChildren(el('h2','','Transport tafsilotlari'),el('div','empty','Qidirilmoqda…'));
+try{
+    if(!atiSelected.from&&!await suggestATI('from'))throw new Error('Qayerdan: ATI ro‘yxatidan manzilni tanlang.');
+    if(!atiSelected.to&&!await suggestATI('to'))throw new Error('Qayerga: ATI ro‘yxatidan manzilni tanlang.');
+    $('atiTruckMsg').textContent='ATI transport API so‘ralmoqda. Firma va yo‘nalish tekshiriladi…';
+    let query=getTruckQuery(page);let r=await api('ati',query);if(JSON.stringify(query)!==JSON.stringify(getTruckQuery(page)))return;atiTruckQuery=query;atiTruckRows=r.rows;atiTruckPage=r.page;
+    let l=$('atiTruckList');l.replaceChildren();for(const row of r.rows)l.append(renderATIRow(row,'truck'));if(!r.rows.length)emptyATI(l,r.demo?'DEMO: sinov natijasi topilmadi.':'Tanlangan shartlarga mos bo‘sh mashina topilmadi.');
+    $('atiTruckCount').textContent=(r.demo?'DEMO · ':'')+fmt(r.rows.length)+' ta';$('atiTruckPage').textContent=r.page+'-sahifa · API '+fmt(r.total)+' ta';
+    $('atiTruckMsg').textContent=r.demo?'DEMO: bu mashinalar haqiqiy emas.':'ATI sahifasida '+fmt(r.received)+' ta · mos '+fmt(r.rows.length)+' · '+diagText(r.rejections)+(r.has_more?' · Keyingi sahifani ham tekshiring':'');
+    $('atiTruckPrev').disabled=r.page<=1;$('atiTruckNext').disabled=!r.has_more;$('atiTruckDetail').replaceChildren(el('h2','','Transport tafsilotlari'),el('div','empty','Mashina e’lonini tanlang.'));
+    await state();
+}catch(e){atiTruckRows=[];$('atiTruckCount').textContent='—';$('atiTruckMsg').textContent=e.message;emptyATI($('atiTruckList'),e.message);$('atiTruckDetail').replaceChildren(el('div','empty','Transport natijasi yo‘q.'));await state()}finally{atiTruckBusy=false;$('atiTruckGo').disabled=false}}
+$('atiSaveToken').onclick=()=>saveATI();$('atiForget').onclick=()=>saveATI(true);$('atiCheck').onclick=checkATI;
+$('atiLocalPrev').onclick=()=>{atiLoadPage=Math.max(1,atiLoadPage-1);atiFilterVersion++;$('atiLoadList').scrollTop=0;pollATI(true)};$('atiLocalNext').onclick=()=>{atiLoadPage++;atiFilterVersion++;$('atiLoadList').scrollTop=0;pollATI(true)};$('atiScope').onchange=()=>loadATI('filter');$('atiCatalogRetry').onclick=()=>getATIBodies().catch(e=>notice(e.message));$('atiFilter').onclick=()=>loadATI('filter');$('atiRefresh').onclick=()=>loadATI('refresh');$('atiMore').onclick=()=>loadATI('more');
+async function stopLoadUI(){try{await api('ati',{action:'stop_loads'});$('atiLoadMsg').textContent='Joriy so‘rov tugagach to‘xtatiladi.';hideLoading()}catch(e){notice(e.message)}}
+$('atiStop').onclick=$('fullStop').onclick=stopLoadUI;$('fullBackground').onclick=hideLoading;
+$('atiKeyword').onkeydown=e=>{if(e.key==='Enter')loadATI('filter')};
+for(const kind of ['load','truck'])for(const side of ['from','to']){
+ const p=picker(kind,side);
+ p.button.onclick=()=>requestPlaces(p);
+ p.input.oninput=()=>inputPlace(p);
+ p.input.onkeydown=e=>placeKeyDown(p,e);
+ p.input.onfocus=()=>{if(!picked(p)&&p.input.value.trim().length>=2&&!p.busy)requestPlaces(p)};
+}
+if(document.addEventListener)document.addEventListener('click',e=>{for(const p of Object.values(placePickers)){if(e.target!==p.input&&e.target!==p.button&&e.target!==$('atiFilter')&&e.target!==$('atiTruckGo')&&e.target!==$('atiRefresh')&&!p.menu.contains(e.target))stopPlaces(p)}});
+function clearLoadFilters(scope='all'){for(const side of ['from','to'])stopPlaces(picker('load',side));for(const id of ['atiLoadFrom','atiLoadTo','atiKeyword','atiLoadBody','atiFromRadius','atiToRadius','atiLoadWeightMin','atiLoadWeightMax','atiLoadVolumeMin','atiLoadVolumeMax','atiLoadDateFrom','atiLoadDateTo','atiLoadRecent','atiLoadLoading','atiLoadType','atiPayment','atiDistanceMin','atiDistanceMax','atiLengthMax','atiWidthMax','atiHeightMax','atiCompany'])$(id).value='';for(const id of ['atiDirect','atiRoundTrip','atiHidePermanent','atiHideTeam'])$(id).checked=false;for(const x of $('atiBodyChoices').querySelectorAll('input'))x.checked=false;atiLoadCenters={from:null,to:null};$('atiScope').value=scope;for(const key of ['From','To']){$('atiLoad'+key+'Hint').textContent='';$('atiLoad'+key+'Choice').classList.add('hidden')}return loadATI('filter')}
+$('atiClear').onclick=()=>clearLoadFilters();
+$('atiTruckGo').onclick=()=>searchATITruck(1);$('atiTruckPrev').onclick=()=>searchATITruck(Math.max(1,atiTruckPage-1));$('atiTruckNext').onclick=()=>searchATITruck(atiTruckPage+1);
+$('atiDemo').onchange=()=>{atiTruckRows=[];emptyATI($('atiTruckList'),$('atiDemo').checked?'DEMO tanlandi. Qidirishni bosing.':'Haqiqiy qidiruv tanlandi. Qidirishni bosing.');$('atiTruckDetail').replaceChildren(el('div','empty','Qidiruv natijasini tanlang.'));$('atiTruckCount').textContent='—';$('atiTruckPrev').disabled=$('atiTruckNext').disabled=true};
+function updateDashboard(s){
+ const a=s?.ati||{},tg=String(s?.status||'Ulanmagan'),on=!!a.configured&&a.loads?.code==='ok',tgOn=tg.startsWith('LIVE')||tg.startsWith('Ulandi');
+ const v=(id,n)=>$(id).textContent=n==null?'—':fmt(n);
+ v('dashVerifiedCount',a.cached_loads);v('dashCargoCount',s?.cargos);v('dashTruckCount',s?.trucks);v('dashGroupCount',s?.groups_count);
+ $('dashAtiState').textContent=!a.configured?'ATI ulanmagan':a.scanning?'ATI tekshirilmoqda':on?'ATI ulangan':'ATI sozlamalari';
+ $('dashTGState').textContent=tgOn?'Telegram ulangan':'Telegram holati';
+ $('dashAtiDot').classList.toggle('on',on||!!a.scanning);$('dashTgDot').classList.toggle('on',tgOn);
+ $('dashLoadStatus').textContent=a.loads?.message||'Tekshirilmagan';$('dashTruckStatus').textContent=a.trucks?.message||'Tekshirilmagan';$('dashTelegramStatus').textContent=tg;$('dashLocalStatus').textContent=s?.progress||'Tekshirilmagan';
+ $('dashScanSummary').textContent=a.scanning?fmt(a.scanned)+' / '+fmt(a.total)+' e’lon tekshirildi.':a.configured?fmt(a.cached_loads)+' ta yuk joriy sessiyada tekshiruvdan o‘tdi.':'ATI tokenini sozlamalarda kiriting.';
+}
+let verifiedRows=[],verifiedPage=1,verifiedSelected=null,verifiedRateNode=null,verifiedFXNode=null,verifiedSig='',verifiedLastPoll=0,verifiedBusy=false,verifiedPending=false,verifiedSeq=0,verifiedTimer;
+function resetVerified(){
+ verifiedSeq++;verifiedPage=1;verifiedRows=[];verifiedSelected=null;verifiedSig='';verifiedRateNode=verifiedFXNode=null;verifiedPending=false;
+ $('verifiedList').replaceChildren(el('div','empty','Tekshirilgan yuklar hali olinmagan.'));$('verifiedDetail').replaceChildren(el('h2','','Yuk tafsilotlari'),el('div','empty','Yukni tanlang.'));$('verifiedCount').textContent='0 ta';$('verifiedPageInfo').textContent='Sahifa 1 / 1';$('verifiedPrev').disabled=$('verifiedNext').disabled=true;
+}
+async function pollVerified(force=false){
+ if(view!=='atiVerified')return;
+ if(!lastState.ati?.configured){resetVerified();$('verifiedStatus').textContent='ATI sozlamalarida token kiriting.';return}
+ if(verifiedBusy){if(force)verifiedPending=true;return}
+ verifiedBusy=true;verifiedLastPoll=Date.now();const gen=atiGeneration,version=verifiedSeq;
+ try{
+  const r=await api('ati',{action:'poll_loads',scope:'all',verified_keyword:$('verifiedKeyword').value,ui_page:verifiedPage,ui_size:60});
+  if(gen!==atiGeneration||version!==verifiedSeq||view!=='atiVerified')return;
+  observeScan(r.scanning);verifiedRows=r.rows||[];verifiedPage=r.ui_page??1;const pages=r.ui_pages??1;
+  $('verifiedPageInfo').textContent='Sahifa '+verifiedPage+' / '+pages;$('verifiedCount').textContent=fmt(r.filtered_count??verifiedRows.length)+' ta';$('verifiedPrev').disabled=verifiedPage<=1;$('verifiedNext').disabled=verifiedPage>=pages;
+  const sig=JSON.stringify([verifiedRows.map(x=>[x.id,x.updated,x.rate,x.display_rate,x.price_cards,x.contact]),verifiedPage,r.status?.code,r.scanning]);
+  if(sig!==verifiedSig){verifiedSig=sig;const list=$('verifiedList');list.replaceChildren();for(const x of verifiedRows){const node=renderATIRow(x,'cargo',false,'verified');if(x.id===verifiedSelected)node.classList.add('selected');list.append(node)}
+   if(!verifiedRows.length)emptyATI(list,r.scanning?'Yuklar tekshirilmoqda…':r.status?.code==='idle'?'ATI’dan yangilashni bosing.':'Tekshiruvdan o‘tgan mos yuk topilmadi.');
+   if(verifiedSelected&&!verifiedRows.some(x=>x.id===verifiedSelected)){verifiedSelected=null;$('verifiedDetail').replaceChildren(el('h2','','Yuk tafsilotlari'),el('div','empty','Yukni tanlang.'))}
+  }
+  const detail=verifiedRows.find(x=>x.id===verifiedSelected);if(detail&&verifiedRateNode&&verifiedFXNode){fillPrice(verifiedRateNode,detail);verifiedFXNode.textContent=detail.fx_note||''}
+  $('verifiedStatus').textContent=(r.status?.message||'')+' · '+fmt(r.scanned)+' / '+fmt(r.total)+' tekshirildi · '+fmt(r.verified_total)+' ishonchli';
+ }catch(e){if(gen===atiGeneration&&version===verifiedSeq&&view==='atiVerified')$('verifiedStatus').textContent=e.message}
+ finally{verifiedBusy=false;if(verifiedPending){verifiedPending=false;setTimeout(()=>pollVerified(true),0)}}
+}
+async function refreshVerified(){
+ if(!lastState.ati?.configured){notice('ATI tokenini sozlamalarda kiriting.');return}
+ $('verifiedRefresh').disabled=true;
+ try{await loadATI('refresh',true);await pollVerified(true)}finally{$('verifiedRefresh').disabled=false}
+}
+for(const [id,target] of Object.entries({dashLoads:'atiLoads',dashTrucks:'atiTrucks',dashVerified:'atiVerified',dashTgCargo:'cargo',dashTgTruck:'truck',dashGroups:'groups',dashSettings:'atiSettings',dashSearchAgain:'atiLoads',dashReview:'atiVerified',dashTemplate:'templates',verifiedSearch:'atiLoads'}))$(id).onclick=()=>change(target);
+$('verifiedRefresh').onclick=refreshVerified;
+$('verifiedPrev').onclick=()=>{verifiedPage=Math.max(1,verifiedPage-1);verifiedSeq++;$('verifiedList').scrollTop=0;pollVerified(true)};
+$('verifiedNext').onclick=()=>{verifiedPage++;verifiedSeq++;$('verifiedList').scrollTop=0;pollVerified(true)};
+$('verifiedKeyword').oninput=()=>{clearTimeout(verifiedTimer);verifiedSeq++;verifiedPage=1;verifiedSelected=null;verifiedRows=[];verifiedSig='';$('verifiedList').replaceChildren(el('div','empty','Qidirilmoqda…'));$('verifiedDetail').replaceChildren(el('div','empty','Yukni tanlang.'));verifiedTimer=setTimeout(()=>pollVerified(true),250)};
+state().then(()=>{change(view);if(lastState.ati?.configured&&$('atiAuto').checked&&!atiLoaded)loadATI('refresh',true)});setInterval(()=>{if(!document.hidden)state()},5000);
+setInterval(()=>{if(!document.hidden&&view==='atiVerified'&&Date.now()-verifiedLastPoll>=(atiScanRunning?2000:8000))pollVerified()},1700);
+setInterval(()=>{if(!document.hidden&&view==='atiLoads'&&lastState.ati?.configured&&atiLoaded&&(atiScanRunning||Date.now()-atiLastPoll>=8000))pollATI()},1700);
+setInterval(()=>{const interval=Number($('atiAutoMinutes').value)||180000;if($('atiAuto').checked&&lastState.ati?.configured&&!atiBusy&&!atiScanRunning&&!lastState.ati.scanning&&Date.now()-atiAutoAt>=interval){atiAutoAt=Date.now();loadATI('refresh',true)}},10000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){state();if(view==='atiLoads'&&atiLoaded)pollATI(true);else if(view==='atiVerified')pollVerified(true)}});
+
+</script><script>
+/* Original procedural 3D road tractor and semitrailer.
+   All coordinates are 3D; projected onto a local Canvas 2D with depth sorting,
+   face culling and shaded materials. No CDN, no assets, no WebGL requirement.
+   Draw only on interaction, resize, or a short transition. */
+(function(root){
+ 'use strict';
+ const TAU=Math.PI*2;
+ const sub=(a,b)=>a.map((v,i)=>v-b[i]),dot=(a,b)=>a.reduce((v,n,i)=>v+n*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],unit=a=>{let l=Math.hypot(...a)||1;return a.map(v=>v/l)},avg=p=>[0,1,2].map(i=>p.reduce((v,x)=>v+x[i],0)/p.length);
+ const rgb=(s)=>[parseInt(s.slice(1,3),16),parseInt(s.slice(3,5),16),parseInt(s.slice(5,7),16)];
+ const colors={cab:'#a8c2d1',cabLight:'#d4e5ed',trim:'#506d81',dark:'#202c37',glass:'#162d43',wind:'#32546a',tire:'#20252d',rubber:'#303b44',rim:'#a8bbc9',hub:'#617c8f',frame:'#3a4955',metal:'#708d9f',panel:'#405b70',panelLight:'#7199ad',ice:'#8adbf1',amber:'#e2b57f',red:'#b94a4d',white:'#dff5ff',grille:'#18252f'};
+ function geometry(){
+  const faces=[];
+  function face(p,mat,center,normal,shine=.25,edge=false){
+   let n=normal||unit(cross(sub(p[1],p[0]),sub(p[2],p[0]))),c=avg(p);
+   if(center&&dot(n,sub(c,center))<0)n=n.map(x=>-x);
+   faces.push({p,n,c,col:rgb(colors[mat]||mat),shine,edge});
+  }
+  function box(x,y,z,dx,dy,dz,mat,shine=.25){
+   const p=[[x-dx/2,y-dy/2,z-dz/2],[x+dx/2,y-dy/2,z-dz/2],[x+dx/2,y+dy/2,z-dz/2],[x-dx/2,y+dy/2,z-dz/2],[x-dx/2,y-dy/2,z+dz/2],[x+dx/2,y-dy/2,z+dz/2],[x+dx/2,y+dy/2,z+dz/2],[x-dx/2,y+dy/2,z+dz/2]];
+   const n=Math.max(1,Math.ceil(dx/1.4));
+   const surfaces=[[0,1,2,3],[4,7,6,5],[0,4,5,1],[3,2,6,7],[0,3,7,4],[1,5,6,2]];
+   if(n===1){for(const ids of surfaces)face(ids.map(i=>p[i]),mat,[x,y,z],null,shine,true);return}
+   // Subdivide long surfaces for more accurate painter depth ordering, without
+   // introducing internal geometry or drawing lines across the trailer.
+   for(let i=0;i<n;i++){
+    const lo=x-dx/2+i*dx/n,hi=x-dx/2+(i+1)*dx/n;
+    const subp=p.map(v=>[v[0]<x?lo:hi,v[1],v[2]]);
+    for(const ids of surfaces.slice(0,4))face(ids.map(j=>subp[j]),mat,[x,y,z],null,shine,false);
+    if(i===0)face(surfaces[4].map(j=>subp[j]),mat,[x,y,z],null,shine,true);
+    if(i===n-1)face(surfaces[5].map(j=>subp[j]),mat,[x,y,z],null,shine,true);
+   }
+  }
+  function extrude(profile,width,mat){
+   const c=avg(profile.map(p=>[...p,0])),a=profile.map(p=>[...p,-width/2]),b=profile.map(p=>[...p,width/2]);
+   face(a,mat,c,null,.45,true);face(b,mat,c,null,.45,true);
+   for(let i=0;i<a.length;i++){let j=(i+1)%a.length;face([a[i],a[j],b[j],b[i]],mat,c,null,.46,true)}
+  }
+  function cyl(x,y,z,r,thick,mat,cap,segments=20,shine=.1){
+   let a=[],b=[];for(let i=0;i<segments;i++){let t=i*TAU/segments;a.push([x+Math.cos(t)*r,y+Math.sin(t)*r,z-thick/2]);b.push([x+Math.cos(t)*r,y+Math.sin(t)*r,z+thick/2])}
+   const center=[x,y,z];face(a,cap||mat,center,null,shine,true);face(b,cap||mat,center,null,shine,true);
+   for(let i=0;i<segments;i++){let j=(i+1)%segments;face([a[i],a[j],b[j],b[i]],mat,center,null,shine,true)}
+  }
+  function wheel(x,side,wide=false){
+   const z=side*1.0,w=wide?.58:.43,r=.64;
+   cyl(x,.66,z,r,w,'tire','rubber',24,.06);
+   cyl(x,.66,z+side*(w*.5+.014),.465,.038,'dark','rim',24,.48);
+   cyl(x,.66,z+side*(w*.5+.046),.30,.033,'hub','hub',20,.5);
+   cyl(x,.66,z+side*(w*.5+.074),.142,.044,'rim','rim',16,.6);
+   for(let i=0;i<6;i++){const t=i*TAU/6;cyl(x+Math.cos(t)*.24,.66+Math.sin(t)*.24,z+side*(w*.5+.078),.043,.024,'dark','dark',6,.2)}
+  }
+  // Road tractor chassis, fifth wheel, steps, underbody and fenders.
+  box(-4.35,1.03,0,5.22,.34,1.58,'frame');box(-4.10,1.28,0,4.6,.14,1.37,'metal');
+  box(-3.05,1.49,0,1.12,.15,1.37,'dark');box(-5.15,.96,0,1.7,.45,1.5,'dark');
+  for(const z of [-1,1]){box(-5.0,1.04,z,.96,.53,.45,'metal');box(-5.55,.89,z,.58,.10,.44,'rim');box(-5.55,1.05,z,.50,.09,.44,'trim')}
+  // Aerodynamic cab with a sculpted nose profile rather than a rectangular box.
+  extrude([[-7.15,.87],[-7.37,1.16],[-7.36,2.22],[-6.98,2.77],[-6.84,3.35],[-6.35,3.62],[-5.10,3.60],[-4.76,3.27],[-4.74,1.24],[-5.10,.87]],2.08,'cab');
+  // A roof spoiler and lower bumper, integrated metallic details.
+  box(-5.63,3.60,0,1.45,.13,2.0,'cabLight',.6);box(-7.29,1.03,0,.30,.28,2.17,'trim');box(-7.46,1.13,0,.09,.12,2.0,'rim',.6);
+  // Windshield follows the sloped front. Side windows and door seams.
+  const ws=[[-7.039,2.69,-.85],[-6.882,3.27,-.85],[-6.882,3.27,.85],[-7.039,2.69,.85]];
+  face(ws,'glass',null,[-.95,.28,0],.8,true);
+  face([[-7.052,2.82,-.69],[-6.927,3.18,-.69],[-6.927,3.18,.69],[-7.052,2.82,.69]],'wind',null,[-.95,.28,0],.65,true);
+  box(-6.96,2.99,0,.035,.55,.04,'trim',.2);
+  for(const side of [-1,1]){
+   let z=side*1.047;
+   face([[-6.94,2.54,z],[-6.82,3.25,z],[-5.56,3.25,z],[-5.48,2.54,z]],'glass',null,[0,0,side],.65,true);
+   face([[-6.80,2.61,z+side*.008],[-6.73,3.15,z+side*.008],[-5.61,3.15,z+side*.008],[-5.57,2.61,z+side*.008]],'wind',null,[0,0,side],.5,true);
+   box(-5.43,2.08,z,.035,1.15,.022,'trim');box(-5.78,2.10,z+side*.018,.26,.066,.055,'dark');
+   box(-6.88,2.48,z+side*.19,.40,.07,.36,'dark');box(-7.05,2.56,z+side*.34,.23,.34,.15,'trim',.45);
+   box(-6.37,1.62,z+side*.035,.93,.07,.07,'ice',.45);box(-5.77,1.34,z+side*.025,.28,.20,.045,'dark',.16);box(-5.23,1.29,z+side*.035,.16,.08,.065,'amber',.1);
+  }
+  // Black recessed grille, chrome ribs, split headlamps, front apron.
+  box(-7.375,1.88,0,.045,.64,1.67,'grille',.1);
+  for(let j=0;j<5;j++)box(-7.407,1.65+j*.113,0,.026,.045,1.57,'metal',.55);
+  box(-7.425,2.17,0,.045,.10,.82,'rim',.55);
+  for(const side of [-1,1]){box(-7.416,1.40,side*.74,.045,.22,.45,'glass');box(-7.447,1.42,side*.74,.018,.065,.40,'white',.5);box(-7.447,1.32,side*.84,.025,.05,.18,'amber',.3)}
+  // Semi-trailer: dark titanium panels, bright trim, air suspension.
+  box(1.46,1.34,0,11.17,.26,2.17,'frame');
+  // Tile each non-overlapping trailer panel, including its inlaid stripe.
+  // No decal intersecting a large face (which can disappear in painter rendering).
+  const trailerStart=-4.09,trailerEnd=7.19,tiles=16;
+  for(const side of [-1,1])for(let i=0;i<tiles;i++){
+   const x=trailerStart+i*(trailerEnd-trailerStart)/tiles,xx=trailerStart+(i+1)*(trailerEnd-trailerStart)/tiles,z=side*1.09;
+   const segment=(lo,hi,mat)=>face([[x,lo,z],[xx,lo,z],[xx,hi,z],[x,hi,z]],mat,null,[0,0,side],.4,false);
+   const body=i%2?'panel':'#425e73';segment(1.43,2.06,body);segment(2.06,2.11,'ice');segment(2.11,3.81,body);
+  }
+  box(trailerStart,2.62,0,.05,2.38,2.18,'panel',.4);box(trailerEnd,2.62,0,.05,2.38,2.18,'panel',.4);
+  box(1.55,3.84,0,11.35,.11,2.24,'panelLight',.5);box(1.55,1.45,0,11.38,.10,2.24,'rim',.45);
+  for(const side of [-1,1]){
+   let z=side*1.1;
+   box(1.55,3.77,z,11.32,.08,.065,'metal',.4);box(1.55,1.56,z,11.32,.08,.065,'metal',.35);
+   // Quiet panel seams, realistic tie-down points and a continuous ice-blue accent.
+   for(let i=0;i<13;i++){const x=-3.77+i*.85;box(x,1.48,z+side*.038,.08,.065,.06,'dark')}
+   box(-3.95,2.65,z,.10,2.16,.065,'rim',.45);box(7.10,2.65,z,.10,2.16,.065,'rim',.45);
+   box(-1.93,.90,side*.73,.16,.90,.16,'frame');box(-1.93,.43,side*.73,.34,.10,.24,'metal');
+   box(.5,.89,side*.97,3.9,.12,.15,'frame');box(.5,1.04,side*.97,3.9,.08,.12,'metal');
+   for(let i=0;i<5;i++)box(-3.4+i*2.35,1.49,z+side*.066,.14,.07,.035,'amber',.25);
+  }
+  // Rear split doors and protected lamp units.
+  box(7.23,2.64,0,.105,2.18,2.14,'trim',.44);
+  box(7.30,2.64,0,.055,2.08,.04,'dark');for(const z of [-.78,-.29,.29,.78])box(7.31,2.64,z,.045,2.06,.065,'metal',.45);
+  box(7.22,.94,0,.17,.20,2.25,'frame');box(7.32,.95,0,.13,.09,2.15,'rim');
+  for(const side of [-1,1]){box(7.32,1.17,side*.83,.08,.17,.37,'red');box(7.37,1.17,side*.84,.03,.06,.32,'amber')}
+  // Six axles, wheels with 3D rims and lug nuts.
+  for(const x of [-6.25,-3.65,-2.36,3.72,4.99,6.27])for(const side of [-1,1])wheel(x,side,x!==-6.25);
+  return faces;
+ }
+ const model=geometry();
+ function projectModel(width,height,yaw,elevation=.32){
+  const view=[Math.sin(yaw)*Math.cos(elevation),Math.sin(elevation),Math.cos(yaw)*Math.cos(elevation)],
+        right=[Math.cos(yaw),0,-Math.sin(yaw)],up=cross(view,right),dist=26,
+        scale=Math.min(width/17.2,height/8.4),center=[0,1.85,0];
+  function project(v){const a=sub(v,center),d=dot(a,view),f=dist/(dist-d);return [width*.5+dot(a,right)*f*scale,height*.50-dot(a,up)*f*scale,d]}
+  const visible=[];
+  for(const f of model){
+   const pos=sub(f.c,center),eye=view.map((v,i)=>v*dist-pos[i]);
+   if(dot(f.n,eye)<=0)continue;
+   const coords=f.p.map(project),depth=dot(pos,view);
+   const light=unit([-.45,.89,.63]),viewDir=unit(eye),half=unit(light.map((v,i)=>v+viewDir[i]));
+   const diffuse=Math.max(0,dot(f.n,light)),spec=Math.pow(Math.max(0,dot(f.n,half)),16)*f.shine;
+   const ambient=.48+.48*diffuse+.12*Math.max(0,f.n[1]);const finish=f.col.map((v,i)=>Math.max(0,Math.min(255,Math.round(v*ambient+spec*(i===0?85:120)))));
+   visible.push({coords,depth,finish,edge:f.edge,normal:f.n});
+  }
+  visible.sort((a,b)=>a.depth-b.depth);
+  return {visible,project};
+ }
+ function createScene(canvas,options={}){
+  const ctx=canvas.getContext('2d',{alpha:true});
+  if(!ctx)throw Error('Canvas not supported');
+  let yaw=-.68,target=-.68,active=true,performance=false,scheduled=0,last=0,drag=null,lastScroll=0;
+  const motion=()=>performance||options.reducedMotion?.();
+  const raf=options.raf||root.requestAnimationFrame?.bind(root)||((fn)=>setTimeout(()=>fn(Date.now()),33));
+  const caf=options.caf||root.cancelAnimationFrame?.bind(root)||clearTimeout;
+  function draw(){
+   const rect=canvas.getBoundingClientRect(),w=Math.max(1,rect.width),h=Math.max(1,rect.height);if(w<2||h<2)return;
+   const dpr=Math.min(performance?1:1.6,options.dpr?.()||1);
+   if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)}
+   ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+   // Original studio floor: projected grid and soft contact shadow.
+   const {visible,project}=projectModel(w,h,yaw);
+   const line=(a,b,col,width=1)=>{const p=project(a),q=project(b);ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.strokeStyle=col;ctx.lineWidth=width;ctx.stroke()};
+   for(let x=-10;x<=10;x+=2)line([x,-.05,-7],[x,-.05,7],'rgba(161,203,227,.09)');
+   for(let z=-6;z<=6;z+=2)line([-10,-.05,z],[10,-.05,z],'rgba(161,203,227,.09)');
+   for(let i=0;i<8;i++){const p=[[-7.5-i*.08,-.035,-1.36-i*.12],[7.48+i*.08,-.035,-1.36-i*.12],[7.48+i*.08,-.035,1.36+i*.12],[-7.5-i*.08,-.035,1.36+i*.12]].map(project);ctx.beginPath();p.forEach((v,j)=>j?ctx.lineTo(v[0],v[1]):ctx.moveTo(v[0],v[1]));ctx.closePath();ctx.fillStyle='rgba(2,7,13,.055)';ctx.fill()}
+   for(const f of visible){ctx.beginPath();f.coords.forEach((v,i)=>i?ctx.lineTo(v[0],v[1]):ctx.moveTo(v[0],v[1]));ctx.closePath();const ys=f.coords.map(p=>p[1]),low=Math.min(...ys),high=Math.max(...ys);
+    if(high-low>34){
+     const g=ctx.createLinearGradient(0,low,0,high),rgbc=k=>'rgb('+f.finish.map(v=>Math.min(255,Math.round(v*k))).join(',')+')';
+     g.addColorStop(0,rgbc(1.12));g.addColorStop(.48,rgbc(1.02));g.addColorStop(1,rgbc(.86));ctx.fillStyle=g
+    }else ctx.fillStyle='rgb('+f.finish.join(',')+')';
+    ctx.fill();if(f.edge){ctx.strokeStyle='rgba(7,18,27,.18)';ctx.lineWidth=.45;ctx.stroke()}}
+  }
+  function tick(now){scheduled=0;if(!active)return;
+   if(now-last<30&&!motion()){schedule();return}last=now;
+   yaw=motion()?target:yaw+(target-yaw)*.22;
+   if(Math.abs(target-yaw)<.002)yaw=target;
+   draw();if(Math.abs(target-yaw)>.002)schedule();
+  }
+  function schedule(){if(active&&!scheduled){scheduled=raf(tick)}}
+  function rotate(delta){if(!active)return;target+=delta;if(motion()){yaw=target;draw()}else schedule()}
+  function stop(){if(scheduled){caf(scheduled);scheduled=0}}
+  function setActive(v){active=!!v;if(!active)stop();else{lastScroll=options.scrollY?.()||0;schedule()}}
+  function setPerformance(v){performance=!!v;if(active){stop();yaw=target;draw()}}
+  function onScroll(y){if(!active)return;const diff=y-lastScroll;lastScroll=y;if(!motion()&&Math.abs(diff)>0)rotate(Math.max(-.6,Math.min(.6,diff*.0045)))}
+  function reset(){target=-.68;if(active){if(motion()){yaw=target;draw()}else schedule()}}
+  canvas.addEventListener('pointerdown',e=>{if(!active||e.button>0)return;drag={x:e.clientX,id:e.pointerId};canvas.setPointerCapture?.(e.pointerId)});
+  canvas.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;let d=e.clientX-drag.x;drag.x=e.clientX;rotate(d*.012)});
+  for(const name of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(name,()=>drag=null);
+  canvas.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();rotate(e.key==='ArrowLeft'?-.25:.25)}});
+  schedule();
+  return {setActive,setPerformance,onScroll,rotate,reset,resize:schedule,render:draw,angle:()=>yaw,stop};
+ }
+ const api={geometry,projectModel,createScene};
+ if(typeof module!=='undefined'&&module.exports)module.exports=api;
+ if(root)root.LFTruckModel=api;
+})(typeof globalThis==='object'?globalThis:this);
+
+(function(){
+ const canvas=document.getElementById('truckCanvas');
+ const pref=document.getElementById('performanceMode');
+ try{
+  const media=window.matchMedia('(prefers-reduced-motion: reduce)');
+  try{pref.checked=localStorage.getItem('lf40-performance')==='1'}catch(_){}
+  const scene=window.LFTruckModel.createScene(canvas,{reducedMotion:()=>media.matches,dpr:()=>window.devicePixelRatio,scrollY:()=>window.scrollY});window.truckScene=scene;scene.setActive(view==='dashboard'&&!document.hidden);scene.setPerformance(pref.checked);
+  pref.addEventListener('change',()=>{try{localStorage.setItem('lf40-performance',pref.checked?'1':'0')}catch(_){}scene.setPerformance(pref.checked)});
+  document.getElementById('truckLeft').onclick=()=>scene.rotate(-.34);
+  document.getElementById('truckRight').onclick=()=>scene.rotate(.34);
+  document.getElementById('truckReset').onclick=()=>scene.reset();
+  window.addEventListener('scroll',()=>scene.onScroll(window.scrollY),{passive:true});
+  document.addEventListener('visibilitychange',()=>scene.setActive(view==='dashboard'&&!document.hidden));
+  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>scene.resize()).observe(canvas.parentNode);else window.addEventListener('resize',scene.resize);
+ }catch(e){canvas.classList.add('hidden');document.getElementById('truckFallback').classList.remove('hidden');pref.disabled=true}
+})();
+
+</script><script>
+/* Subscription UI: all prices, access decisions, and subscription mutations come from the authority. */
+(()=>{
+'use strict';
+const dict={
+uz:{plans:'Tariflar',mine:'Mening obunam',admin:'Obunalar boshqaruvi',login:'Kirish',register:'Ro‘yxatdan o‘tish',logout:'Chiqish',username:'Login',password:'Parol (kamida 12 belgi)',save:'Saqlash',theme:'Mavzu',dark:'Tungi',light:'Yorug‘',subtitle:'Ishingizga mos tarifni tanlang',trial:'BEPUL SINOV',basic:'ATI BASIC',pro:'LOGISTIC PRO',recommend:'Tavsiya etiladi',day:'kun',days:'kun',hours:'soat',minutes:'daq.',period:'30 kun',trialPeriod:'24 soat',daily:'kuniga',start:'Bepul sinovni boshlash',subscribe:'Obuna bo‘lish',upgrade:'PRO ga o‘tish',renew:'Uzaytirish',current:'Joriy tarif',status:'Holat',activation:'Faollashgan',expiration:'Tugash sanasi',remaining:'Qolgan vaqt',history:'To‘lovlar tarixi',notifications:'Bildirishnomalar',none:'Ma’lumot yo‘q',atiLoads:'ATI.SU yuklar',atiTrucks:'ATI.SU mashinalar',atiFilters:'ATI qidiruv, filtr va statistika',atiSettings:'ATI sozlamalari',telegram:'Telegram yuklar va mashinalar',verified:'Tekshirilgan yuklar',advanced:'Kengaytirilgan imkoniyatlar',realtime:'Jonli bildirishnomalar',used:'Sinov ishlatilgan yoki faol obuna bor',receipt:'To‘lov cheki (JPG, PNG, PDF; 4 MB)',payment:'To‘lov so‘rovi',submit:'Chekni yuborish',amount:'Summa',id:'ID',date:'Sana',reason:'Izoh / sabab',cancel:'Bekor qilish',close:'Yopish',approve:'Tasdiqlash',reject:'Rad etish',refund:'Qaytarilgan deb belgilash',receiptOpen:'Chekni olish',quoteChanged:'Narx yangilandi. Qayta hisoblang.',locked:'Bu bo‘lim PRO tarifida mavjud',expired:'Obuna muddati tugagan. Tarifni tanlang.',profile:'Birinchi kirishda ushbu Windows profilidagi mavjud logistika ma’lumotlari akkauntingizga bog‘lanadi. Boshqa akkaunt uchun boshqa Windows profili ishlating.',noServer:'Obuna serveri sozlanmagan yoki vaqtincha ulanmayapti.',manual:'To‘lov faqat administrator tasdiqlagandan keyin kuchga kiradi. Avtomatik yechim yoki kartadan yechish yo‘q.',paymentInstructions:'To‘lov rekvizitlarini administratordan oling. Tasdiqlangan to‘lov chekini yuklang.',pending:'Kutilmoqda',paid:'To‘langan',rejected:'Rad etilgan',cancelled:'Bekor qilingan',refunded:'Qaytarilgan',active:'Faol',suspended:'To‘xtatilgan',expiredStatus:'Tugagan',inactive:'Faol emas',adminUsers:'Foydalanuvchilar',activePro:'Faol PRO',activeBasic:'Faol BASIC',activeTrial:'Faol sinov',expSubs:'Tugagan obunalar',pendingPayments:'Kutilayotgan to‘lovlar',revenue:'Joriy oy tushumi (UTC)',grant:'Muddat berish',extend:'Uzaytirish',suspend:'To‘xtatish',disable:'Akkauntni bloklash',enable:'Blokni ochish',price:'Tarif narxini o‘zgartirish',logs:'Harakatlar tarixi',more:'Yana',user:'Foydalanuvchi',telegramLink:'Telegram bildirishnomalarini ulash',telegramUnlink:'Telegramni uzish',telegramHint:'Administrator bergan obuna botida quyidagi buyruqni yuboring:',read:'O‘qilgan deb belgilash',authNotice:'Parollar administratorga ko‘rinmaydi.',registerDone:'Akkaunt yaratildi. Endi kiring.',processing:'Bajarilmoqda…',saved:'Saqlandi',quoteExpires:'Narx 15 daqiqa amal qiladi',paymentPending:'To‘lov ko‘rib chiqilmoqda',subscription_changed:'Obuna o‘zgargan; to‘lovni qayta ko‘rib chiqing.',trial_activated:'Sinov 24 soatga faollashtirildi.',trial_1h:'Sinov tugashiga 1 soat qoldi.',trial_expired:'Sinov muddati tugadi.',payment_approved:'To‘lov tasdiqlandi.',payment_rejected:'To‘lov rad etildi.',subscription_activated:'Obuna faollashtirildi.',subscription_3d:'Obuna tugashiga 3 kun yoki kamroq qoldi.',subscription_1d:'Obuna tugashiga 1 kun yoki kamroq qoldi.',subscription_expired:'Obuna muddati tugadi.',invalid_credentials:'Login yoki parol noto‘g‘ri.',username_exists:'Bu login band.',invalid_username:'Login: 3–40 lotin harfi, raqam yoki _ . -',password_length:'Parol 12–128 belgidan iborat bo‘lishi kerak.',trial_unavailable:'Sinovni faollashtirib bo‘lmaydi.',feature_forbidden:'Bu imkoniyat tarifingizda yo‘q.',subscription_required:'Faol obuna kerak.',login_required:'Akkauntingizga kiring.',local_profile_bound:'Bu Windows profili boshqa akkauntga bog‘langan.',license_server_not_configured:'Obuna serveri URL manzili sozlanmagan.',license_server_unavailable:'Obuna serveriga ulanib bo‘lmadi.',rate_limited:'Juda ko‘p urinish. 5 daqiqa kuting.',pending_payment:'Oldingi to‘lov so‘rovi hali ko‘rib chiqilmoqda.',invalid_receipt:'JPG, PNG yoki PDF formatda 4 MB gacha chek yuklang.',reason_required:'Sababni kiriting.',downgrade_after_expiry:'BASIC tarifiga faqat joriy PRO muddati tugagach o‘ting.',quote_changed:'Narx yoki obuna o‘zgardi. Yangi hisob oling.',payment_not_pending:'To‘lov holati o‘zgargan.',admin_required:'Administrator ruxsati kerak.',subscription_suspended:'Obuna to‘xtatilgan. Administratorga murojaat qiling.'},
+ru:{plans:'Тарифы',mine:'Моя подписка',admin:'Управление подписками',login:'Войти',register:'Регистрация',logout:'Выйти',username:'Логин',password:'Пароль (не менее 12 символов)',save:'Сохранить',theme:'Тема',dark:'Тёмная',light:'Светлая',subtitle:'Выберите тариф для работы',trial:'БЕСПЛАТНЫЙ ПЕРИОД',basic:'ATI BASIC',pro:'LOGISTIC PRO',recommend:'Рекомендуем',day:'день',days:'дн.',hours:'ч.',minutes:'мин.',period:'30 дней',trialPeriod:'24 часа',daily:'в день',start:'Начать пробный период',subscribe:'Подписаться',upgrade:'Перейти на PRO',renew:'Продлить',current:'Текущий тариф',status:'Статус',activation:'Активирован',expiration:'Дата окончания',remaining:'Осталось',history:'История платежей',notifications:'Уведомления',none:'Нет данных',atiLoads:'Грузы ATI.SU',atiTrucks:'Машины ATI.SU',atiFilters:'Поиск, фильтры, статистика ATI',atiSettings:'Настройки ATI',telegram:'Грузы и машины Telegram',verified:'Проверенные грузы',advanced:'Расширенные возможности',realtime:'Уведомления в реальном времени',used:'Пробный период использован или есть активная подписка',receipt:'Чек (JPG, PNG, PDF; до 4 МБ)',payment:'Запрос платежа',submit:'Отправить чек',amount:'Сумма',id:'ID',date:'Дата',reason:'Комментарий / причина',cancel:'Отменить',close:'Закрыть',approve:'Одобрить',reject:'Отклонить',refund:'Отметить возврат',receiptOpen:'Скачать чек',quoteChanged:'Цена изменилась. Пересчитайте.',locked:'Раздел доступен в тарифе PRO',expired:'Подписка истекла. Выберите тариф.',profile:'При первом входе данные логистики текущего профиля Windows привязываются к вашему аккаунту. Для другого аккаунта используйте другой профиль Windows.',noServer:'Сервер подписок не настроен или недоступен.',manual:'Подписка активируется после подтверждения администратором. Автоматических списаний нет.',paymentInstructions:'Получите реквизиты у администратора. Загрузите чек совершённого платежа.',pending:'Ожидает',paid:'Оплачен',rejected:'Отклонён',cancelled:'Отменён',refunded:'Возвращён',active:'Активна',suspended:'Приостановлена',expiredStatus:'Истекла',inactive:'Неактивна',adminUsers:'Пользователи',activePro:'Активные PRO',activeBasic:'Активные BASIC',activeTrial:'Пробные',expSubs:'Истекшие подписки',pendingPayments:'Ожидающие платежи',revenue:'Выручка за месяц (UTC)',grant:'Предоставить срок',extend:'Продлить',suspend:'Приостановить',disable:'Блокировать аккаунт',enable:'Разблокировать',price:'Изменить цену тарифа',logs:'История действий',more:'Ещё',user:'Пользователь',telegramLink:'Подключить уведомления Telegram',telegramUnlink:'Отключить Telegram',telegramHint:'Отправьте команду боту подписок, указанному администратором:',read:'Отметить прочитанными',authNotice:'Администраторы не видят пароли.',registerDone:'Аккаунт создан. Войдите.',processing:'Обработка…',saved:'Сохранено',quoteExpires:'Цена действует 15 минут',paymentPending:'Платёж на рассмотрении',subscription_changed:'Подписка изменилась; проверьте платёж.',trial_activated:'Пробный период активирован на 24 часа.',trial_1h:'До окончания пробного периода остался час.',trial_expired:'Пробный период истёк.',payment_approved:'Платёж одобрен.',payment_rejected:'Платёж отклонён.',subscription_activated:'Подписка активирована.',subscription_3d:'До окончания подписки не более 3 дней.',subscription_1d:'До окончания подписки не более дня.',subscription_expired:'Подписка истекла.',invalid_credentials:'Неверный логин или пароль.',username_exists:'Логин занят.',invalid_username:'Логин: 3–40 латинских букв, цифр или _ . -',password_length:'Пароль должен содержать 12–128 символов.',trial_unavailable:'Пробный период недоступен.',feature_forbidden:'Функция недоступна в вашем тарифе.',subscription_required:'Требуется активная подписка.',login_required:'Войдите в аккаунт.',local_profile_bound:'Профиль Windows связан с другим аккаунтом.',license_server_not_configured:'URL сервера подписок не задан.',license_server_unavailable:'Сервер подписок недоступен.',rate_limited:'Слишком много попыток. Подождите 5 минут.',pending_payment:'Предыдущий платёж ещё рассматривается.',invalid_receipt:'Загрузите JPG, PNG или PDF до 4 МБ.',reason_required:'Укажите причину.',downgrade_after_expiry:'Перейти на BASIC можно после окончания PRO.',quote_changed:'Цена или подписка изменилась. Запросите новую цену.',payment_not_pending:'Статус платежа изменился.',admin_required:'Требуется роль администратора.',subscription_suspended:'Подписка приостановлена. Обратитесь к администратору.'}};
+let lang=localStorage.getItem('lf-lang')==='ru'?'ru':'uz', info={user:null,features:[]}, serverOffset=0,signature='',isRegister=false,adminData=null,loadingAdmin=false,prefsReady=false;
+const tr=k=>dict[lang][k]||k, money=n=>Number(n||0).toLocaleString(lang==='ru'?'ru-RU':'uz-UZ')+' UZS',date=n=>n?new Date(n).toLocaleString(lang==='ru'?'ru-RU':'uz-UZ'):'—';
+const subViews=['auth','plans','mySubscription','subscriptionAdmin'];
+const viewFeature={atiLoads:'ati',atiTrucks:'ati',atiSettings:'ati',atiVerified:'verified',cargo:'telegram',truck:'telegram',groups:'telegram',other:'telegram',import:'telegram',fav:'telegram',rates:'telegram',templates:'pro',dashboard:'ati'};
+const permitted=v=>!viewFeature[v]||info.features.includes(viewFeature[v]);
+const node=(tag,cls,txt)=>el(tag,cls,txt), p=(key)=>node('p','sub-caption',tr(key));
+function btn(key,fn,primary=false){const b=node('button',primary?'primary':'',tr(key));b.type='button';b.onclick=async()=>{b.disabled=true;try{await fn()}catch(e){notice(tr(e.code||e.message))}finally{b.disabled=false}};return b}
+function setTheme(theme,persist=false){document.documentElement.dataset.theme=theme;localStorage.setItem('lf-theme',theme);$('themeToggle').textContent=tr(theme==='light'?'dark':'light');if(persist)api('ui_preferences',{theme}).catch(e=>notice(e.message));}
+function field(key,type='text'){const l=node('label','sub-field',tr(key)),i=node('input');i.type=type;l.append(i);return [l,i]}
+function rpc(op,data={}){return api('license',{op,data});}
+function modal(title,...children){const d=$('subDialog');d.replaceChildren();const row=node('div','sub-row');row.append(node('h2','',tr(title)),btn('close',closeModal));d.append(row,...children);$('subOverlay').classList.remove('hidden')}
+function closeModal(){$('subOverlay').classList.add('hidden');$('subDialog').replaceChildren()}
+function upgradeModal(){modal('locked',p('subtitle'),btn('plans',()=>{closeModal();change('plans')},true))}
+function beforeChange(v){
+ if(subViews.includes(v)){if(v!=='auth'&&!info.user){if(v!=='plans')show('auth');else show('plans');return false}if(v==='subscriptionAdmin'&&info.user?.role!=='admin'){show('plans');return false}return true}
+ if(!info.user){show('auth');return false}
+ if(!info.features.length){show('plans');return false}
+ if(!permitted(v)){upgradeModal();return false}
+ return true
+}
+function show(v){seq++;view=v;for(const panel of [...subViews,'atiLoads','atiTrucks','atiSettings','atiVerified','search','groups','rates','import','templates','dashboard'])$(panel+'Panel').classList.toggle('hidden',panel!==v);
+ for(const id of ['tgStats','atiStats','progress','toGroups','refresh','fxContainer'])$(id).classList.add('hidden');
+ if(window.truckScene)window.truckScene.setActive(false);
+ const titles={auth:isRegister?'register':'login',plans:'plans',mySubscription:'mine',subscriptionAdmin:'admin'};
+ $('title').textContent=tr(titles[v]);$('subtitle').textContent=v==='plans'?tr('subtitle'):'';
+ document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x.dataset.view===v));
+ render(v)
+}
+function applyLocks(){
+ document.querySelectorAll('[data-view]').forEach(b=>{const v=b.dataset.view;let lock=b.querySelector('.nav-lock');if(!lock){lock=node('span','nav-lock');b.append(lock)}lock.textContent=(!subViews.includes(v)&&!permitted(v))?'🔒':'';});
+ $('subscriptionAdminNav').classList.toggle('hidden',info.user?.role!=='admin');$('mySubscriptionNav').classList.toggle('hidden',!info.user);$('accountButton').textContent=info.user?tr('logout')+' · '+info.user.username:tr('login');
+ $('plansLabel').textContent=tr('plans');$('mineLabel').textContent=tr('mine')+((info.notifications||[]).filter(n=>!n.read_ms).length?' · '+(info.notifications||[]).filter(n=>!n.read_ms).length:'');$('adminLabel').textContent=tr('admin');
+ $('loginBtn').classList.toggle('hidden',!info.features.includes('telegram'));
+}
+function update(m,prefs){
+ if(prefs&&!prefsReady){prefsReady=true;if(prefs.lang==='ru'||prefs.lang==='uz'){lang=prefs.lang;$('languageSelect').value=lang}setTheme(prefs.theme==='light'?'light':'dark');if(view==='auth')renderAuth()}
+
+ if(!m)return;const prev=info.features.join(',');info=m;if(m.server_ms)serverOffset=m.server_ms-Date.now();
+ if(m.user&&m.user.lang&&m.user.lang!==lang){lang=m.user.lang;localStorage.setItem('lf-lang',lang);$('languageSelect').value=lang}
+ applyLocks();
+ if(!info.user&&view!=='auth'&&view!=='plans'){closeModal();show('auth')}
+ else if(info.user&&!subViews.includes(view)&&!permitted(view)){closeModal();show(info.features.length?'plans':'plans')}
+ if(prev!==info.features.join(',')){
+  // Clear displayed results on access loss; server independently rejects every request.
+  if(!info.features.includes('telegram')){for(const id of ['list','detail','groupList','rateResults','importResults'])$(id).replaceChildren();lastResult=[];tgRows=[];tgPossible=[];active=null}
+  if(!info.features.includes('verified'))resetVerified();
+  if(!info.features.includes('ati')){clearATI();atiLoadRows=[];atiTruckRows=[];atiLoadSelected=null;atiGeneration++;atiFilterVersion++}
+  if(!info.features.includes('pro'))clearTemplate(true)
+ }
+ const sig=JSON.stringify([m.user?.id,m.status,m.subscription,m.plans,m.payments,m.notifications,m.telegram_linked,m.code,lang]);
+ if(sig!==signature){signature=sig;if(subViews.includes(view)&&view!=='auth'&&view!=='subscriptionAdmin')render(view)}
+}
+function render(v){if(v==='auth')renderAuth();else if(v==='plans')renderPlans();else if(v==='mySubscription')renderMine();else if(v==='subscriptionAdmin')renderAdmin()}
+function renderAuth(){
+ const root=$('authPanel'),card=node('div','sub-panel sub-auth'),[l1,name]=field('username'),[l2,password]=field('password','password'),error=node('div','sub-error');
+ name.autocomplete='username';name.required=true;password.autocomplete=isRegister?'new-password':'current-password';password.required=true;password.minLength=12;
+ const form=node('form');const submit=node('button','primary',tr(isRegister?'register':'login'));submit.type='submit';form.append(l1,l2,submit,error);
+ form.onsubmit=async e=>{e.preventDefault();submit.disabled=true;error.textContent=tr('processing');try{
+  if(isRegister){await rpc('register',{username:name.value,password:password.value,lang});isRegister=false;renderAuth();notice(tr('registerDone'))}
+  else{await rpc('login',{username:name.value,password:password.value});password.value='';update(await rpc('me'));await state();change(info.features.length?'dashboard':info.user?.role==='admin'?'subscriptionAdmin':'plans')}
+ }catch(e){error.textContent=tr(e.code||e.message)}finally{submit.disabled=false;password.value=''}};
+ card.append(node('h2','sub-heading',tr(isRegister?'register':'login')),p('profile'),form,btn(isRegister?'login':'register',()=>{isRegister=!isRegister;show('auth')}),p('authNotice'));
+ if(info.code)card.append(node('p','sub-error',tr(info.code)));else if(info.configured===false)card.append(node('p','sub-error',tr('license_server_not_configured')));root.replaceChildren(card)
+}
+function renderPlans(){
+ const root=$('plansPanel');const grid=node('div','sub-grid');root.replaceChildren(node('h2','sub-heading',tr('subtitle')),p('manual'),grid);
+ if(!info.user){root.append(btn('login',()=>show('auth'),true));if(!info.plans)rpc('plans').then(r=>{info.plans=r.plans;if(view==='plans')renderPlans()}).catch(e=>notice(tr(e.code||e.message)))}
+ const plans=info.plans||[{code:'trial',price:0},{code:'basic',price:29000},{code:'pro',price:49000}];
+ for(const plan of plans){
+  const card=node('article','sub-card'+(plan.code==='pro'?' recommended':''));
+  card.append(node('div','sub-pill',plan.code==='pro'?tr('recommend'):plan.code==='trial'?tr('trialPeriod'):tr('period')),node('h3','sub-plan-title',tr(plan.code)),node('div','sub-price',money(plan.price)),node('p','sub-caption',plan.code==='trial'?tr('trialPeriod'):tr('period')+' · ≈ '+money(Math.round(plan.price/30))+' '+tr('daily')));
+  const ul=node('ul','sub-features');for(const [key,full] of [['atiLoads',false],['atiTrucks',false],['atiFilters',false],['atiSettings',false],['telegram',true],['verified',true],['advanced',true],['realtime',true]]){
+   const yes=!full||plan.code!=='basic',li=node('li',yes?'':'unavailable');li.append(node('span','symbol',yes?'✓':'–'),node('span','',tr(key)));ul.append(li)
+  }card.append(ul);
+  let q=info.subscription,active=info.status==='active';
+  let label=plan.code==='trial'?'start':active&&q?.plan===plan.code?'renew':active&&q?.plan==='basic'&&plan.code==='pro'?'upgrade':'subscribe';
+  let b=btn(label,async()=>{if(!info.user){show('auth');return}if(plan.code==='trial'){update(await rpc('trial'));notice(tr('trial_activated'));change('dashboard');await state()}else await checkout(plan.code)},plan.code==='pro');b.classList.add('sub-cta');
+  if(plan.code==='trial'&&info.user&&!info.can_trial){b.disabled=true;card.append(p('used'))}
+  if(plan.code==='basic'&&active&&q?.plan==='pro')b.disabled=true;card.append(b);grid.append(card)
+ }
+}
+async function checkout(plan){
+ const q=await rpc('quote',{plan});const id=crypto.randomUUID().replaceAll('-',''),file=node('input');file.type='file';file.accept='image/png,image/jpeg,application/pdf';const l=node('label','sub-field',tr('receipt'));l.append(file);const err=node('div','sub-error');
+ modal('payment',node('h3','',tr(plan)+' · '+money(q.amount)),p('quoteExpires'),node('p','sub-caption',q.instructions||tr('paymentInstructions')),p('manual'),l,err,btn('submit',async()=>{
+  try{const f=file.files[0];if(!f||f.size>4*1024*1024)throw new Error('invalid_receipt');const bytes=await f.arrayBuffer();let str='';const a=new Uint8Array(bytes);for(let i=0;i<a.length;i+=8192)str+=String.fromCharCode(...a.subarray(i,i+8192));const result=await rpc('payment_request',{plan,amount:q.amount,quote_id:q.quote_id,key:id,receipt:btoa(str)});closeModal();update(await rpc('me'));show('mySubscription');notice(tr('paymentPending')+' · '+result.id)}catch(e){err.textContent=tr(e.code||e.message)}
+ },true));
+}
+function paymentStatus(s){return tr(String(s).toLowerCase())}
+function subStatus(s){return tr(s==='expired'?'expiredStatus':s==='none'?'inactive':s)}
+function table(headers,rows){const wrap=node('div','sub-table-wrap'),t=node('table','sub-table'),thead=node('thead'),h=node('tr');headers.forEach(k=>h.append(node('th','',tr(k))));thead.append(h);t.append(thead);const tb=node('tbody');for(const r of rows){const trr=node('tr');for(const v of r){const td=node('td');if(v instanceof HTMLElement)td.append(v);else td.textContent=v;trr.append(td)}tb.append(trr)}if(!rows.length){const r=node('tr'),td=node('td','',tr('none'));td.colSpan=headers.length;r.append(td);tb.append(r)}t.append(tb);wrap.append(t);return wrap}
+async function downloadReceipt(id){const a=await rpc('receipt',{id}),raw=atob(a.data),bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));if(!['image/jpeg','image/png','application/pdf'].includes(a.type))throw new Error('invalid_receipt');const url=URL.createObjectURL(new Blob([bytes],{type:a.type}));const link=node('a');link.href=url;link.download='receipt-'+id+(a.type==='application/pdf'?'.pdf':a.type==='image/png'?'.png':'.jpg');link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function payRows(payments,admin=false,userName={}){return payments.map(pmt=>{const a=node('div');a.append(btn('receiptOpen',()=>downloadReceipt(pmt.id)));if(pmt.status==='Pending'){if(admin){a.append(btn('approve',()=>adminAction('admin_approve',{id:pmt.id})),btn('reject',()=>adminAction('admin_reject',{id:pmt.id})))}else a.append(btn('cancel',async()=>{if(confirm(tr('cancel')+'?')){await rpc('cancel_payment',{id:pmt.id});update(await rpc('me'))}}))}if(admin&&pmt.status==='Paid')a.append(btn('refund',()=>adminAction('admin_refund',{id:pmt.id})));return [pmt.id,...(admin?[userName[pmt.user_id]||pmt.user_id]:[]),tr(pmt.plan),money(pmt.amount),paymentStatus(pmt.status),date(pmt.created_ms),pmt.reason||'—',a]})}
+function renderMine(){
+ const root=$('mySubscriptionPanel'),s=info.subscription,card=node('div','sub-panel'),header=node('div','sub-row');header.append(node('h2','',s?tr(s.plan):tr('none')),node('span','sub-pill',subStatus(info.status)));card.append(header);
+ const timer=node('div','sub-timer');timer.id='subscriptionTimer';const bar=node('div','sub-bar'),fill=node('div');fill.id='subscriptionProgress';bar.append(fill);
+ if(s){card.append(node('p','sub-caption',tr('activation')+': '+date(s.started_ms)+' · '+tr('expiration')+': '+date(s.expires_ms)),node('p','sub-caption',tr('remaining')),timer,bar)}
+ const controls=node('div','sub-controls');if(s&&['basic','pro'].includes(s.plan)&&info.status==='active')controls.append(btn('renew',()=>checkout(s.plan),true));if(s?.plan==='basic'&&info.status==='active')controls.append(btn('upgrade',()=>checkout('pro'),true));controls.append(btn('plans',()=>show('plans')));card.append(controls);
+ const hist=node('div','sub-panel');hist.append(node('h2','',tr('history')),table(['id','current','amount','status','date','reason','payment'],payRows(info.payments||[])));
+ const notes=node('div','sub-panel'),nr=node('div','sub-row');nr.append(node('h2','',tr('notifications')),btn('read',async()=>{await rpc('read_notifications');update(await rpc('me'))}));notes.append(nr);
+ for(const n of info.notifications||[]){const d=node('div','sub-note'+(n.read_ms?'':' unread'));d.append(node('strong','',tr(n.kind)),node('div','sub-caption',date(n.created_ms)));notes.append(d)}
+ if(info.telegram_available)notes.append(info.telegram_linked?btn('telegramUnlink',async()=>{await rpc('telegram_unlink');update(await rpc('me'))}):btn('telegramLink',async()=>{const r=await rpc('telegram_code');modal('telegramLink',p('telegramHint'),node('pre','','/start '+r.code),btn('close',closeModal))}));
+ root.replaceChildren(card,hist,notes);tick()
+}
+function tick(){
+ const s=info.subscription;
+ if(view==='mySubscription'&&s&&$('subscriptionTimer')){const remaining=info.status==='active'?Math.max(0,s.expires_ms-(Date.now()+serverOffset)):0,mins=Math.ceil(remaining/60000);$('subscriptionTimer').textContent=Math.floor(mins/1440)+' '+tr('days')+' '+Math.floor(mins%1440/60)+' '+tr('hours')+' '+mins%60+' '+tr('minutes');$('subscriptionProgress').style.width=(100*Math.min(1,Math.max(0,1-remaining/(s.expires_ms-s.started_ms))))+'%'}
+ if(s&&info.status==='active'&&s.expires_ms<=Date.now()+serverOffset){update({...info,status:'expired',features:[]});state()}
+}
+async function adminAction(op,data){const [l,r]=field('reason');r.required=true;modal('admin',l,btn('save',async()=>{if(!r.value.trim())throw new Error('reason_required');await rpc(op,{...data,reason:r.value.trim()});closeModal();await loadAdmin();notice(tr('saved'))},true))}
+function adminGrant(user,extend=false){const [daysL,days]=field('days','number');days.min='1';days.max='3650';days.value='30';const l=node('label','sub-field',tr('current')),select=node('select');for(const val of ['basic','pro']){const o=node('option','',tr(val));o.value=val;select.append(o)}l.append(select);const [rl,r]=field('reason');modal(extend?'extend':'grant',daysL,...(extend?[]:[l]),rl,btn('save',async()=>{await rpc(extend?'admin_extend':'admin_grant',{user_id:user,days:Number(days.value),plan:select.value,reason:r.value});closeModal();await loadAdmin()},true))}
+async function loadAdmin(){if(loadingAdmin)return;loadingAdmin=true;try{adminData=await rpc('admin_dashboard');if(view==='subscriptionAdmin')renderAdmin()}catch(e){notice(tr(e.code||e.message))}finally{loadingAdmin=false}}
+async function userHistory(user){let before=undefined;const list=node('div','sub-history');async function more(){const r=await rpc('admin_history',{user_id:user,...(before?{before}:{})});for(const log of r.logs){list.append(node('p','','#'+log.id+' · '+date(log.created_ms)+' · '+log.action+' · '+log.detail));before=log.id}if(!r.logs.length)b.disabled=true}const b=btn('more',more);modal('logs',list,b);await more()}
+function renderAdmin(){
+ const root=$('subscriptionAdminPanel');if(!adminData){root.replaceChildren(p('processing'));loadAdmin();return}
+ const d=adminData,stats=node('div','sub-kpis');for(const [key,label] of Object.entries({users:'adminUsers',pro:'activePro',basic:'activeBasic',trial:'activeTrial',expired:'expSubs',pending:'pendingPayments',revenue:'revenue'})){const a=node('div','sub-panel');a.append(p(label),node('strong','',key==='revenue'?money(d.stats[key]):String(d.stats[key])));stats.append(a)}
+ const hdr=node('div','sub-row');hdr.append(node('h2','sub-heading',tr('admin')),btn('more',loadAdmin));root.replaceChildren(hdr,stats);
+ const names=Object.fromEntries(d.users.map(u=>[u.id,u.username])),payments=node('div','sub-panel');payments.append(node('h2','',tr('pendingPayments')+' / '+tr('history')),table(['id','user','current','amount','status','date','reason','payment'],payRows(d.payments,true,names)));root.append(payments);
+ const users=node('div','sub-panel');users.append(node('h2','',tr('adminUsers')),table(['user','current','status','expiration','admin'],d.users.map(u=>{const acts=node('div');acts.append(btn('grant',()=>adminGrant(u.id)),btn('extend',()=>adminGrant(u.id,true)),btn('suspend',()=>adminAction('admin_suspend',{user_id:u.id})),btn('cancel',()=>adminAction('admin_cancel',{user_id:u.id})),btn('logs',()=>userHistory(u.id)));if(u.role!=='admin')acts.append(btn(u.disabled?'enable':'disable',()=>adminAction(u.disabled?'admin_enable':'admin_disable',{user_id:u.id})));return [u.username,tr(u.plan||'none'),u.disabled?tr('disable'):subStatus(u.state==='active'&&u.expires_ms<Date.now()+serverOffset?'expired':u.state||'none'),date(u.expires_ms),acts]})));root.append(users);
+ const prices=node('div','sub-panel');prices.append(node('h2','',tr('price')));for(const plan of d.plans.filter(p=>p.code!=='trial'))prices.append(btn(plan.code,()=>{const [l,i]=field('amount','number');i.value=plan.price;const [rl,r]=field('reason');modal('price',l,rl,btn('save',async()=>{await rpc('admin_price',{plan:plan.code,amount:Number(i.value),reason:r.value});closeModal();await loadAdmin()},true))}));root.append(prices);
+ const logs=node('div','sub-panel');logs.append(node('h2','',tr('logs')),table(['date','user','admin','reason'],d.logs.map(l=>[date(l.created_ms),names[l.user_id]||'—',l.action,l.detail])));root.append(logs)
+}
+$('accountButton').onclick=async()=>{if(info.user){try{await rpc('logout')}catch(e){notice(tr(e.code||e.message))}adminData=null;update({user:null,features:[],status:'none'});show('auth')}else show('auth')};
+$('themeToggle').onclick=()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light',true);
+$('languageSelect').value=lang;$('languageSelect').onchange=async()=>{lang=$('languageSelect').value;localStorage.setItem('lf-lang',lang);api('ui_preferences',{lang}).catch(e=>notice(e.message));if(info.user)try{await rpc('language',{lang})}catch(e){notice(tr(e.code||e.message))}applyLocks();setTheme(document.documentElement.dataset.theme||'dark');if(subViews.includes(view))show(view)};
+$('subOverlay').onclick=e=>{if(e.target===$('subOverlay'))closeModal()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+setTheme(localStorage.getItem('lf-theme')==='light'?'light':'dark');applyLocks();setInterval(tick,1000);
+window.LFSubscriptions={beforeChange,show,update,isSub:v=>subViews.includes(v),protectedError:e=>{if(['login_required','subscription_required','feature_forbidden','license_server_unavailable'].includes(e.code)){if(e.code==='feature_forbidden')upgradeModal();else{if(e.code==='login_required')update({user:null,features:[]});state()}}},render,allowed:permitted};
+show('auth');
+})();
+
+</script></body></html>

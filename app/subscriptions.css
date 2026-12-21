@@ -1,0 +1,84 @@
+/* Minimal subscription workspace, inherited from the existing shell. */
+:root{--sub-surface:#172438;--sub-field:#101b2b;--sub-shadow:0 12px 30px #0002;--sub-outline:#34435a}
+html[data-theme="light"]{color-scheme:light;--ink:#172235;--muted:#5c6c7e;--border:#d8e0e9;--accent:#086c90;--green:#117750;--gold:#946313;--glass:#fff;--sub-surface:#fff;--sub-field:#f4f7fa;--sub-shadow:0 8px 24px #243c5010;--sub-outline:#d4dde6}
+html[data-theme="light"] body{background:#eef2f6;color:var(--ink)}
+html[data-theme="light"] .glass,html[data-theme="light"] .side,html[data-theme="light"] .filter-group,html[data-theme="light"] .ad,html[data-theme="light"] .tag,html[data-theme="light"] .metric,html[data-theme="light"] .nav-group,html[data-theme="light"] .nav button,html[data-theme="light"] .dash-card,html[data-theme="light"] .template-preview{background:#fff;color:var(--ink);border-color:var(--border);box-shadow:none}
+html[data-theme="light"] :is(input,textarea,select,button):not(.primary){background:#f4f7fa;color:var(--ink);border-color:var(--border)}
+html[data-theme="light"] button.primary{background:#156d8b;color:white;border-color:#156d8b}
+html[data-theme="light"] .nav button.active{background:#e0edf4;color:#075d7c}
+html[data-theme="light"] .hero40{background:#e8eef5;color:#172235}
+html[data-theme="light"] .muted,html[data-theme="light"] .meta,html[data-theme="light"] small{color:var(--muted)}
+html[data-theme="light"] .full-loading{background:#eef2f6e8}
+html[data-theme="light"] .sub-overlay{background:#162d4555}
+.sub-pane{padding:4px 0 24px;min-width:0}
+.sub-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sub-controls>button,.sub-controls>select{min-height:38px}
+.sub-heading{font-size:25px;letter-spacing:-.65px;margin:0 0 8px}
+.sub-caption{margin:0;color:var(--muted);line-height:1.55}
+.sub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.sub-card{background:var(--sub-surface);border:1px solid var(--sub-outline);border-radius:20px;padding:24px;box-shadow:var(--sub-shadow);min-width:0;transition:transform .18s,border-color .18s}
+.sub-card:hover{transform:translateY(-2px)}
+.sub-card.recommended{border:2px solid var(--accent);padding:23px;position:relative}
+.sub-plan-title{font-weight:700;font-size:16px;margin:6px 0 16px}
+.sub-price{font-size:clamp(25px,3vw,38px);font-weight:750;letter-spacing:-1.4px;line-height:1.1;font-variant-numeric:tabular-nums}
+.sub-features{display:grid;gap:13px;padding:0;list-style:none;margin:24px 0}
+.sub-features li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
+.sub-features li .symbol{font-weight:700;color:var(--green)}
+.sub-features li.unavailable{color:var(--muted)}
+.sub-features li.unavailable .symbol{color:var(--muted)}
+.sub-card .sub-cta{width:100%;min-height:42px}
+.sub-pill{display:inline-flex;align-items:center;border:1px solid var(--border);border-radius:999px;padding:5px 10px;font-size:12px;color:var(--accent)}
+.sub-panel{background:var(--sub-surface);border:1px solid var(--sub-outline);border-radius:18px;padding:20px;margin-top:16px;box-shadow:var(--sub-shadow);min-width:0}
+.sub-row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.sub-auth{max-width:450px;margin:5vh auto}
+.sub-field{display:grid;gap:7px;margin:14px 0;color:var(--muted)}
+.sub-field input,.sub-field select,.sub-field textarea{width:100%;min-width:0;background:var(--sub-field);border:1px solid var(--sub-outline);border-radius:10px;color:var(--ink);padding:10px}
+.sub-auth button.primary{width:100%;margin-top:5px}
+.sub-table-wrap{overflow-x:auto;margin-top:10px}
+.sub-table{width:100%;border-collapse:collapse;text-align:left}
+.sub-table th,.sub-table td{padding:11px 8px;border-bottom:1px solid var(--border);vertical-align:middle;font-size:13px}
+.sub-table th{color:var(--muted);font-weight:600;white-space:nowrap}
+.sub-table td{overflow-wrap:anywhere}
+.sub-table button{margin:2px;padding:6px 9px}
+.sub-table .sub-status{white-space:nowrap}
+.sub-bar{height:9px;border-radius:10px;background:var(--sub-field);overflow:hidden;margin:16px 0;border:1px solid var(--border)}
+.sub-bar>div{height:100%;background:var(--accent);width:0;transition:width .3s}
+.sub-timer{font-size:30px;font-weight:700;letter-spacing:-.8px;font-variant-numeric:tabular-nums;margin:12px 0}
+.sub-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.sub-kpis .sub-panel{padding:13px;margin:0}
+.sub-kpis strong{display:block;font-size:23px;margin-top:7px}
+.sub-overlay{position:fixed;inset:0;background:#050d1bb8;display:grid;place-items:center;padding:16px;z-index:10000}
+.sub-overlay.hidden{display:none}
+.sub-dialog{width:min(100%,530px);max-height:90vh;overflow:auto;background:var(--sub-surface);border:1px solid var(--sub-outline);padding:23px;border-radius:20px;box-shadow:0 20px 70px #0004}
+.sub-error{color:#f38989;min-height:20px;margin-top:8px;white-space:pre-wrap}
+html[data-theme=light] .sub-error{color:#9b2424}
+.nav-lock{margin-left:auto;font-size:12px;opacity:.65}
+.sub-history{max-height:380px;overflow:auto}
+.sub-note{border-bottom:1px solid var(--border);padding:12px 0}
+.sub-note.unread{border-left:3px solid var(--accent);padding-left:10px}
+@media(max-width:1100px){.sub-grid{grid-template-columns:1fr}.sub-card{padding:19px}.sub-card.recommended{padding:18px}.sub-features{grid-template-columns:1fr 1fr}.sub-price{font-size:34px}}
+@media(max-width:620px){.sub-features{grid-template-columns:1fr}.sub-panel{padding:14px}.sub-controls{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.sub-card,.sub-bar>div{transition:none}.sub-card:hover{transform:none}}
+.nav button :is(#plansLabel,#mineLabel,#adminLabel){width:auto;flex:1;font-size:13px;line-height:1.35;text-align:left;color:inherit}
+.nav button .nav-lock{flex:0 0 auto;width:auto;font-size:11px;margin-left:auto}
+html[data-theme=light] .nav-group summary{color:var(--ink)}
+html[data-theme=light] .hero40 h2{color:#16283a}
+html[data-theme=light] .hero40 h2 span{color:#086c90}
+html[data-theme=light] .hero40 p{color:#43596b}
+html[data-theme=light] .nav-group summary:hover{background:#e1edf6}
+/* Light mode also covers the existing logistics components, not just subscription pages. */
+html[data-theme=light] select option{background:#fff;color:var(--ink)}
+html[data-theme=light] :is(.detail pre,.ati-kv div,.loading-metric,.loading-track,.template-source,.price-option){background:#edf2f7;color:var(--ink)}
+html[data-theme=light] :is(.loading-window,.place-menu,.toast){background:#fff;color:var(--ink);border-color:var(--border)}
+html[data-theme=light] :is(.place-option:hover,.place-option.focused,.ad:hover,.ad.selected,.metric:hover){background:#e6eef5}
+html[data-theme=light] :is(.hero-kicker,.hero-status,.truck-tools,.perf-toggle,.truck-fallback,.metric>span,.metric small,.price-top small,.price-original,.price-km,.place-option small,.place-message){color:var(--muted)}
+html[data-theme=light] :is(.metric strong,.price-top b){color:#23364a}
+html[data-theme=light] :is(.price-top b.converted){color:#117750}
+html[data-theme=light] .metric small span{color:var(--accent)}
+html[data-theme=light] .work-step>span{background:#dcebf4;color:#086c90}
+html[data-theme=light] .price-terms span{background:#e1f1e8;color:#116540}
+html[data-theme=light] .price-terms .trade{background:#f4ebd5;color:#805d17;border-color:#ddd0b2}
+html[data-theme=light] .tag.cargo{color:#946313;background:#fcf5e5}
+html[data-theme=light] .tag.truck{color:#117750;background:#e5f3ed}
+html[data-theme=light] .status-bad{color:#a92736}
+html[data-theme=light] .primary:hover{background:#0b6685}

@@ -1,0 +1,41 @@
+services:
+  authority:
+    build: .
+    restart: unless-stopped
+    environment:
+      LF_DB: /data/subscriptions.sqlite3
+      LF_NOTIFICATION_BOT_TOKEN: ${LF_NOTIFICATION_BOT_TOKEN:-}
+      LF_PAYMENT_INSTRUCTIONS_UZ: ${LF_PAYMENT_INSTRUCTIONS_UZ:-}
+      LF_PAYMENT_INSTRUCTIONS_RU: ${LF_PAYMENT_INSTRUCTIONS_RU:-}
+    volumes:
+      - subscriptions:/data
+    networks: [internal]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3).close()"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      LF_DOMAIN: ${LF_DOMAIN:?Set LF_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [internal]
+    depends_on:
+      authority:
+        condition: service_healthy
+networks:
+  internal:
+volumes:
+  subscriptions:
+  caddy_data:
+  caddy_config:

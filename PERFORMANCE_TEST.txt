@@ -1,0 +1,21 @@
+3.5 tarixiy benchmark natijalari (3.6 uchun qayta benchmark o‘tkazilmagan)
+LOGISTIC FINDER PRO 3.5 — OFFLINE TEZLIK SINOVI
+17.12.2026
+Bir xil sun'iy test ma'lumoti; jonli ATI/Telegram akkaunti ishlatilmadi.
+
+2626 ta mos, tekshirilgan yuk (bir xil lokal filtr):
+                          3.4            3.5
+Birinchi poll + JSON       267.20 ms      202.50 ms
+Takroriy poll mediani      224.96 ms        0.84 ms
+JSON javob hajmi           3 641 672 B     83 785 B
+UIga yuborilgan qator      2 626           60
+Barcha mos e'lonlar        2 626        2 626
+
+20 000 ta sun'iy Telegram yozuvi, yangi 500 ta yukni qidirish:
+3.4: 1226.09 ms; 3.5: 39.78 ms.
+Ikkalasida ham 500 natija.
+Bu test Windows brauzeri yoki internet tezligi benchmarki emas.
+
+16 parser/database + 47 ATI/FX + 4 local startup = 67 Python testi
+va Node UI fixture muvaffaqiyatli o'tdi.
+Windows PyInstaller build va haqiqiy ATI akkaunt sinovi bajarilmagan.
